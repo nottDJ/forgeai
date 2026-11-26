@@ -1,0 +1,49 @@
+part_no,description,equipment,maker,maker_ref,unit,unit_price_usd,supplier_id,lead_time_days,min_order_qty,criticality
+BF-ME-1001,Fuel injection valve nozzle,Main Engine,Nordhavn Diesel Works,NDW-FIV-220,pc,412.50,SUP-A,21,4,A
+BF-ME-1002,Exhaust valve spindle,Main Engine,Nordhavn Diesel Works,NDW-EVS-118,pc,2860.00,SUP-A,35,1,A
+BF-ME-1003,Piston ring set (one cylinder),Main Engine,Nordhavn Diesel Works,NDW-PRS-504,set,1945.00,SUP-A,28,1,A
+BF-ME-1004,Cylinder liner O-ring kit,Main Engine,Nordhavn Diesel Works,NDW-ORK-066,kit,186.40,SUP-B,10,2,B
+BF-ME-1005,Fuel pump plunger and barrel,Main Engine,Nordhavn Diesel Works,NDW-FPB-310,set,3320.00,SUP-A,42,1,A
+BF-ME-1006,Starting air valve overhaul kit,Main Engine,Nordhavn Diesel Works,NDW-SAV-071,kit,655.00,SUP-A,21,1,B
+BF-ME-1007,Turbocharger bearing kit,Main Engine,Kestrel Turbo Systems,KTS-BRG-90,kit,4180.00,SUP-A,49,1,A
+BF-ME-1008,Cylinder lubricator check valve,Main Engine,Nordhavn Diesel Works,NDW-CLV-012,pc,96.00,SUP-B,7,6,B
+BF-AE-2001,Aux engine fuel injector complete,Auxiliary Engine,Tamura Marine Engines,TME-INJ-23H,pc,735.00,SUP-B,14,2,A
+BF-AE-2002,Aux engine piston ring set,Auxiliary Engine,Tamura Marine Engines,TME-PRS-23H,set,388.00,SUP-B,14,1,B
+BF-AE-2003,Connecting rod bearing shell pair,Auxiliary Engine,Tamura Marine Engines,TME-CRB-23H,set,264.00,SUP-B,12,2,A
+BF-AE-2004,Cylinder head gasket,Auxiliary Engine,Tamura Marine Engines,TME-CHG-23H,pc,58.50,SUP-B,7,6,B
+BF-AE-2005,Lube oil filter element,Auxiliary Engine,Tamura Marine Engines,TME-LOF-11,pc,34.20,SUP-B,5,12,C
+BF-AE-2006,Governor actuator,Auxiliary Engine,Velde Controls,VC-GA-400,pc,5650.00,SUP-A,56,1,A
+BF-AE-2007,Jacket water pump mechanical seal,Auxiliary Engine,Tamura Marine Engines,TME-JWS-07,pc,219.00,SUP-B,10,2,B
+BF-AE-2008,Turbocharger cartridge (aux),Auxiliary Engine,Kestrel Turbo Systems,KTS-CRT-35,pc,2975.00,SUP-A,35,1,A
+BF-PU-3001,Purifier bowl O-ring set,Purifier,Lindqvist Separation,LS-BOS-305,set,142.00,SUP-B,7,2,B
+BF-PU-3002,Purifier vertical shaft bearing,Purifier,Lindqvist Separation,LS-VSB-305,pc,488.00,SUP-A,21,1,A
+BF-PU-3003,Gravity disc set,Purifier,Lindqvist Separation,LS-GDS-305,set,310.00,SUP-A,21,1,B
+BF-PU-3004,Purifier friction pad kit,Purifier,Lindqvist Separation,LS-FPK-305,kit,96.80,SUP-B,7,2,B
+BF-PU-3005,Operating water solenoid valve,Purifier,Lindqvist Separation,LS-OWV-22,pc,377.00,SUP-B,10,1,B
+BF-PU-3006,Purifier major overhaul kit,Purifier,Lindqvist Separation,LS-MOK-305,kit,1890.00,SUP-A,28,1,A
+BF-AC-4001,Compressor 1st stage valve assembly,Air Compressor,Sauer-Brandt Kompressoren,SBK-V1-240,pc,624.00,SUP-A,21,1,A
+BF-AC-4002,Compressor 2nd stage valve assembly,Air Compressor,Sauer-Brandt Kompressoren,SBK-V2-240,pc,598.00,SUP-A,21,1,A
+BF-AC-4003,Compressor piston ring set,Air Compressor,Sauer-Brandt Kompressoren,SBK-PR-240,set,215.00,SUP-B,10,2,B
+BF-AC-4004,Compressor unloader valve,Air Compressor,Sauer-Brandt Kompressoren,SBK-UV-240,pc,184.00,SUP-B,10,1,B
+BF-AC-4005,Intercooler tube bundle,Air Compressor,Sauer-Brandt Kompressoren,SBK-ICT-240,pc,1460.00,SUP-A,42,1,B
+BF-AC-4006,Compressor safety valve 30 bar,Air Compressor,Sauer-Brandt Kompressoren,SBK-SV-30,pc,142.50,SUP-B,7,2,A
+BF-BP-5001,Ballast pump mechanical seal,Ballast Pump,Orrin Pumps,OP-MS-150,pc,462.00,SUP-B,14,1,A
+BF-BP-5002,Ballast pump impeller,Ballast Pump,Orrin Pumps,OP-IMP-150,pc,1185.00,SUP-A,35,1,B
+BF-BP-5003,Ballast pump wear ring pair,Ballast Pump,Orrin Pumps,OP-WR-150,set,276.00,SUP-B,14,1,B
+BF-BP-5004,Ballast pump shaft sleeve,Ballast Pump,Orrin Pumps,OP-SS-150,pc,198.00,SUP-B,14,1,C
+BF-BP-5005,Ballast pump bearing set,Ballast Pump,Orrin Pumps,OP-BS-150,set,224.00,SUP-B,10,1,B
+BF-BP-5006,Butterfly valve actuator 150NB,Ballast Pump,Velde Controls,VC-BVA-150,pc,1720.00,SUP-A,28,1,B
+BF-SG-6001,Steering gear hydraulic pump,Steering Gear,Hollmann Hydraulik,HH-HP-75,pc,8940.00,SUP-A,63,1,A
+BF-SG-6002,Ram seal kit,Steering Gear,Hollmann Hydraulik,HH-RSK-75,kit,742.00,SUP-A,28,1,A
+BF-SG-6003,Hydraulic oil filter element,Steering Gear,Hollmann Hydraulik,HH-OFE-10,pc,88.00,SUP-B,7,4,B
+BF-SG-6004,Solenoid directional valve 24V,Steering Gear,Hollmann Hydraulik,HH-SDV-24,pc,1265.00,SUP-A,35,1,A
+BF-SG-6005,Rudder angle transmitter,Steering Gear,Velde Controls,VC-RAT-02,pc,2310.00,SUP-A,42,1,A
+BF-OW-7001,OWS 15 ppm bilge alarm sensor,Oily Water Separator,Aquaclear Marine,AM-15S-01,pc,1580.00,SUP-A,28,1,A
+BF-OW-7002,OWS coalescer filter cartridge,Oily Water Separator,Aquaclear Marine,AM-CFC-05,pc,265.00,SUP-B,10,2,B
+BF-OW-7003,OWS feed pump stator,Oily Water Separator,Aquaclear Marine,AM-FPS-05,pc,412.00,SUP-B,14,1,B
+BF-OW-7004,OWS three-way solenoid valve,Oily Water Separator,Aquaclear Marine,AM-3WV-05,pc,356.00,SUP-B,10,1,B
+BF-BO-8001,Boiler burner nozzle,Boiler,Ferrand Thermal,FT-BN-60,pc,128.00,SUP-B,7,4,B
+BF-BO-8002,Boiler flame scanner,Boiler,Ferrand Thermal,FT-FS-60,pc,1340.00,SUP-A,28,1,A
+BF-BO-8003,Boiler ignition electrode pair,Boiler,Ferrand Thermal,FT-IE-60,set,76.00,SUP-B,7,2,B
+BF-BO-8004,Boiler water level gauge glass,Boiler,Ferrand Thermal,FT-GG-16,pc,64.50,SUP-B,7,4,B
+BF-BO-8005,Boiler feed pump mechanical seal,Boiler,Ferrand Thermal,FT-FPS-60,pc,318.00,SUP-B,10,1,A

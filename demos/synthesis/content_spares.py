@@ -1,0 +1,91 @@
+"""Frozen LLM-synthesized content for demo 2 (fictional company and makers). See SYNTHESIS_PROMPTS.md."""
+
+COLUMNS = ["part_no", "description", "equipment", "maker", "maker_ref", "unit", "unit_price_usd", "supplier_id",
+           "lead_time_days", "min_order_qty", "criticality"]
+
+# fmt: off
+ROWS = [
+("BF-ME-1001","Fuel injection valve nozzle","Main Engine","Nordhavn Diesel Works","NDW-FIV-220","pc",412.50,"SUP-A",21,4,"A"),
+("BF-ME-1002","Exhaust valve spindle","Main Engine","Nordhavn Diesel Works","NDW-EVS-118","pc",2860.00,"SUP-A",35,1,"A"),
+("BF-ME-1003","Piston ring set (one cylinder)","Main Engine","Nordhavn Diesel Works","NDW-PRS-504","set",1945.00,"SUP-A",28,1,"A"),
+("BF-ME-1004","Cylinder liner O-ring kit","Main Engine","Nordhavn Diesel Works","NDW-ORK-066","kit",186.40,"SUP-B",10,2,"B"),
+("BF-ME-1005","Fuel pump plunger and barrel","Main Engine","Nordhavn Diesel Works","NDW-FPB-310","set",3320.00,"SUP-A",42,1,"A"),
+("BF-ME-1006","Starting air valve overhaul kit","Main Engine","Nordhavn Diesel Works","NDW-SAV-071","kit",655.00,"SUP-A",21,1,"B"),
+("BF-ME-1007","Turbocharger bearing kit","Main Engine","Kestrel Turbo Systems","KTS-BRG-90","kit",4180.00,"SUP-A",49,1,"A"),
+("BF-ME-1008","Cylinder lubricator check valve","Main Engine","Nordhavn Diesel Works","NDW-CLV-012","pc",96.00,"SUP-B",7,6,"B"),
+("BF-AE-2001","Aux engine fuel injector complete","Auxiliary Engine","Tamura Marine Engines","TME-INJ-23H","pc",735.00,"SUP-B",14,2,"A"),
+("BF-AE-2002","Aux engine piston ring set","Auxiliary Engine","Tamura Marine Engines","TME-PRS-23H","set",388.00,"SUP-B",14,1,"B"),
+("BF-AE-2003","Connecting rod bearing shell pair","Auxiliary Engine","Tamura Marine Engines","TME-CRB-23H","set",264.00,"SUP-B",12,2,"A"),
+("BF-AE-2004","Cylinder head gasket","Auxiliary Engine","Tamura Marine Engines","TME-CHG-23H","pc",58.50,"SUP-B",7,6,"B"),
+("BF-AE-2005","Lube oil filter element","Auxiliary Engine","Tamura Marine Engines","TME-LOF-11","pc",34.20,"SUP-B",5,12,"C"),
+("BF-AE-2006","Governor actuator","Auxiliary Engine","Velde Controls","VC-GA-400","pc",5650.00,"SUP-A",56,1,"A"),
+("BF-AE-2007","Jacket water pump mechanical seal","Auxiliary Engine","Tamura Marine Engines","TME-JWS-07","pc",219.00,"SUP-B",10,2,"B"),
+("BF-AE-2008","Turbocharger cartridge (aux)","Auxiliary Engine","Kestrel Turbo Systems","KTS-CRT-35","pc",2975.00,"SUP-A",35,1,"A"),
+("BF-PU-3001","Purifier bowl O-ring set","Purifier","Lindqvist Separation","LS-BOS-305","set",142.00,"SUP-B",7,2,"B"),
+("BF-PU-3002","Purifier vertical shaft bearing","Purifier","Lindqvist Separation","LS-VSB-305","pc",488.00,"SUP-A",21,1,"A"),
+("BF-PU-3003","Gravity disc set","Purifier","Lindqvist Separation","LS-GDS-305","set",310.00,"SUP-A",21,1,"B"),
+("BF-PU-3004","Purifier friction pad kit","Purifier","Lindqvist Separation","LS-FPK-305","kit",96.80,"SUP-B",7,2,"B"),
+("BF-PU-3005","Operating water solenoid valve","Purifier","Lindqvist Separation","LS-OWV-22","pc",377.00,"SUP-B",10,1,"B"),
+("BF-PU-3006","Purifier major overhaul kit","Purifier","Lindqvist Separation","LS-MOK-305","kit",1890.00,"SUP-A",28,1,"A"),
+("BF-AC-4001","Compressor 1st stage valve assembly","Air Compressor","Sauer-Brandt Kompressoren","SBK-V1-240","pc",624.00,"SUP-A",21,1,"A"),
+("BF-AC-4002","Compressor 2nd stage valve assembly","Air Compressor","Sauer-Brandt Kompressoren","SBK-V2-240","pc",598.00,"SUP-A",21,1,"A"),
+("BF-AC-4003","Compressor piston ring set","Air Compressor","Sauer-Brandt Kompressoren","SBK-PR-240","set",215.00,"SUP-B",10,2,"B"),
+("BF-AC-4004","Compressor unloader valve","Air Compressor","Sauer-Brandt Kompressoren","SBK-UV-240","pc",184.00,"SUP-B",10,1,"B"),
+("BF-AC-4005","Intercooler tube bundle","Air Compressor","Sauer-Brandt Kompressoren","SBK-ICT-240","pc",1460.00,"SUP-A",42,1,"B"),
+("BF-AC-4006","Compressor safety valve 30 bar","Air Compressor","Sauer-Brandt Kompressoren","SBK-SV-30","pc",142.50,"SUP-B",7,2,"A"),
+("BF-BP-5001","Ballast pump mechanical seal","Ballast Pump","Orrin Pumps","OP-MS-150","pc",462.00,"SUP-B",14,1,"A"),
+("BF-BP-5002","Ballast pump impeller","Ballast Pump","Orrin Pumps","OP-IMP-150","pc",1185.00,"SUP-A",35,1,"B"),
+("BF-BP-5003","Ballast pump wear ring pair","Ballast Pump","Orrin Pumps","OP-WR-150","set",276.00,"SUP-B",14,1,"B"),
+("BF-BP-5004","Ballast pump shaft sleeve","Ballast Pump","Orrin Pumps","OP-SS-150","pc",198.00,"SUP-B",14,1,"C"),
+("BF-BP-5005","Ballast pump bearing set","Ballast Pump","Orrin Pumps","OP-BS-150","set",224.00,"SUP-B",10,1,"B"),
+("BF-BP-5006","Butterfly valve actuator 150NB","Ballast Pump","Velde Controls","VC-BVA-150","pc",1720.00,"SUP-A",28,1,"B"),
+("BF-SG-6001","Steering gear hydraulic pump","Steering Gear","Hollmann Hydraulik","HH-HP-75","pc",8940.00,"SUP-A",63,1,"A"),
+("BF-SG-6002","Ram seal kit","Steering Gear","Hollmann Hydraulik","HH-RSK-75","kit",742.00,"SUP-A",28,1,"A"),
+("BF-SG-6003","Hydraulic oil filter element","Steering Gear","Hollmann Hydraulik","HH-OFE-10","pc",88.00,"SUP-B",7,4,"B"),
+("BF-SG-6004","Solenoid directional valve 24V","Steering Gear","Hollmann Hydraulik","HH-SDV-24","pc",1265.00,"SUP-A",35,1,"A"),
+("BF-SG-6005","Rudder angle transmitter","Steering Gear","Velde Controls","VC-RAT-02","pc",2310.00,"SUP-A",42,1,"A"),
+("BF-OW-7001","OWS 15 ppm bilge alarm sensor","Oily Water Separator","Aquaclear Marine","AM-15S-01","pc",1580.00,"SUP-A",28,1,"A"),
+("BF-OW-7002","OWS coalescer filter cartridge","Oily Water Separator","Aquaclear Marine","AM-CFC-05","pc",265.00,"SUP-B",10,2,"B"),
+("BF-OW-7003","OWS feed pump stator","Oily Water Separator","Aquaclear Marine","AM-FPS-05","pc",412.00,"SUP-B",14,1,"B"),
+("BF-OW-7004","OWS three-way solenoid valve","Oily Water Separator","Aquaclear Marine","AM-3WV-05","pc",356.00,"SUP-B",10,1,"B"),
+("BF-BO-8001","Boiler burner nozzle","Boiler","Ferrand Thermal","FT-BN-60","pc",128.00,"SUP-B",7,4,"B"),
+("BF-BO-8002","Boiler flame scanner","Boiler","Ferrand Thermal","FT-FS-60","pc",1340.00,"SUP-A",28,1,"A"),
+("BF-BO-8003","Boiler ignition electrode pair","Boiler","Ferrand Thermal","FT-IE-60","set",76.00,"SUP-B",7,2,"B"),
+("BF-BO-8004","Boiler water level gauge glass","Boiler","Ferrand Thermal","FT-GG-16","pc",64.50,"SUP-B",7,4,"B"),
+("BF-BO-8005","Boiler feed pump mechanical seal","Boiler","Ferrand Thermal","FT-FPS-60","pc",318.00,"SUP-B",10,1,"A"),
+]
+# fmt: on
+
+SUP_A = ("Supplier Terms of Business: MarineTech Spares FZE (SUP-A)", "Jebel Ali Free Zone, Dubai | Framework agreement with Bluefin Shipmanagement Pvt. Ltd. | Valid 1 Jan 2026 to 31 Dec 2027", [
+("1. Scope of Supply", """MarineTech Spares FZE (supplier code SUP-A) supplies genuine and OEM-approved spare parts for main engines, turbochargers, steering gear, purifiers and control equipment to vessels managed by Bluefin Shipmanagement. Every consignment is shipped with the maker's certificate of conformity."""),
+("2. Prices and Currency", """All prices are quoted in US dollars and are fixed for the validity of this agreement, except where the original equipment maker raises its list price by more than 5 percent, in which case SUP-A may revise prices with 30 days' written notice."""),
+("3. Volume Discounts", """A discount of 5 percent applies to any single purchase order with a value above USD 10,000. The discount rises to 8 percent for a single purchase order above USD 25,000. Discounts are calculated on the order value before freight and surcharges and are not cumulative across orders."""),
+("4. Payment Terms", """Payment is due net 45 days from the date of invoice by bank transfer. Overdue invoices attract interest of 1 percent per month. No early-payment discount is offered."""),
+("5. Delivery", """Delivery is DAP (Delivered at Place) to the Bluefin forwarding agent in Jebel Ali, Singapore or Rotterdam. Delivery to any other port is quoted separately. Standard dispatch is within the lead time stated in the Bluefin catalogue for each part."""),
+("6. Urgent Dispatch", """For urgent orders, SUP-A can dispatch stocked items within 48 hours of the purchase order. Urgent dispatch carries a surcharge of 15 percent of the order value, with a minimum surcharge of USD 250."""),
+("7. Warranty", """Parts are warranted against defects in material and workmanship for 12 months from installation or 18 months from delivery, whichever is earlier. Warranty claims must include the failure report and photographs and be raised within 30 days of the failure being found."""),
+("8. Returns", """Unused parts in original packaging may be returned within 30 days of delivery subject to a restocking fee of 10 percent. Parts ordered against a specific vessel serial number, and electronic components, cannot be returned."""),
+])
+
+SUP_B = ("Supplier Terms of Business: Kochi Marine Engineering Supplies (SUP-B)", "Willingdon Island, Kochi | Framework agreement with Bluefin Shipmanagement Pvt. Ltd. | Valid 1 Apr 2026 to 31 Mar 2027", [
+("1. Scope of Supply", """Kochi Marine Engineering Supplies (supplier code SUP-B) supplies consumables, seals, filters, bearings and wear parts for auxiliary engines, pumps, purifiers, compressors, oily water separators and boilers. SUP-B supplies OEM-equivalent parts with test certificates; genuine OEM parts are supplied only when specifically requested on the order."""),
+("2. Prices and Currency", """Prices are quoted in US dollars and reviewed every six months, on 1 April and 1 October. Price changes are communicated at least 15 days before they take effect."""),
+("3. Minimum Order Value", """The minimum order value is USD 500 per purchase order. Orders below this value attract a handling charge of USD 40."""),
+("4. Payment Terms and Early-Payment Discount", """Payment is due net 30 days from the date of invoice. An early-payment discount of 2 percent of the invoice value applies if payment is received within 10 days of the invoice date. SUP-B does not offer volume discounts."""),
+("5. Delivery", """Delivery is free to the Bluefin forwarding agent at Kochi, Chennai and Mumbai ports for orders above USD 1,500. For smaller orders, freight is charged at actual cost. Deliveries to vessels at anchorage are arranged by launch at the buyer's cost."""),
+("6. Urgent Dispatch", """Stocked items can be delivered to any Indian major port within 24 hours of the purchase order. Urgent delivery carries a surcharge of 10 percent of the order value."""),
+("7. Warranty", """Parts are warranted for 6 months from the date of delivery. Seals, filters, O-rings and gaskets are consumables and are covered only against manufacturing defects found on first fitting."""),
+("8. Returns", """Standard stocked items may be returned within 15 days of delivery with a restocking fee of 5 percent. Cut-to-size, custom-machined and special-order items cannot be returned."""),
+])
+
+TP04 = ("Technical Purchasing Procedure (TP-04)", "Bluefin Shipmanagement Pvt. Ltd. | Technical Department | Revision 7 | Effective 1 March 2026", [
+("1. Purpose", """This procedure governs how spare parts for the managed fleet are requisitioned, approved, ordered and delivered. It applies to all superintendents, technical managers and purchasers in the Technical Department."""),
+("2. Requisition", """Every purchase starts with a requisition raised by the vessel's chief engineer in ShipPal, the planned maintenance and purchasing system. The requisition must quote the Bluefin part number, the quantity required and the latest date by which the part must be on board."""),
+("3. Approval Thresholds", """Purchase orders are approved according to their total value in US dollars. Orders up to USD 2,500 are approved by the vessel superintendent. Orders above USD 2,500 and up to USD 15,000 are approved by the technical manager. Orders above USD 15,000 require approval from the fleet director. No purchase order may be split to stay below an approval threshold."""),
+("4. Quotations", """At least two quotations are required for orders above USD 2,500, and at least three quotations for orders above USD 15,000. Where a part is available from only one approved maker or supplier, the purchaser records a single-source justification in ShipPal."""),
+("5. Supplier Selection", """Purchasers select the approved supplier offering the lowest landed cost, which is the item price plus freight, surcharges and duties minus any applicable discounts. Delivery time is considered alongside cost when the vessel's required-on-board date is within 21 days."""),
+("6. Lead Time Planning", """The order must be placed so that the supplier's lead time plus a buffer of 7 days for freight forwarding and customs falls before the vessel's ETA at the delivery port. If this cannot be met, the superintendent must either arrange urgent dispatch or plan delivery at a later port in the vessel's schedule."""),
+("7. Criticality A Spares", """Spares marked criticality A in the catalogue are critical to propulsion, steering, power generation or pollution prevention. Each vessel must hold at least the minimum on-board quantity of criticality A spares recommended by the maker. A requisition to replenish a criticality A spare must be ordered within 3 working days of the requisition being raised."""),
+("8. Emergency Purchases", """When a defect affects the safety of the vessel, its crew or the environment, the superintendent may place an emergency order with a single quotation regardless of value. The emergency order must be approved retrospectively by the next approval level within 2 working days, with the defect report attached in ShipPal."""),
+("9. Receipt and Records", """On receipt on board, the chief engineer confirms the quantity and condition of the parts in ShipPal within 48 hours. Discrepancies are reported to the purchaser, who raises a claim with the supplier."""),
+])

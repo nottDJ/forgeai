@@ -1,0 +1,12 @@
+# Scripted requester for unattended demo runs. The interviewer's questions are generated
+# fresh each run; each one is answered ONLY from these notes (anything not covered here is
+# recorded as an explicit ASSUMPTION in the requirements document).
+requester_notes: |
+  I am the HR Business Partner for the shore offices.
+  Users: shore employees of all grades in Mumbai, Chennai and Kochi, many of them new joiners. Seafarers are not users.
+  Tone: friendly, plain English, short answers (2-4 sentences), always say which policy document the answer comes from.
+  In scope: leave rules, travel and expense rules, working hours and hybrid work, grievance and POSH process.
+  Simple arithmetic is NOT needed; employees ask what the rule is.
+  Out of scope (must refuse): legal advice, individual employees' cases, performance ratings, disciplinary matters,
+  other companies' policies.
+  Escalation: if the policy does not cover something, tell the employee to contact their HR Business Partner via PeopleDeck.

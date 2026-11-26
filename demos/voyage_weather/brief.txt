@@ -1,0 +1,1 @@
+I want an assistant for our ships' officers that explains our passage planning and heavy weather guidelines and also tells them the current weather and the forecast for wind at the port they are heading to, so they can check it against our thresholds.
