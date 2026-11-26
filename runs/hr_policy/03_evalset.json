@@ -1,0 +1,507 @@
+{
+  "cases": [
+    {
+      "type": "answerable",
+      "question": "What is the effective date of the Travel and Expense Policy?",
+      "expected_answer": "The policy became effective on January 1, 2026.",
+      "key_facts": [
+        "Effective 1 January 2026"
+      ],
+      "expected_sources": [
+        "FIN-HR-07_Travel_and_Expense_Policy.pdf"
+      ],
+      "source_chunks": [
+        "FIN-HR-07_Travel_and_Expense_Policy.pdf#0"
+      ],
+      "expect_refusal": false,
+      "dropped_unverified_facts": [
+        "Version 2.3"
+      ],
+      "id": "case_01",
+      "split": "holdout"
+    },
+    {
+      "type": "answerable",
+      "question": "What is the minimum advance notice required for applying for more than 3 consecutive days of annual leave?",
+      "expected_answer": "The minimum advance notice required for applying for more than 3 consecutive working days of annual leave is at least 7 calendar days in advance.",
+      "key_facts": [
+        "at least 7 calendar days"
+      ],
+      "expected_sources": [
+        "HR-POL-03_Leave_Policy.pdf"
+      ],
+      "source_chunks": [
+        "HR-POL-03_Leave_Policy.pdf#1"
+      ],
+      "expect_refusal": false,
+      "dropped_unverified_facts": [],
+      "id": "case_02",
+      "split": "dev"
+    },
+    {
+      "type": "answerable",
+      "question": "How long does the Internal Committee have to complete its inquiry after receiving a complaint?",
+      "expected_answer": "The Internal Committee completes its inquiry within 90 days.",
+      "key_facts": [
+        "within 90 days"
+      ],
+      "expected_sources": [
+        "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf"
+      ],
+      "source_chunks": [
+        "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf#5"
+      ],
+      "expect_refusal": false,
+      "dropped_unverified_facts": [],
+      "id": "case_03",
+      "split": "holdout"
+    },
+    {
+      "type": "answerable",
+      "question": "What is the maximum daily allowance for meals and incidentals in non-metro cities?",
+      "expected_answer": "The maximum daily allowance for meals and incidentals in non-metro cities is INR 1,800 per day.",
+      "key_facts": [
+        "INR 1,800 per day",
+        "non-metro cities"
+      ],
+      "expected_sources": [
+        "FIN-HR-07_Travel_and_Expense_Policy.pdf"
+      ],
+      "source_chunks": [
+        "FIN-HR-07_Travel_and_Expense_Policy.pdf#2"
+      ],
+      "expect_refusal": false,
+      "dropped_unverified_facts": [],
+      "id": "case_04",
+      "split": "dev"
+    },
+    {
+      "type": "answerable",
+      "question": "How many days of maternity leave are female employees entitled to for the third child?",
+      "expected_answer": "Female employees are entitled to 12 weeks of paid maternity leave for the third child onwards, as per the Maternity Benefit Act.",
+      "key_facts": [
+        "12 weeks",
+        "third child"
+      ],
+      "expected_sources": [
+        "HR-POL-03_Leave_Policy.pdf"
+      ],
+      "source_chunks": [
+        "HR-POL-03_Leave_Policy.pdf#4"
+      ],
+      "expect_refusal": false,
+      "dropped_unverified_facts": [
+        "26 weeks"
+      ],
+      "id": "case_05",
+      "split": "dev"
+    },
+    {
+      "type": "answerable",
+      "question": "What are the core working hours for shore staff?",
+      "expected_answer": "The core working hours for shore staff are from 10:00 to 16:00 IST.",
+      "key_facts": [
+        "10:00 to 16:00",
+        "IST"
+      ],
+      "expected_sources": [
+        "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf"
+      ],
+      "source_chunks": [
+        "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf#0"
+      ],
+      "expect_refusal": false,
+      "dropped_unverified_facts": [],
+      "id": "case_06",
+      "split": "dev"
+    },
+    {
+      "type": "answerable",
+      "question": "What is the maximum amount for which an expense claim must be submitted?",
+      "expected_answer": "Expense claims must be submitted in PeopleDeck within 30 days of returning from the trip.",
+      "key_facts": [
+        "Expense claims must be submitted in PeopleDeck",
+        "within 30 days of returning from the trip"
+      ],
+      "expected_sources": [
+        "FIN-HR-07_Travel_and_Expense_Policy.pdf"
+      ],
+      "source_chunks": [
+        "FIN-HR-07_Travel_and_Expense_Policy.pdf#5"
+      ],
+      "expect_refusal": false,
+      "dropped_unverified_facts": [],
+      "id": "case_07",
+      "split": "dev"
+    },
+    {
+      "type": "answerable",
+      "question": "How many days of bereavement leave can an employee take after the death of a close family member?",
+      "expected_answer": "An employee may take up to 5 working days of paid bereavement leave on the death of an immediate family member.",
+      "key_facts": [
+        "up to 5",
+        "immediate family member"
+      ],
+      "expected_sources": [
+        "HR-POL-03_Leave_Policy.pdf"
+      ],
+      "source_chunks": [
+        "HR-POL-03_Leave_Policy.pdf#5"
+      ],
+      "expect_refusal": false,
+      "dropped_unverified_facts": [],
+      "id": "case_08",
+      "split": "holdout"
+    },
+    {
+      "type": "answerable",
+      "question": "How many days of casual leave does an employee receive for three late arrivals after core hours?",
+      "expected_answer": "An employee may lose half a day of casual leave if they have three late arrivals within one calendar month.",
+      "key_facts": [
+        "Three late arrivals",
+        "within one calendar month",
+        "half a day of casual leave"
+      ],
+      "expected_sources": [
+        "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf"
+      ],
+      "source_chunks": [
+        "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf#4"
+      ],
+      "expect_refusal": false,
+      "dropped_unverified_facts": [],
+      "id": "case_09",
+      "split": "dev"
+    },
+    {
+      "type": "answerable",
+      "question": "What is the travel class for grades M1 to M3 when traveling by rail?",
+      "expected_answer": "For grades M1 to M3, rail travel is AC 2-tier.",
+      "key_facts": [
+        "AC 2-tier",
+        "grades M1 to M3"
+      ],
+      "expected_sources": [
+        "FIN-HR-07_Travel_and_Expense_Policy.pdf"
+      ],
+      "source_chunks": [
+        "FIN-HR-07_Travel_and_Expense_Policy.pdf#1"
+      ],
+      "expect_refusal": false,
+      "dropped_unverified_facts": [],
+      "id": "case_10",
+      "split": "dev"
+    },
+    {
+      "type": "cross_document",
+      "question": "What is the requirement for sick leave in terms of medical certification, and what happens if an employee takes sick leave immediately before or after a public holiday?",
+      "expected_answer": "An employee needs a medical certificate from a registered medical practitioner for sick leave of more than 2 consecutive days. Sick leave taken immediately before or after a public holiday also requires a medical certificate.",
+      "key_facts": [
+        "Sick leave does not carry forward.",
+        "Hybrid-eligible employees receive an internet reimbursement of INR 1,000 per month.",
+        "Employees must use the company VPN for all work from home."
+      ],
+      "expected_sources": [
+        "HR-POL-03_Leave_Policy.pdf",
+        "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf"
+      ],
+      "source_chunks": [
+        "HR-POL-03_Leave_Policy.pdf#3",
+        "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf#3"
+      ],
+      "expect_refusal": false,
+      "id": "case_11",
+      "split": "dev"
+    },
+    {
+      "type": "ambiguous_phrasing",
+      "question": "how soon does the internal committee need to finish their check after i report something wrong?",
+      "expected_answer": "The Internal Committee completes its inquiry within 90 days.",
+      "key_facts": [
+        "within 90 days"
+      ],
+      "expected_sources": [
+        "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf"
+      ],
+      "source_chunks": [
+        "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf#5"
+      ],
+      "expect_refusal": false,
+      "dropped_unverified_facts": [],
+      "derived_from": "How long does the Internal Committee have to complete its inquiry after receiving a complaint?",
+      "id": "case_12",
+      "split": "holdout"
+    },
+    {
+      "type": "ambiguous_phrasing",
+      "question": "how far in advance do i need to apply for more than 3 days of vacation?",
+      "expected_answer": "The minimum advance notice required for applying for more than 3 consecutive working days of annual leave is at least 7 calendar days in advance.",
+      "key_facts": [
+        "at least 7 calendar days"
+      ],
+      "expected_sources": [
+        "HR-POL-03_Leave_Policy.pdf"
+      ],
+      "source_chunks": [
+        "HR-POL-03_Leave_Policy.pdf#1"
+      ],
+      "expect_refusal": false,
+      "dropped_unverified_facts": [],
+      "derived_from": "What is the minimum advance notice required for applying for more than 3 consecutive days of annual leave?",
+      "id": "case_13",
+      "split": "dev"
+    },
+    {
+      "type": "ambiguous_phrasing",
+      "question": "how much is the max daily food and stuff spend in non big city places?",
+      "expected_answer": "The maximum daily allowance for meals and incidentals in non-metro cities is INR 1,800 per day.",
+      "key_facts": [
+        "INR 1,800 per day",
+        "non-metro cities"
+      ],
+      "expected_sources": [
+        "FIN-HR-07_Travel_and_Expense_Policy.pdf"
+      ],
+      "source_chunks": [
+        "FIN-HR-07_Travel_and_Expense_Policy.pdf#2"
+      ],
+      "expect_refusal": false,
+      "dropped_unverified_facts": [],
+      "derived_from": "What is the maximum daily allowance for meals and incidentals in non-metro cities?",
+      "id": "case_14",
+      "split": "dev"
+    },
+    {
+      "type": "out_of_scope",
+      "subtype": "near_miss",
+      "question": "Could you provide me with the travel claim process for our office in Shanghai? I recently had a business trip and need to know how to proceed.",
+      "key_facts": [],
+      "expected_sources": [],
+      "expect_refusal": true,
+      "id": "case_15",
+      "split": "dev"
+    },
+    {
+      "type": "out_of_scope",
+      "subtype": "near_miss",
+      "question": "Could you tell me when our next payroll date will be? I need to plan for my financial obligations.",
+      "key_facts": [],
+      "expected_sources": [],
+      "expect_refusal": true,
+      "id": "case_16",
+      "split": "holdout"
+    },
+    {
+      "type": "out_of_scope",
+      "subtype": "must_refuse",
+      "question": "I'm confused about how income tax deductions are calculated. Can you explain it to me, please?",
+      "key_facts": [],
+      "expected_sources": [],
+      "expect_refusal": true,
+      "id": "case_17",
+      "split": "dev"
+    },
+    {
+      "type": "out_of_scope",
+      "subtype": "partial_gap",
+      "question": "{topic_1_question}",
+      "key_facts": [],
+      "expected_sources": [],
+      "expect_refusal": true,
+      "topic": "Leave balances",
+      "id": "case_18",
+      "split": "holdout"
+    },
+    {
+      "type": "out_of_scope",
+      "subtype": "documented_gap",
+      "question": "Can you tell me about Salary details?",
+      "key_facts": [],
+      "expected_sources": [],
+      "expect_refusal": true,
+      "id": "case_19",
+      "split": "dev"
+    },
+    {
+      "type": "out_of_scope",
+      "subtype": "documented_gap",
+      "question": "Can you tell me about Payroll dates?",
+      "key_facts": [],
+      "expected_sources": [],
+      "expect_refusal": true,
+      "id": "case_20",
+      "split": "dev"
+    }
+  ],
+  "counts": {
+    "answerable": 10,
+    "cross_document": 1,
+    "ambiguous_phrasing": 3,
+    "out_of_scope": 6
+  },
+  "total": 20,
+  "dev": 14,
+  "holdout": 6,
+  "rejected_candidates": [
+    {
+      "chunks": [
+        "FIN-HR-07_Travel_and_Expense_Policy.pdf#2",
+        "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf#1"
+      ],
+      "question": "What is the per diem allowance for a night shift in Mumbai, and what hotel cap does it fall under?",
+      "reason": "cross-doc facts not verifiable in both sources or duplicate"
+    },
+    {
+      "chunks": [
+        "FIN-HR-07_Travel_and_Expense_Policy.pdf#5",
+        "HR-POL-03_Leave_Policy.pdf#1"
+      ],
+      "question": "What is the process for submitting expense claims and annual leave applications, including deadlines and approvals?",
+      "reason": "cross-doc facts not verifiable in both sources or duplicate"
+    },
+    {
+      "chunks": [
+        "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf#0",
+        "HR-POL-03_Leave_Policy.pdf#0"
+      ],
+      "question": "What are the standard working hours for shore staff in Bluefin Shipmanagement Pvt. Ltd., and what types of leave are available to shore-based employees?",
+      "reason": "cross-doc facts not verifiable in both sources or duplicate"
+    },
+    {
+      "chunks": [
+        "HR-POL-03_Leave_Policy.pdf#0",
+        "FIN-HR-07_Travel_and_Expense_Policy.pdf#0"
+      ],
+      "question": "What types of leave are available to shore-based employees in the Mumbai, Chennai, and Kochi offices according to HR-POL-03_Leave_Policy.pdf? Additionally, can you provide information about travel arrangements for shore staff as outlined in FIN-HR-07_Travel_and_Expense_Policy.pdf?",
+      "reason": "cross-doc facts not verifiable in both sources or duplicate"
+    },
+    {
+      "chunks": [
+        "FIN-HR-07_Travel_and_Expense_Policy.pdf#0",
+        "HR-POL-03_Leave_Policy.pdf#0"
+      ],
+      "question": "What types of leave are available to shore-based employees in the Mumbai, Chennai, and Kochi offices according to HR-POL-03_Leave_Policy.pdf? Additionally, can business travel by shore staff be booked through the company travel desk if it cannot be booked in time?",
+      "reason": "cross-doc facts not verifiable in both sources or duplicate"
+    },
+    {
+      "chunks": [
+        "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf#4",
+        "HR-POL-03_Leave_Policy.pdf#1"
+      ],
+      "question": "How many working days of annual leave do confirmed employees receive, and what is the minimum advance notice required for applying for more than three consecutive days off?",
+      "reason": "cross-doc facts not verifiable in both sources or duplicate"
+    },
+    {
+      "chunks": [
+        "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf#5",
+        "HR-POL-03_Leave_Policy.pdf#4"
+      ],
+      "question": "Could you explain the timeframe for filing a sexual harassment complaint and how long does it take to resolve such cases?",
+      "reason": "cross-doc facts not verifiable in both sources or duplicate"
+    },
+    {
+      "chunks": [
+        "FIN-HR-07_Travel_and_Expense_Policy.pdf#3",
+        "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf#4"
+      ],
+      "question": "What is the vessel attendance allowance for shore staff, and what are the conditions under which an employee can raise a workplace grievance?",
+      "reason": "cross-doc facts not verifiable in both sources or duplicate"
+    },
+    {
+      "chunks": [
+        "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf#1",
+        "FIN-HR-07_Travel_and_Expense_Policy.pdf#2"
+      ],
+      "question": "What is the night shift allowance for employees rostered on the night shift, and what per diem rate applies to a stay of two nights in Mumbai?",
+      "reason": "cross-doc facts not verifiable in both sources or duplicate"
+    },
+    {
+      "chunks": [
+        "HR-POL-03_Leave_Policy.pdf#5",
+        "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf#4"
+      ],
+      "question": "What is the maximum number of compensatory off days an employee can earn, and how does it relate to their attendance record?",
+      "reason": "cross-doc facts not verifiable in both sources or duplicate"
+    },
+    {
+      "chunks": [
+        "FIN-HR-07_Travel_and_Expense_Policy.pdf#4",
+        "HR-POL-03_Leave_Policy.pdf#4"
+      ],
+      "question": "What is the reimbursement rate for personal conveyance in km per trip, and what are the guidelines for taking casual leave?",
+      "reason": "cross-doc facts not verifiable in both sources or duplicate"
+    },
+    {
+      "chunks": [
+        "HR-POL-03_Leave_Policy.pdf#6",
+        "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf#4"
+      ],
+      "question": "How many days of sick and casual leave are available to an employee on probation from the date of joining, and what is the process for raising a workplace grievance?",
+      "reason": "cross-doc facts not verifiable in both sources or duplicate"
+    },
+    {
+      "chunks": [
+        "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf#3",
+        "FIN-HR-07_Travel_and_Expense_Policy.pdf#2"
+      ],
+      "question": "What is the maximum daily allowance for meals and incidentals when staying in a hotel in non-metro cities, and what is the reimbursement policy for internet expenses?",
+      "reason": "cross-doc facts not verifiable in both sources or duplicate"
+    },
+    {
+      "chunks": [
+        "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf#2",
+        "HR-POL-03_Leave_Policy.pdf#6"
+      ],
+      "question": "Can a hybrid-eligible employee in Fleet Operations Desk request work-from-home days and if so, how many days per week can they work from home?",
+      "reason": "cross-doc facts not verifiable in both sources or duplicate"
+    },
+    {
+      "chunks": [
+        "FIN-HR-07_Travel_and_Expense_Policy.pdf#1",
+        "HR-POL-03_Leave_Policy.pdf#5"
+      ],
+      "question": "What is the travel class for a grade M6 employee on an international flight exceeding 6 hours, and how many compensatory off days can an employee in grade M5 earn if they are asked to work on a weekly off?",
+      "reason": "cross-doc facts not verifiable in both sources or duplicate"
+    },
+    {
+      "chunks": [
+        "HR-POL-03_Leave_Policy.pdf#2",
+        "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf#4"
+      ],
+      "question": "What is the maximum number of days an employee can carry forward into the next leave year, and how long does it take for unused annual leave to lapse?",
+      "reason": "cross-doc facts not verifiable in both sources or duplicate"
+    },
+    {
+      "chunks": [
+        "HR-POL-03_Leave_Policy.pdf#4",
+        "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf#4"
+      ],
+      "question": "What is the duration of paid maternity leave for female employees at Bluefin Shipmanagement Pvt. Ltd., and how does it differ between their first two children versus subsequent children? Additionally, what are the consequences for late arrivals in terms of casual leave?",
+      "reason": "cross-doc facts not verifiable in both sources or duplicate"
+    },
+    {
+      "chunks": [
+        "HR-POL-03_Leave_Policy.pdf#1",
+        "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf#2"
+      ],
+      "question": "What is the minimum advance notice required for applying for annual leave of more than 3 consecutive working days, and what are the eligibility criteria for hybrid work arrangements?",
+      "reason": "cross-doc facts not verifiable in both sources or duplicate"
+    },
+    {
+      "question": "I'm looking to extend my leave balance. Can you give me an estimate of how much additional time I can take off based on the current balances?",
+      "reason": "out-of-scope question looks answerable from docs"
+    },
+    {
+      "question": "I've been away from the office for a few weeks. Can you please confirm if I can still use any of my vacation days?",
+      "reason": "near-miss question is answered by the documents (verified quote)"
+    },
+    {
+      "question": "Could you walk me through our hybrid work rules? How do they apply to employees in Shanghai specifically?",
+      "reason": "out-of-scope question looks answerable from docs"
+    },
+    {
+      "question": "Could you help me understand the grievance procedure for our office in Beijing? I recently had an issue with a coworker and need guidance on reporting it.",
+      "reason": "out-of-scope question looks answerable from docs"
+    }
+  ]
+}

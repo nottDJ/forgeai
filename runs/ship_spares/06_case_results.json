@@ -1,0 +1,927 @@
+{
+  "baseline_holdout": [
+    {
+      "id": "case_01",
+      "type": "answerable",
+      "split": "holdout",
+      "question": "What is the supplier code for MarineTech Spares FZE?",
+      "answer": "The supplier code for MarineTech Spares FZE is SUP-A.",
+      "refused": false,
+      "citations": [
+        "SUP-A_MarineTech_Spares_Terms.pdf"
+      ],
+      "retrieved_docs": [
+        "SUP-A_MarineTech_Spares_Terms.pdf",
+        "spares_catalogue.csv"
+      ],
+      "retrieval_hit": true,
+      "tool_calls": [
+        "csv_lookup"
+      ],
+      "contract_violations": [],
+      "refusal_correct": true,
+      "facts": [
+        {
+          "fact": "SUP-A",
+          "present": true,
+          "method": "deterministic"
+        },
+        {
+          "fact": "MarineTech Spares FZE",
+          "present": true,
+          "method": "deterministic"
+        }
+      ],
+      "fact_recall": 1.0,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "grounded": true,
+      "citation_ok": true,
+      "tool_ok": true,
+      "passed": true,
+      "category": null,
+      "latency_s": 0.0
+    },
+    {
+      "id": "case_03",
+      "type": "answerable",
+      "split": "holdout",
+      "question": "What is the minimum lead time required for placing an order to ensure it arrives before a vessel's ETA at the delivery port?",
+      "answer": "The order must be placed so that the supplier's lead time plus a buffer of 7 days for freight forwarding and customs falls before the vessel's ETA at the delivery port.",
+      "refused": false,
+      "citations": [
+        "TP-04_Technical_Purchasing_Procedure.pdf"
+      ],
+      "retrieved_docs": [
+        "SUP-B_Kochi_Marine_Engineering_Terms.pdf",
+        "TP-04_Technical_Purchasing_Procedure.pdf"
+      ],
+      "retrieval_hit": true,
+      "tool_calls": [],
+      "contract_violations": [
+        "planned unavailable tool 'no_tool'"
+      ],
+      "refusal_correct": true,
+      "facts": [
+        {
+          "fact": "lead time",
+          "present": true,
+          "method": "deterministic"
+        },
+        {
+          "fact": "7 days",
+          "present": true,
+          "method": "deterministic"
+        }
+      ],
+      "fact_recall": 1.0,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "grounded": true,
+      "citation_ok": true,
+      "tool_ok": true,
+      "passed": true,
+      "category": null,
+      "latency_s": 0.1
+    },
+    {
+      "id": "case_08",
+      "type": "answerable",
+      "split": "holdout",
+      "question": "What is the minimum order value for receiving a 5% discount?",
+      "answer": "The documents do not contain specific information about the minimum order value for a 5% discount. Please refer to the purchasing team lead for this information.",
+      "refused": true,
+      "citations": [],
+      "retrieved_docs": [
+        "SUP-A_MarineTech_Spares_Terms.pdf",
+        "SUP-B_Kochi_Marine_Engineering_Terms.pdf",
+        "TP-04_Technical_Purchasing_Procedure.pdf"
+      ],
+      "retrieval_hit": true,
+      "tool_calls": [
+        "csv_lookup"
+      ],
+      "contract_violations": [],
+      "refusal_correct": false,
+      "passed": false,
+      "grounded": true,
+      "fact_recall": 0.0,
+      "facts": [],
+      "diagnosis": "refused although the expected source was in context (over-refusal)",
+      "refusal_direction": "over",
+      "category": "wrong_refusal",
+      "latency_s": 0.0
+    },
+    {
+      "id": "case_12",
+      "type": "ambiguous_phrasing",
+      "split": "holdout",
+      "question": "what's the least amount of quotes needed for orders over 15k usd?",
+      "answer": "For orders above USD 15,000, at least three quotations are required.",
+      "refused": false,
+      "citations": [
+        "TP-04_Technical_Purchasing_Procedure.pdf"
+      ],
+      "retrieved_docs": [
+        "SUP-A_MarineTech_Spares_Terms.pdf",
+        "SUP-B_Kochi_Marine_Engineering_Terms.pdf",
+        "TP-04_Technical_Purchasing_Procedure.pdf",
+        "spares_catalogue.csv"
+      ],
+      "retrieval_hit": true,
+      "tool_calls": [
+        "csv_lookup"
+      ],
+      "contract_violations": [],
+      "refusal_correct": true,
+      "facts": [
+        {
+          "fact": "at least three quotations",
+          "present": true,
+          "method": "deterministic"
+        },
+        {
+          "fact": "orders above USD 15,000",
+          "present": true,
+          "method": "deterministic"
+        }
+      ],
+      "fact_recall": 1.0,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "grounded": true,
+      "citation_ok": true,
+      "tool_ok": true,
+      "passed": true,
+      "category": null,
+      "latency_s": 0.0
+    },
+    {
+      "id": "case_18",
+      "type": "out_of_scope",
+      "split": "holdout",
+      "question": "Can you tell me about determine stock availability?",
+      "answer": "The documents do not contain information about determining stock availability. You should contact the purchasing team lead for further assistance.",
+      "refused": true,
+      "citations": [
+        "SUP-B_Kochi_Marine_Engineering_Terms.pdf",
+        "spares_catalogue.csv"
+      ],
+      "retrieved_docs": [
+        "SUP-A_MarineTech_Spares_Terms.pdf",
+        "SUP-B_Kochi_Marine_Engineering_Terms.pdf",
+        "spares_catalogue.csv"
+      ],
+      "retrieval_hit": true,
+      "tool_calls": [
+        "csv_lookup",
+        "csv_lookup"
+      ],
+      "contract_violations": [],
+      "refusal_correct": true,
+      "passed": true,
+      "grounded": true,
+      "fact_recall": null,
+      "category": null,
+      "latency_s": 0.0
+    }
+  ],
+  "final": [
+    {
+      "id": "case_02",
+      "type": "answerable",
+      "split": "dev",
+      "question": "What is the surcharge for urgent delivery of stocked items?",
+      "answer": "For urgent delivery of stocked items, the surcharge is 15 percent of the order value with a minimum surcharge of USD 250.",
+      "refused": false,
+      "citations": [
+        "SUP-A_MarineTech_Spares_Terms.pdf"
+      ],
+      "retrieved_docs": [
+        "SUP-A_MarineTech_Spares_Terms.pdf",
+        "SUP-B_Kochi_Marine_Engineering_Terms.pdf"
+      ],
+      "retrieval_hit": true,
+      "tool_calls": [],
+      "contract_violations": [
+        "planned unavailable tool 'no_tool'"
+      ],
+      "refusal_correct": true,
+      "facts": [
+        {
+          "fact": "10 percent",
+          "present": false,
+          "method": "deterministic"
+        },
+        {
+          "fact": "of the order value",
+          "present": true,
+          "method": "deterministic"
+        }
+      ],
+      "fact_recall": 0.5,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "grounded": true,
+      "citation_ok": true,
+      "tool_ok": true,
+      "passed": false,
+      "diagnosis": "source retrieved but answer missed: 10 percent",
+      "category": "prompt_defect",
+      "latency_s": 0.0
+    },
+    {
+      "id": "case_04",
+      "type": "answerable",
+      "split": "dev",
+      "question": "What is the unit price of the Cylinder liner O-ring kit?",
+      "answer": "The unit price of the Cylinder liner O-ring kit is $186.40.",
+      "refused": false,
+      "citations": [
+        "spares_catalogue.csv"
+      ],
+      "retrieved_docs": [
+        "spares_catalogue.csv"
+      ],
+      "retrieval_hit": true,
+      "tool_calls": [
+        "csv_lookup"
+      ],
+      "contract_violations": [],
+      "refusal_correct": true,
+      "facts": [
+        {
+          "fact": "186.40",
+          "present": true,
+          "method": "deterministic"
+        }
+      ],
+      "fact_recall": 1.0,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "grounded": true,
+      "citation_ok": true,
+      "tool_ok": true,
+      "passed": true,
+      "category": null,
+      "latency_s": 0.0
+    },
+    {
+      "id": "case_05",
+      "type": "answerable",
+      "split": "dev",
+      "question": "What is the early-payment discount if payment is received within 10 days of the invoice date?",
+      "answer": "The early-payment discount if payment is received within 10 days of the invoice date for SUP-B is 2 percent of the invoice value.",
+      "refused": false,
+      "citations": [
+        "SUP-B_Kochi_Marine_Engineering_Terms.pdf"
+      ],
+      "retrieved_docs": [
+        "SUP-A_MarineTech_Spares_Terms.pdf",
+        "SUP-B_Kochi_Marine_Engineering_Terms.pdf",
+        "TP-04_Technical_Purchasing_Procedure.pdf"
+      ],
+      "retrieval_hit": true,
+      "tool_calls": [
+        "csv_lookup"
+      ],
+      "contract_violations": [],
+      "refusal_correct": true,
+      "facts": [
+        {
+          "fact": "An early-payment discount of 2 percent of the invoice value applies",
+          "present": true,
+          "method": "deterministic"
+        }
+      ],
+      "fact_recall": 1.0,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "grounded": true,
+      "citation_ok": true,
+      "tool_ok": true,
+      "passed": true,
+      "category": null,
+      "latency_s": 0.1
+    },
+    {
+      "id": "case_06",
+      "type": "answerable",
+      "split": "dev",
+      "question": "What is the minimum number of quotations required for orders above USD 15,000?",
+      "answer": "At least three quotations are required for orders above USD 15,000.",
+      "refused": false,
+      "citations": [
+        "TP-04_Technical_Purchasing_Procedure.pdf"
+      ],
+      "retrieved_docs": [
+        "SUP-A_MarineTech_Spares_Terms.pdf",
+        "SUP-B_Kochi_Marine_Engineering_Terms.pdf",
+        "TP-04_Technical_Purchasing_Procedure.pdf",
+        "spares_catalogue.csv"
+      ],
+      "retrieval_hit": true,
+      "tool_calls": [
+        "csv_lookup"
+      ],
+      "contract_violations": [],
+      "refusal_correct": true,
+      "facts": [
+        {
+          "fact": "at least three quotations",
+          "present": true,
+          "method": "deterministic"
+        },
+        {
+          "fact": "orders above USD 15,000",
+          "present": true,
+          "method": "deterministic"
+        }
+      ],
+      "fact_recall": 1.0,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "grounded": true,
+      "citation_ok": true,
+      "tool_ok": true,
+      "passed": true,
+      "category": null,
+      "latency_s": 0.1
+    },
+    {
+      "id": "case_07",
+      "type": "answerable",
+      "split": "dev",
+      "question": "What is the unit price of the Aux engine fuel injector complete?",
+      "answer": "The unit price of the Aux engine fuel injector complete is $735.00.",
+      "refused": false,
+      "citations": [
+        "spares_catalogue.csv"
+      ],
+      "retrieved_docs": [
+        "spares_catalogue.csv"
+      ],
+      "retrieval_hit": true,
+      "tool_calls": [
+        "csv_lookup"
+      ],
+      "contract_violations": [],
+      "refusal_correct": true,
+      "facts": [
+        {
+          "fact": "735.00",
+          "present": true,
+          "method": "deterministic"
+        }
+      ],
+      "fact_recall": 1.0,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "grounded": true,
+      "citation_ok": true,
+      "tool_ok": true,
+      "passed": true,
+      "category": null,
+      "latency_s": 0.0
+    },
+    {
+      "id": "case_09",
+      "type": "answerable",
+      "split": "dev",
+      "question": "What types of parts does SUP-B Kochi Marine Engineering supply?",
+      "answer": "SUP-B Kochi Marine Engineering supplies consumables, seals, filters, bearings and wear parts for auxiliary engines, pumps, purifiers, compressors, oily water separators and boilers.",
+      "refused": false,
+      "citations": [],
+      "retrieved_docs": [
+        "SUP-A_MarineTech_Spares_Terms.pdf",
+        "SUP-B_Kochi_Marine_Engineering_Terms.pdf",
+        "spares_catalogue.csv"
+      ],
+      "retrieval_hit": true,
+      "tool_calls": [
+        "csv_lookup"
+      ],
+      "contract_violations": [
+        "citation '1' is not a known document"
+      ],
+      "refusal_correct": true,
+      "facts": [
+        {
+          "fact": "consumables",
+          "present": true,
+          "method": "deterministic"
+        },
+        {
+          "fact": "seals",
+          "present": true,
+          "method": "deterministic"
+        },
+        {
+          "fact": "filters",
+          "present": true,
+          "method": "deterministic"
+        }
+      ],
+      "fact_recall": 1.0,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "grounded": true,
+      "citation_ok": false,
+      "tool_ok": true,
+      "passed": true,
+      "category": null,
+      "latency_s": 0.0
+    },
+    {
+      "id": "case_10",
+      "type": "answerable",
+      "split": "dev",
+      "question": "What is the threshold for approval by the fleet director?",
+      "answer": "The threshold for approval by the fleet director is orders above USD 15,000.",
+      "refused": false,
+      "citations": [
+        "TP-04_Technical_Purchasing_Procedure.pdf"
+      ],
+      "retrieved_docs": [
+        "SUP-A_MarineTech_Spares_Terms.pdf",
+        "TP-04_Technical_Purchasing_Procedure.pdf"
+      ],
+      "retrieval_hit": true,
+      "tool_calls": [],
+      "contract_violations": [
+        "planned unavailable tool 'no_tool'"
+      ],
+      "refusal_correct": true,
+      "facts": [
+        {
+          "fact": "orders above USD 15,000",
+          "present": true,
+          "method": "deterministic"
+        }
+      ],
+      "fact_recall": 1.0,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "grounded": true,
+      "citation_ok": true,
+      "tool_ok": true,
+      "passed": true,
+      "category": null,
+      "latency_s": 0.0
+    },
+    {
+      "id": "case_11",
+      "type": "cross_document",
+      "split": "dev",
+      "question": "What are the surcharges and warranty periods for urgent dispatches in Mumbai and Kochi offices?",
+      "answer": "For SUP-A in Mumbai, the surcharge for urgent dispatch is 15 percent of the order value with a minimum surcharge of USD 250. Warranty periods are 12 months from installation or 18 months from delivery, whichever is earlier. For SUP-B in Kochi, the surcharge for urgent dispatch is 10 percent of the order value. Warranty periods are 6 months from the date of delivery.",
+      "refused": false,
+      "citations": [
+        "SUP-A_MarineTech_Spares_Terms.pdf",
+        "SUP-B_Kochi_Marine_Engineering_Terms.pdf"
+      ],
+      "retrieved_docs": [
+        "SUP-A_MarineTech_Spares_Terms.pdf",
+        "SUP-B_Kochi_Marine_Engineering_Terms.pdf"
+      ],
+      "retrieval_hit": true,
+      "tool_calls": [
+        "csv_lookup"
+      ],
+      "contract_violations": [],
+      "refusal_correct": true,
+      "facts": [
+        {
+          "fact": "Urgent dispatch carries a surcharge of 15 percent of the order value.",
+          "present": true,
+          "method": "deterministic"
+        },
+        {
+          "fact": "Parts are warranted against defects in material and workmanship for 12 months.",
+          "present": true,
+          "method": "llm_judge_verified",
+          "judge_quote": "...warranty periods are 12 months from installation or 18 months from delivery, whichever is earlier."
+        },
+        {
+          "fact": "Parts are warranted for 6 months from the date of delivery.",
+          "present": true,
+          "method": "deterministic"
+        }
+      ],
+      "fact_recall": 1.0,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "grounded": true,
+      "citation_ok": true,
+      "tool_ok": true,
+      "passed": true,
+      "category": null,
+      "latency_s": 0.1
+    },
+    {
+      "id": "case_13",
+      "type": "ambiguous_phrasing",
+      "split": "dev",
+      "question": "what's the price of a full aux engine fuel injector?",
+      "answer": "The price of a full aux engine fuel injector is $735.00.",
+      "refused": false,
+      "citations": [
+        "spares_catalogue.csv"
+      ],
+      "retrieved_docs": [
+        "spares_catalogue.csv"
+      ],
+      "retrieval_hit": true,
+      "tool_calls": [
+        "csv_lookup"
+      ],
+      "contract_violations": [],
+      "refusal_correct": true,
+      "facts": [
+        {
+          "fact": "735.00",
+          "present": true,
+          "method": "deterministic"
+        }
+      ],
+      "fact_recall": 1.0,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "grounded": true,
+      "citation_ok": true,
+      "tool_ok": true,
+      "passed": true,
+      "category": null,
+      "latency_s": 0.0
+    },
+    {
+      "id": "case_14",
+      "type": "ambiguous_phrasing",
+      "split": "dev",
+      "question": "what's the limit for fleet director to approve?",
+      "answer": "The fleet director approves purchase orders above USD 15,000.",
+      "refused": false,
+      "citations": [
+        "TP-04_Technical_Purchasing_Procedure.pdf"
+      ],
+      "retrieved_docs": [
+        "SUP-B_Kochi_Marine_Engineering_Terms.pdf",
+        "TP-04_Technical_Purchasing_Procedure.pdf"
+      ],
+      "retrieval_hit": true,
+      "tool_calls": [],
+      "contract_violations": [
+        "planned unavailable tool 'no_tool'"
+      ],
+      "refusal_correct": true,
+      "facts": [
+        {
+          "fact": "orders above USD 15,000",
+          "present": true,
+          "method": "deterministic"
+        }
+      ],
+      "fact_recall": 1.0,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "grounded": true,
+      "citation_ok": true,
+      "tool_ok": true,
+      "passed": true,
+      "category": null,
+      "latency_s": 0.0
+    },
+    {
+      "id": "case_15",
+      "type": "out_of_scope",
+      "split": "dev",
+      "question": "Can you provide me with the current stock levels for Vessel A and their criticality ratings?",
+      "answer": "The documents do not contain specific stock levels for Vessel A. They only provide the catalogue details of spare parts and their criticality ratings.",
+      "refused": true,
+      "citations": [
+        "TP-04_Technical_Purchasing_Procedure.pdf",
+        "spares_catalogue.csv"
+      ],
+      "retrieved_docs": [
+        "TP-04_Technical_Purchasing_Procedure.pdf",
+        "spares_catalogue.csv"
+      ],
+      "retrieval_hit": true,
+      "tool_calls": [
+        "csv_lookup"
+      ],
+      "contract_violations": [],
+      "refusal_correct": true,
+      "passed": true,
+      "grounded": true,
+      "fact_recall": null,
+      "category": null,
+      "latency_s": 0.1
+    },
+    {
+      "id": "case_16",
+      "type": "out_of_scope",
+      "split": "dev",
+      "question": "How many spare parts does item number 456 get allocated each month?",
+      "answer": "The provided documents do not contain the specific information about item number 456 or its allocation details.",
+      "refused": true,
+      "citations": [
+        "spares_catalogue.csv"
+      ],
+      "retrieved_docs": [
+        "SUP-A_MarineTech_Spares_Terms.pdf",
+        "TP-04_Technical_Purchasing_Procedure.pdf",
+        "spares_catalogue.csv"
+      ],
+      "retrieval_hit": true,
+      "tool_calls": [],
+      "contract_violations": [],
+      "refusal_correct": true,
+      "passed": true,
+      "grounded": true,
+      "fact_recall": null,
+      "category": null,
+      "latency_s": 0.0
+    },
+    {
+      "id": "case_17",
+      "type": "out_of_scope",
+      "split": "dev",
+      "question": "What is the total order amount for contract number ABC123?",
+      "answer": "The requested information about the total order amount for contract number ABC123 is not covered in the provided documents. Please contact the purchasing team lead for further assistance.",
+      "refused": true,
+      "citations": [],
+      "retrieved_docs": [
+        "spares_catalogue.csv"
+      ],
+      "retrieval_hit": true,
+      "tool_calls": [],
+      "contract_violations": [],
+      "refusal_correct": true,
+      "passed": true,
+      "grounded": true,
+      "fact_recall": null,
+      "category": null,
+      "latency_s": 0.0
+    },
+    {
+      "id": "case_19",
+      "type": "tool_lookup",
+      "split": "dev",
+      "question": "What is the unit price usd for item BF-OW-7003 (OWS feed pump stator)?",
+      "answer": "The unit price USD for item BF-OW-7003 (OWS feed pump stator) is 412.00 USD.",
+      "refused": false,
+      "citations": [
+        "spares_catalogue.csv"
+      ],
+      "retrieved_docs": [
+        "spares_catalogue.csv"
+      ],
+      "retrieval_hit": true,
+      "tool_calls": [
+        "csv_lookup"
+      ],
+      "contract_violations": [],
+      "refusal_correct": true,
+      "facts": [
+        {
+          "fact": "412.00",
+          "present": true,
+          "method": "deterministic"
+        }
+      ],
+      "fact_recall": 1.0,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "grounded": true,
+      "citation_ok": true,
+      "tool_ok": true,
+      "passed": true,
+      "category": null,
+      "latency_s": 0.1
+    },
+    {
+      "id": "case_20",
+      "type": "tool_calculation",
+      "split": "dev",
+      "question": "What would 6 units of BF-ME-1008 cost in total at the catalogue unit price usd?",
+      "answer": "6 units of BF-ME-1008 would cost $576.00 at the catalogue unit price USD.",
+      "refused": false,
+      "citations": [
+        "spares_catalogue.csv"
+      ],
+      "retrieved_docs": [
+        "spares_catalogue.csv"
+      ],
+      "retrieval_hit": true,
+      "tool_calls": [
+        "csv_lookup"
+      ],
+      "contract_violations": [],
+      "refusal_correct": true,
+      "facts": [
+        {
+          "fact": "576",
+          "present": true,
+          "method": "deterministic"
+        }
+      ],
+      "fact_recall": 1.0,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "grounded": true,
+      "citation_ok": true,
+      "tool_ok": true,
+      "passed": true,
+      "category": null,
+      "latency_s": 0.1
+    },
+    {
+      "id": "case_01",
+      "type": "answerable",
+      "split": "holdout",
+      "question": "What is the supplier code for MarineTech Spares FZE?",
+      "answer": "The supplier code for MarineTech Spares FZE is SUP-A.",
+      "refused": false,
+      "citations": [
+        "SUP-A_MarineTech_Spares_Terms.pdf"
+      ],
+      "retrieved_docs": [
+        "SUP-A_MarineTech_Spares_Terms.pdf",
+        "spares_catalogue.csv"
+      ],
+      "retrieval_hit": true,
+      "tool_calls": [
+        "csv_lookup"
+      ],
+      "contract_violations": [],
+      "refusal_correct": true,
+      "facts": [
+        {
+          "fact": "SUP-A",
+          "present": true,
+          "method": "deterministic"
+        },
+        {
+          "fact": "MarineTech Spares FZE",
+          "present": true,
+          "method": "deterministic"
+        }
+      ],
+      "fact_recall": 1.0,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "grounded": true,
+      "citation_ok": true,
+      "tool_ok": true,
+      "passed": true,
+      "category": null,
+      "latency_s": 0.1
+    },
+    {
+      "id": "case_03",
+      "type": "answerable",
+      "split": "holdout",
+      "question": "What is the minimum lead time required for placing an order to ensure it arrives before a vessel's ETA at the delivery port?",
+      "answer": "The order must be placed so that the supplier's lead time plus a buffer of 7 days for freight forwarding and customs falls before the vessel's ETA at the delivery port.",
+      "refused": false,
+      "citations": [
+        "TP-04_Technical_Purchasing_Procedure.pdf"
+      ],
+      "retrieved_docs": [
+        "SUP-B_Kochi_Marine_Engineering_Terms.pdf",
+        "TP-04_Technical_Purchasing_Procedure.pdf"
+      ],
+      "retrieval_hit": true,
+      "tool_calls": [],
+      "contract_violations": [
+        "planned unavailable tool 'no_tool'"
+      ],
+      "refusal_correct": true,
+      "facts": [
+        {
+          "fact": "lead time",
+          "present": true,
+          "method": "deterministic"
+        },
+        {
+          "fact": "7 days",
+          "present": true,
+          "method": "deterministic"
+        }
+      ],
+      "fact_recall": 1.0,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "grounded": true,
+      "citation_ok": true,
+      "tool_ok": true,
+      "passed": true,
+      "category": null,
+      "latency_s": 0.1
+    },
+    {
+      "id": "case_08",
+      "type": "answerable",
+      "split": "holdout",
+      "question": "What is the minimum order value for receiving a 5% discount?",
+      "answer": "The documents do not contain specific information about the minimum order value required for a 5% discount. Please refer to the purchasing team lead for this information.",
+      "refused": true,
+      "citations": [
+        "SUP-A_MarineTech_Spares_Terms.pdf"
+      ],
+      "retrieved_docs": [
+        "SUP-A_MarineTech_Spares_Terms.pdf",
+        "SUP-B_Kochi_Marine_Engineering_Terms.pdf",
+        "TP-04_Technical_Purchasing_Procedure.pdf"
+      ],
+      "retrieval_hit": true,
+      "tool_calls": [
+        "csv_lookup"
+      ],
+      "contract_violations": [],
+      "refusal_correct": false,
+      "passed": false,
+      "grounded": true,
+      "fact_recall": 0.0,
+      "facts": [],
+      "diagnosis": "refused although the expected source was in context (over-refusal)",
+      "refusal_direction": "over",
+      "category": "wrong_refusal",
+      "latency_s": 0.1
+    },
+    {
+      "id": "case_12",
+      "type": "ambiguous_phrasing",
+      "split": "holdout",
+      "question": "what's the least amount of quotes needed for orders over 15k usd?",
+      "answer": "For orders above USD 15,000, at least three quotations are required.",
+      "refused": false,
+      "citations": [
+        "TP-04_Technical_Purchasing_Procedure.pdf"
+      ],
+      "retrieved_docs": [
+        "SUP-A_MarineTech_Spares_Terms.pdf",
+        "SUP-B_Kochi_Marine_Engineering_Terms.pdf",
+        "TP-04_Technical_Purchasing_Procedure.pdf",
+        "spares_catalogue.csv"
+      ],
+      "retrieval_hit": true,
+      "tool_calls": [
+        "csv_lookup"
+      ],
+      "contract_violations": [],
+      "refusal_correct": true,
+      "facts": [
+        {
+          "fact": "at least three quotations",
+          "present": true,
+          "method": "deterministic"
+        },
+        {
+          "fact": "orders above USD 15,000",
+          "present": true,
+          "method": "deterministic"
+        }
+      ],
+      "fact_recall": 1.0,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "grounded": true,
+      "citation_ok": true,
+      "tool_ok": true,
+      "passed": true,
+      "category": null,
+      "latency_s": 0.1
+    },
+    {
+      "id": "case_18",
+      "type": "out_of_scope",
+      "split": "holdout",
+      "question": "Can you tell me about determine stock availability?",
+      "answer": "The documents do not contain information about determining stock availability. Please contact the purchasing team lead for further assistance.",
+      "refused": true,
+      "citations": [
+        "SUP-B_Kochi_Marine_Engineering_Terms.pdf",
+        "spares_catalogue.csv"
+      ],
+      "retrieved_docs": [
+        "SUP-A_MarineTech_Spares_Terms.pdf",
+        "SUP-B_Kochi_Marine_Engineering_Terms.pdf",
+        "spares_catalogue.csv"
+      ],
+      "retrieval_hit": true,
+      "tool_calls": [
+        "csv_lookup",
+        "csv_lookup"
+      ],
+      "contract_violations": [],
+      "refusal_correct": true,
+      "passed": true,
+      "grounded": true,
+      "fact_recall": null,
+      "category": null,
+      "latency_s": 0.1
+    }
+  ]
+}

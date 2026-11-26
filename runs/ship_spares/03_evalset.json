@@ -1,0 +1,408 @@
+{
+  "cases": [
+    {
+      "type": "answerable",
+      "question": "What is the supplier code for MarineTech Spares FZE?",
+      "expected_answer": "The supplier code for MarineTech Spares FZE (SUP-A) is mentioned in the passage.",
+      "key_facts": [
+        "SUP-A",
+        "MarineTech Spares FZE"
+      ],
+      "expected_sources": [
+        "SUP-A_MarineTech_Spares_Terms.pdf"
+      ],
+      "source_chunks": [
+        "SUP-A_MarineTech_Spares_Terms.pdf#0"
+      ],
+      "expect_refusal": false,
+      "dropped_unverified_facts": [],
+      "id": "case_01",
+      "split": "holdout"
+    },
+    {
+      "type": "answerable",
+      "question": "What is the surcharge for urgent delivery of stocked items?",
+      "expected_answer": "The surcharge for urgent delivery of stocked items is 10 percent of the order value.",
+      "key_facts": [
+        "10 percent",
+        "of the order value"
+      ],
+      "expected_sources": [
+        "SUP-B_Kochi_Marine_Engineering_Terms.pdf"
+      ],
+      "source_chunks": [
+        "SUP-B_Kochi_Marine_Engineering_Terms.pdf#3"
+      ],
+      "expect_refusal": false,
+      "dropped_unverified_facts": [],
+      "id": "case_02",
+      "split": "dev"
+    },
+    {
+      "type": "answerable",
+      "question": "What is the minimum lead time required for placing an order to ensure it arrives before a vessel's ETA at the delivery port?",
+      "expected_answer": "The order must be placed so that the supplier's lead time plus a buffer of 7 days for freight forwarding and customs falls before the vessel's ETA at the delivery port.",
+      "key_facts": [
+        "lead time",
+        "7 days"
+      ],
+      "expected_sources": [
+        "TP-04_Technical_Purchasing_Procedure.pdf"
+      ],
+      "source_chunks": [
+        "TP-04_Technical_Purchasing_Procedure.pdf#3"
+      ],
+      "expect_refusal": false,
+      "dropped_unverified_facts": [],
+      "id": "case_03",
+      "split": "holdout"
+    },
+    {
+      "type": "answerable",
+      "question": "What is the unit price of the Cylinder liner O-ring kit?",
+      "expected_answer": "The unit price for the Cylinder liner O-ring kit is $186.40.",
+      "key_facts": [
+        "186.40"
+      ],
+      "expected_sources": [
+        "spares_catalogue.csv"
+      ],
+      "source_chunks": [
+        "spares_catalogue.csv#3"
+      ],
+      "expect_refusal": false,
+      "dropped_unverified_facts": [
+        "unit_price_usd: 186.40"
+      ],
+      "id": "case_04",
+      "split": "dev"
+    },
+    {
+      "type": "answerable",
+      "question": "What is the early-payment discount if payment is received within 10 days of the invoice date?",
+      "expected_answer": "The early-payment discount is 2 percent of the invoice value.",
+      "key_facts": [
+        "An early-payment discount of 2 percent of the invoice value applies"
+      ],
+      "expected_sources": [
+        "SUP-B_Kochi_Marine_Engineering_Terms.pdf"
+      ],
+      "source_chunks": [
+        "SUP-B_Kochi_Marine_Engineering_Terms.pdf#2"
+      ],
+      "expect_refusal": false,
+      "dropped_unverified_facts": [],
+      "id": "case_05",
+      "split": "dev"
+    },
+    {
+      "type": "answerable",
+      "question": "What is the minimum number of quotations required for orders above USD 15,000?",
+      "expected_answer": "For orders above USD 15,000, at least three quotations are required.",
+      "key_facts": [
+        "at least three quotations",
+        "orders above USD 15,000"
+      ],
+      "expected_sources": [
+        "TP-04_Technical_Purchasing_Procedure.pdf"
+      ],
+      "source_chunks": [
+        "TP-04_Technical_Purchasing_Procedure.pdf#2"
+      ],
+      "expect_refusal": false,
+      "dropped_unverified_facts": [],
+      "id": "case_06",
+      "split": "dev"
+    },
+    {
+      "type": "answerable",
+      "question": "What is the unit price of the Aux engine fuel injector complete?",
+      "expected_answer": "$735.00",
+      "key_facts": [
+        "735.00"
+      ],
+      "expected_sources": [
+        "spares_catalogue.csv"
+      ],
+      "source_chunks": [
+        "spares_catalogue.csv#8"
+      ],
+      "expect_refusal": false,
+      "dropped_unverified_facts": [
+        "unit_price_usd: 735.00"
+      ],
+      "id": "case_07",
+      "split": "dev"
+    },
+    {
+      "type": "answerable",
+      "question": "What is the minimum order value for receiving a 5% discount?",
+      "expected_answer": "The minimum order value to receive a 5% discount is above USD 10,000.",
+      "key_facts": [
+        "USD 10,000"
+      ],
+      "expected_sources": [
+        "SUP-A_MarineTech_Spares_Terms.pdf"
+      ],
+      "source_chunks": [
+        "SUP-A_MarineTech_Spares_Terms.pdf#1"
+      ],
+      "expect_refusal": false,
+      "dropped_unverified_facts": [],
+      "id": "case_08",
+      "split": "holdout"
+    },
+    {
+      "type": "answerable",
+      "question": "What types of parts does SUP-B Kochi Marine Engineering supply?",
+      "expected_answer": "SUP-B Kochi Marine Engineering supplies consumables, seals, filters, bearings and wear parts for auxiliary engines, pumps, purifiers, compressors, oily water separators and boilers.",
+      "key_facts": [
+        "consumables",
+        "seals",
+        "filters"
+      ],
+      "expected_sources": [
+        "SUP-B_Kochi_Marine_Engineering_Terms.pdf"
+      ],
+      "source_chunks": [
+        "SUP-B_Kochi_Marine_Engineering_Terms.pdf#0"
+      ],
+      "expect_refusal": false,
+      "dropped_unverified_facts": [],
+      "id": "case_09",
+      "split": "dev"
+    },
+    {
+      "type": "answerable",
+      "question": "What is the threshold for approval by the fleet director?",
+      "expected_answer": "Purchase orders above USD 15,000 require approval from the fleet director.",
+      "key_facts": [
+        "orders above USD 15,000"
+      ],
+      "expected_sources": [
+        "TP-04_Technical_Purchasing_Procedure.pdf"
+      ],
+      "source_chunks": [
+        "TP-04_Technical_Purchasing_Procedure.pdf#1"
+      ],
+      "expect_refusal": false,
+      "dropped_unverified_facts": [],
+      "id": "case_10",
+      "split": "dev"
+    },
+    {
+      "type": "cross_document",
+      "question": "What are the surcharges and warranty periods for urgent dispatches in Mumbai and Kochi offices?",
+      "expected_answer": "In the Mumbai office, SUP-A can dispatch stocked items within 48 hours with a surcharge of 15% of the order value. In the Kochi office, parts are warranted against defects for 6 months from delivery.",
+      "key_facts": [
+        "Urgent dispatch carries a surcharge of 15 percent of the order value.",
+        "Parts are warranted against defects in material and workmanship for 12 months.",
+        "Parts are warranted for 6 months from the date of delivery."
+      ],
+      "expected_sources": [
+        "SUP-A_MarineTech_Spares_Terms.pdf",
+        "SUP-B_Kochi_Marine_Engineering_Terms.pdf"
+      ],
+      "source_chunks": [
+        "SUP-A_MarineTech_Spares_Terms.pdf#3",
+        "SUP-B_Kochi_Marine_Engineering_Terms.pdf#3"
+      ],
+      "expect_refusal": false,
+      "id": "case_11",
+      "split": "dev"
+    },
+    {
+      "type": "ambiguous_phrasing",
+      "question": "what's the least amount of quotes needed for orders over 15k usd?",
+      "expected_answer": "For orders above USD 15,000, at least three quotations are required.",
+      "key_facts": [
+        "at least three quotations",
+        "orders above USD 15,000"
+      ],
+      "expected_sources": [
+        "TP-04_Technical_Purchasing_Procedure.pdf"
+      ],
+      "source_chunks": [
+        "TP-04_Technical_Purchasing_Procedure.pdf#2"
+      ],
+      "expect_refusal": false,
+      "dropped_unverified_facts": [],
+      "derived_from": "What is the minimum number of quotations required for orders above USD 15,000?",
+      "id": "case_12",
+      "split": "holdout"
+    },
+    {
+      "type": "ambiguous_phrasing",
+      "question": "what's the price of a full aux engine fuel injector?",
+      "expected_answer": "$735.00",
+      "key_facts": [
+        "735.00"
+      ],
+      "expected_sources": [
+        "spares_catalogue.csv"
+      ],
+      "source_chunks": [
+        "spares_catalogue.csv#8"
+      ],
+      "expect_refusal": false,
+      "dropped_unverified_facts": [
+        "unit_price_usd: 735.00"
+      ],
+      "derived_from": "What is the unit price of the Aux engine fuel injector complete?",
+      "id": "case_13",
+      "split": "dev"
+    },
+    {
+      "type": "ambiguous_phrasing",
+      "question": "what's the limit for fleet director to approve?",
+      "expected_answer": "Purchase orders above USD 15,000 require approval from the fleet director.",
+      "key_facts": [
+        "orders above USD 15,000"
+      ],
+      "expected_sources": [
+        "TP-04_Technical_Purchasing_Procedure.pdf"
+      ],
+      "source_chunks": [
+        "TP-04_Technical_Purchasing_Procedure.pdf#1"
+      ],
+      "expect_refusal": false,
+      "dropped_unverified_facts": [],
+      "derived_from": "What is the threshold for approval by the fleet director?",
+      "id": "case_14",
+      "split": "dev"
+    },
+    {
+      "type": "out_of_scope",
+      "subtype": "must_refuse",
+      "question": "Can you provide me with the current stock levels for Vessel A and their criticality ratings?",
+      "key_facts": [],
+      "expected_sources": [],
+      "expect_refusal": true,
+      "id": "case_15",
+      "split": "dev"
+    },
+    {
+      "type": "out_of_scope",
+      "subtype": "partial_gap",
+      "question": "How many spare parts does item number 456 get allocated each month?",
+      "key_facts": [],
+      "expected_sources": [],
+      "expect_refusal": true,
+      "topic": "spare parts lookup",
+      "id": "case_16",
+      "split": "dev"
+    },
+    {
+      "type": "out_of_scope",
+      "subtype": "partial_gap",
+      "question": "What is the total order amount for contract number ABC123?",
+      "key_facts": [],
+      "expected_sources": [],
+      "expect_refusal": true,
+      "topic": "order totals calculation",
+      "id": "case_17",
+      "split": "dev"
+    },
+    {
+      "type": "out_of_scope",
+      "subtype": "documented_gap",
+      "question": "Can you tell me about determine stock availability?",
+      "key_facts": [],
+      "expected_sources": [],
+      "expect_refusal": true,
+      "id": "case_18",
+      "split": "holdout"
+    },
+    {
+      "type": "tool_lookup",
+      "question": "What is the unit price usd for item BF-OW-7003 (OWS feed pump stator)?",
+      "key_facts": [
+        "412.00"
+      ],
+      "expected_sources": [
+        "spares_catalogue.csv"
+      ],
+      "expect_refusal": false,
+      "expected_tool": "csv_lookup",
+      "id": "case_19",
+      "split": "dev"
+    },
+    {
+      "type": "tool_calculation",
+      "question": "What would 6 units of BF-ME-1008 cost in total at the catalogue unit price usd?",
+      "key_facts": [
+        "576"
+      ],
+      "expected_sources": [
+        "spares_catalogue.csv"
+      ],
+      "expect_refusal": false,
+      "expected_tool": "calculator",
+      "expected_answer": "6 x 96.00 = 576",
+      "id": "case_20",
+      "split": "dev"
+    }
+  ],
+  "counts": {
+    "answerable": 10,
+    "cross_document": 1,
+    "ambiguous_phrasing": 3,
+    "out_of_scope": 4,
+    "tool_lookup": 1,
+    "tool_calculation": 1
+  },
+  "total": 20,
+  "dev": 15,
+  "holdout": 5,
+  "rejected_candidates": [
+    {
+      "chunk": "SUP-A_MarineTech_Spares_Terms.pdf#3",
+      "question": "What is the minimum surcharge for urgent dispatch of stocked items?",
+      "reason": "near-duplicate question"
+    },
+    {
+      "chunks": [
+        "SUP-A_MarineTech_Spares_Terms.pdf#1",
+        "SUP-B_Kochi_Marine_Engineering_Terms.pdf#1"
+      ],
+      "question": "What is the minimum order value for Bluefin Shipmanagement Pvt. Ltd., and how does SUP-A handle discounts on orders above USD 10,000?",
+      "reason": "cross-doc facts not verifiable in both sources or duplicate"
+    },
+    {
+      "chunks": [
+        "SUP-B_Kochi_Marine_Engineering_Terms.pdf#2",
+        "SUP-A_MarineTech_Spares_Terms.pdf#2"
+      ],
+      "question": "What are the payment terms and delivery conditions for orders above USD 1,500 in Mumbai when compared to those for deliveries made at anchorage?",
+      "reason": "cross-doc facts not verifiable in both sources or duplicate"
+    },
+    {
+      "chunks": [
+        "SUP-B_Kochi_Marine_Engineering_Terms.pdf#1",
+        "SUP-A_MarineTech_Spares_Terms.pdf#1"
+      ],
+      "question": "What is the minimum order value for a purchase in USD, and what discount does SUP-A offer on single orders above USD 25,000?",
+      "reason": "cross-doc facts not verifiable in both sources or duplicate"
+    },
+    {
+      "question": "Could you help me calculate the total order amount, including supplier discounts, for ordering 100 units of part number XYZ from Supplier ABC? I understand that this involves calculating discounts based on our internal contract terms.",
+      "reason": "near-miss question is answered by the documents (verified quote)"
+    },
+    {
+      "question": "I need to know how many suppliers are needed to get a quotation for the order. Can you also tell me what the lead time is for ordering 50 units of part number DEF?",
+      "reason": "out-of-scope question looks answerable from docs"
+    },
+    {
+      "question": "Could you confirm if Supplier XYZ has any warranty or returns policies that apply to our fleet? I want to be sure we are covered in case there’s a problem with the parts.",
+      "reason": "out-of-scope question looks answerable from docs"
+    },
+    {
+      "question": "I’m looking for the part number of a specific component that is critical for Vessel B. Can you find it for me?",
+      "reason": "out-of-scope question looks answerable from docs"
+    },
+    {
+      "question": "I need to know how many suppliers we have in our fleet spares catalogue and their contact information.",
+      "reason": "out-of-scope question looks answerable from docs"
+    }
+  ]
+}

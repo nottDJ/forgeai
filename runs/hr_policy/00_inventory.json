@@ -1,0 +1,59 @@
+{
+  "documents": [
+    {
+      "doc_id": "FIN-HR-07_Travel_and_Expense_Policy.pdf",
+      "kind": "pdf",
+      "words": 518,
+      "pages": 2,
+      "headings": [
+        "1. Scope",
+        "2. Travel Class by Grade",
+        "3. Hotel Accommodation",
+        "4. Per Diem",
+        "5. Vessel Attendance Allowance",
+        "6. Local Conveyance",
+        "7. Travel Advance",
+        "8. Expense Claims and Approval",
+        "9. Non-reimbursable Items"
+      ],
+      "opening": "Travel and Expense Policy (FIN-HR-07) Bluefin Shipmanagement Pvt. Ltd. | Version 2.3 | Effective 1 January 2026 1. Scope This policy covers business travel by shore staff, including travel to attend vessels in port, dry-docks, vendor sites, training and client meetings. All bookings are made through the company travel desk unless the travel desk confirms in writing that it cannot"
+    },
+    {
+      "doc_id": "HR-POL-03_Leave_Policy.pdf",
+      "kind": "pdf",
+      "words": 665,
+      "pages": 2,
+      "headings": [
+        "1. Purpose and Applicability",
+        "2. Annual Leave",
+        "3. Carry Forward and Encashment",
+        "4. Sick Leave",
+        "5. Casual Leave",
+        "6. Parental Leave",
+        "7. Bereavement Leave",
+        "8. Compensatory Off",
+        "9. Probation",
+        "10. Leave Without Pay"
+      ],
+      "opening": "Leave Policy for Shore Staff (HR-POL-03) Bluefin Shipmanagement Pvt. Ltd. | Version 4.1 | Effective 1 April 2026 1. Purpose and Applicability This policy sets out the types of leave available to shore-based employees of Bluefin Shipmanagement Pvt. Ltd. working in the Mumbai, Chennai and Kochi offices. It does not apply to seafarers on articles, whose leave is governed by"
+    },
+    {
+      "doc_id": "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf",
+      "kind": "pdf",
+      "words": 425,
+      "pages": 1,
+      "headings": [
+        "1. Working Hours",
+        "2. Fleet Operations Desk",
+        "3. Hybrid Work Eligibility",
+        "4. Hybrid Work Expenses",
+        "5. Attendance",
+        "6. Grievance Redressal",
+        "7. Prevention of Sexual Harassment (POSH)"
+      ],
+      "opening": "Working Hours, Hybrid Work and Grievance Policy (HR-POL-05) Bluefin Shipmanagement Pvt. Ltd. | Version 1.6 | Effective 1 July 2025 1. Working Hours The standard working day for shore staff is 9 hours including a 1-hour lunch break, Monday to Friday. Core hours, when all employees must be available, are 10:00 to 16:00 IST. Employees may choose a start time"
+    }
+  ],
+  "total_words": 1608,
+  "has_csv": false
+}

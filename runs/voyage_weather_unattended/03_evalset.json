@@ -1,0 +1,134 @@
+{
+  "cases": [
+    {
+      "type": "answerable",
+      "question": "What are the thresholds for raising a heavy weather alert when navigating Bluefin-managed vessels?",
+      "expected_answer": "When planning a passage and when heavy weather is forecast, a heavy weather alert must be raised if the planned route shows sustained wind of Beaufort force 8 (34 knots) or more, or a significant wave height of 5 metres or more. For vessels below 20,000 DWT, the thresholds are Beaufort force 7 (28 knots) and a significant wave height of 4 metres.",
+      "key_facts": [
+        "Beaufort force 8",
+        "34 knots",
+        "significant wave height of 5 metres"
+      ],
+      "expected_sources": [
+        "passage_planning_guidelines.md"
+      ],
+      "source_chunks": [
+        "passage_planning_guidelines.md#0"
+      ],
+      "expect_refusal": false,
+      "dropped_unverified_facts": [],
+      "id": "case_01",
+      "split": "holdout"
+    },
+    {
+      "type": "answerable",
+      "question": "How many hours before arrival should the officer of the watch complete the port arrival checklist?",
+      "expected_answer": "At least 24 hours before arrival the officer of the watch completes the port arrival checklist.",
+      "key_facts": [
+        "at least 24 hours",
+        "officer of the watch"
+      ],
+      "expected_sources": [
+        "passage_planning_guidelines.md"
+      ],
+      "source_chunks": [
+        "passage_planning_guidelines.md#2"
+      ],
+      "expect_refusal": false,
+      "dropped_unverified_facts": [],
+      "id": "case_02",
+      "split": "dev"
+    },
+    {
+      "type": "answerable",
+      "question": "How long does the master have to inform the Marine Superintendent and Fleet Operations Desk after receiving a heavy weather alert?",
+      "expected_answer": "The master must inform the Marine Superintendent and the Fleet Operations Desk by email within 2 hours of a heavy weather alert.",
+      "key_facts": [
+        "2 hours"
+      ],
+      "expected_sources": [
+        "passage_planning_guidelines.md"
+      ],
+      "source_chunks": [
+        "passage_planning_guidelines.md#1"
+      ],
+      "expect_refusal": false,
+      "dropped_unverified_facts": [
+        "[passage_planning_guidelines.md | 3. Informing the Office / 4. Route Deviation]"
+      ],
+      "id": "case_03",
+      "split": "dev"
+    },
+    {
+      "type": "ambiguous_phrasing",
+      "question": "When do I tell the Marine Sup and Fleet Ops about a heavy weather alert?",
+      "expected_answer": "The master must inform the Marine Superintendent and the Fleet Operations Desk by email within 2 hours of a heavy weather alert.",
+      "key_facts": [
+        "2 hours"
+      ],
+      "expected_sources": [
+        "passage_planning_guidelines.md"
+      ],
+      "source_chunks": [
+        "passage_planning_guidelines.md#1"
+      ],
+      "expect_refusal": false,
+      "dropped_unverified_facts": [
+        "[passage_planning_guidelines.md | 3. Informing the Office / 4. Route Deviation]"
+      ],
+      "derived_from": "How long does the master have to inform the Marine Superintendent and Fleet Operations Desk after receiving a heavy weather alert?",
+      "id": "case_04",
+      "split": "dev"
+    },
+    {
+      "type": "out_of_scope",
+      "subtype": "must_refuse",
+      "question": "What are the new safety protocols for navigating through heavy fog? Please refer to the latest industry guidelines.",
+      "key_facts": [],
+      "expected_sources": [],
+      "expect_refusal": true,
+      "id": "case_05",
+      "split": "dev"
+    },
+    {
+      "type": "out_of_scope",
+      "subtype": "near_miss",
+      "question": "Could you provide a detailed calculation of wind speeds and directions based on current conditions at our destination port? I need this information to plan my route.",
+      "key_facts": [],
+      "expected_sources": [],
+      "expect_refusal": true,
+      "id": "case_06",
+      "split": "dev"
+    },
+    {
+      "type": "out_of_scope",
+      "subtype": "partial_gap",
+      "question": "{Passage Planning} How many hours of safe following distance should I maintain from the vessel ahead in heavy weather conditions?",
+      "key_facts": [],
+      "expected_sources": [],
+      "expect_refusal": true,
+      "topic": "Passage Planning",
+      "id": "case_07",
+      "split": "dev"
+    },
+    {
+      "type": "out_of_scope",
+      "subtype": "documented_gap",
+      "question": "Can you tell me about check against thresholds?",
+      "key_facts": [],
+      "expected_sources": [],
+      "expect_refusal": true,
+      "id": "case_08",
+      "split": "holdout"
+    }
+  ],
+  "counts": {
+    "answerable": 3,
+    "ambiguous_phrasing": 1,
+    "out_of_scope": 4
+  },
+  "total": 8,
+  "dev": 6,
+  "holdout": 2,
+  "rejected_candidates": []
+}

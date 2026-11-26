@@ -1,0 +1,23 @@
+[
+  {
+    "iteration": 0,
+    "change": "baseline (generated definition)",
+    "dev": {
+      "cases": 6,
+      "passed": 6,
+      "pass_rate": 1.0,
+      "by_type": {
+        "answerable": "2/2",
+        "ambiguous_phrasing": "1/1",
+        "out_of_scope": "3/3"
+      },
+      "failure_categories": {},
+      "retrieval_hit_rate": 1.0,
+      "grounded_rate": 1.0,
+      "mean_fact_recall": 1.0,
+      "refusal_accuracy": 1.0,
+      "contract_violations": 3
+    },
+    "tokens_used": 0
+  }
+]

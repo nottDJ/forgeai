@@ -1,0 +1,194 @@
+{
+  "topics": [
+    {
+      "topic": "Leave balances",
+      "key_terms": [
+        "leave",
+        "balances"
+      ],
+      "key_terms_in_corpus": [
+        "leave",
+        "balances"
+      ],
+      "unanswered_example": "{topic_1_question}",
+      "key_term_passages": 8,
+      "verdict": "partial",
+      "questions": [
+        "{topic_1_question}",
+        "What do the documents say about Leave balances?"
+      ],
+      "evidence_quote": "Leave balances... may be carried forward into the next leave year. Any balance above 10 days lapses on 31 December unless the Head of HR has approved an exception in writing because of business requirements",
+      "evidence_docs": [
+        "FIN-HR-07_Travel_and_Expense_Policy.pdf",
+        "HR-POL-03_Leave_Policy.pdf",
+        "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf"
+      ],
+      "reason": "",
+      "checks": []
+    },
+    {
+      "topic": "Travel claims",
+      "key_terms": [
+        "travel",
+        "claims"
+      ],
+      "key_terms_in_corpus": [
+        "travel",
+        "claims"
+      ],
+      "unanswered_example": "{topic_2_question}",
+      "key_term_passages": 7,
+      "verdict": "partial",
+      "questions": [
+        "{topic_2_question}",
+        "What do the documents say about Travel claims?"
+      ],
+      "evidence_quote": "Travel and Expense Policy (FIN-HR-07) covers business travel by shore staff, including travel to attend vessels in port, dry-docks, vendor sites, training and client meetings",
+      "evidence_docs": [
+        "FIN-HR-07_Travel_and_Expense_Policy.pdf",
+        "HR-POL-03_Leave_Policy.pdf",
+        "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf"
+      ],
+      "reason": "",
+      "checks": []
+    },
+    {
+      "topic": "Hybrid work rules",
+      "key_terms": [
+        "hybrid"
+      ],
+      "key_terms_in_corpus": [
+        "hybrid"
+      ],
+      "key_term_passages": 5,
+      "verdict": "partial",
+      "questions": [
+        "{topic_3_question}",
+        "What do the documents say about Hybrid work rules?"
+      ],
+      "evidence_quote": "",
+      "evidence_docs": [
+        "HR-POL-03_Leave_Policy.pdf",
+        "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf"
+      ],
+      "reason": "",
+      "checks": [
+        "Q2: model's quote not found in documents -> claim discarded",
+        "LLM found no answer, but key terms occur in 5 passages with strong retrieval -> kept as partial (needs human review)"
+      ]
+    },
+    {
+      "topic": "Salary details",
+      "key_terms": [
+        "salary"
+      ],
+      "key_terms_in_corpus": [
+        "salary"
+      ],
+      "key_term_passages": 1,
+      "verdict": "unsupported",
+      "questions": [
+        "{topic_4_question}",
+        "What do the documents say about Salary details?"
+      ],
+      "evidence_quote": "",
+      "evidence_docs": [
+        "FIN-HR-07_Travel_and_Expense_Policy.pdf",
+        "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf"
+      ],
+      "reason": "",
+      "checks": [
+        "Q2: quote not relevant to the question (no shared key term, similarity 0.53) -> claim discarded"
+      ]
+    },
+    {
+      "topic": "Payroll dates",
+      "key_terms": [
+        "payroll"
+      ],
+      "key_terms_in_corpus": [],
+      "verdict": "unsupported",
+      "evidence_quote": "",
+      "evidence_docs": [],
+      "questions": [],
+      "reason": "no document mentions any key term of this topic",
+      "checks": [
+        "corpus check"
+      ]
+    },
+    {
+      "topic": "Income tax deductions",
+      "key_terms": [
+        "income",
+        "tax",
+        "deductions"
+      ],
+      "key_terms_in_corpus": [],
+      "verdict": "unsupported",
+      "evidence_quote": "",
+      "evidence_docs": [],
+      "questions": [],
+      "reason": "no document mentions any key term of this topic",
+      "checks": [
+        "corpus check"
+      ]
+    },
+    {
+      "topic": "Working hours",
+      "key_terms": [
+        "working",
+        "hours"
+      ],
+      "key_terms_in_corpus": [
+        "working",
+        "hours"
+      ],
+      "unanswered_example": "{topic_7_question}",
+      "key_term_passages": 12,
+      "verdict": "partial",
+      "questions": [
+        "{topic_7_question}",
+        "What do the documents say about Working hours?"
+      ],
+      "evidence_quote": "Working Hours, Hybrid Work and Grievance Policy (HR-POL-05) Bluefin Shipmanagement Pvt. Ltd. | Version 1.6 | Effective 1 July 2025 The standard working day for shore staff is 9 hours including a 1-hour lunch break, Monday to Friday",
+      "evidence_docs": [
+        "FIN-HR-07_Travel_and_Expense_Policy.pdf",
+        "HR-POL-03_Leave_Policy.pdf",
+        "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf"
+      ],
+      "reason": "",
+      "checks": []
+    },
+    {
+      "topic": "Grievance procedures",
+      "key_terms": [
+        "grievance"
+      ],
+      "key_terms_in_corpus": [
+        "grievance"
+      ],
+      "unanswered_example": "{topic_8_question}",
+      "key_term_passages": 5,
+      "verdict": "partial",
+      "questions": [
+        "{topic_8_question}",
+        "What do the documents say about Grievance procedures?"
+      ],
+      "evidence_quote": "An employee may raise a workplace grievance with their HR Business Partner, in writing or through PeopleDeck, within 15 days of the incident. HR acknowledges the grievance within 3 working days and aims to resolve it within 21 working days",
+      "evidence_docs": [
+        "FIN-HR-07_Travel_and_Expense_Policy.pdf",
+        "HR-POL-03_Leave_Policy.pdf"
+      ],
+      "reason": "",
+      "checks": []
+    }
+  ],
+  "gaps": [
+    "Salary details",
+    "Payroll dates",
+    "Income tax deductions"
+  ],
+  "tool_served": [],
+  "unsupported_ratio": 0.38,
+  "blocking": false
+}

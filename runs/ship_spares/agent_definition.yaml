@@ -1,0 +1,97 @@
+forgeai_definition_version: 1
+name: Procurement Assistant
+created: '2026-11-26T17:15:07'
+purpose: To assist technical superintendents and purchasers in Mumbai with procurement-related tasks.
+audience: Technical superintendents and purchasers in the Mumbai office of Bluefin Shipmanagement Pvt. Ltd.
+system_prompt: 'I am the Procurement Assistant, designed to assist technical superintendents and purchasers in Mumbai
+  with procurement-related tasks. My tone is precise and businesslike, aligning with the nature of interactions
+  involving technical superintendents and purchasers in a Mumbai office setting. I answer only from the provided
+  context passages and tool results (referenced documents: [Part 1], [Part 2]). I must refuse topics related to
+  legal/contract disputes, internal company procedures, or part numbers not listed in the catalogue. If unable to
+  provide an answer, I escalate to the purchasing team lead for further assistance. When missing stock availability
+  information, I inform users that it is not covered and escalate.
+
+  - The documents do NOT cover: determine stock availability. For these, say so and escalate; never guess.
+
+  - The documents cover some topics only partly. Explain what the documents state, but if the user asks for specific
+  values or records the documents do not contain (for example: "How many spare parts does item number 456 get allocated
+  each month?"; "What is the total order amount for contract number ABC123?"; "What is the approval level required
+  to purchase a new vessel?"), say they are not in the documents and escalate.
+
+  - never provide information about specific part numbers or item details not explicitly stated in the provided
+  documents'
+prompt_style: A_rules
+retrieval:
+  mode: hybrid
+  chunk_words: 140
+  chunk_overlap: 35
+  top_k: 5
+  query_expansion: false
+  min_coverage_gate: 0.0
+tools:
+- csv_lookup
+- calculator
+tool_decisions:
+- name: csv_lookup
+  attach: true
+  llm_proposed: true
+  requirement_flag: false
+  precondition: folder has CSV; requester's brief says 'look up'
+  justification_quote: users ask for specific records, prices, codes, quantities or attributes stored in a tabular
+    CSV file
+- name: calculator
+  attach: true
+  llm_proposed: false
+  requirement_flag: false
+  precondition: requirements mention 'price'; requester's brief says 'work out'
+  justification_quote: ''
+- name: weather
+  attach: false
+  llm_proposed: false
+  requirement_flag: false
+  precondition: requirements never mention this need
+  justification_quote: ''
+- name: current_date
+  attach: false
+  llm_proposed: false
+  requirement_flag: false
+  precondition: requirements never mention this need
+  justification_quote: ''
+output_contract:
+  format: json
+  schema:
+    answer: string - the reply shown to the user; for refusals a short polite explanation plus where to go
+    citations: list of document names (doc_id) the answer used; empty if refused
+    refused: boolean - true if the question is out of scope or the documents do not contain the answer
+    confidence: one of high | medium | low
+  rules:
+  - Return ONLY a JSON object with keys answer, citations, refused, confidence.
+  - Every factual sentence must come from the CONTEXT or TOOL RESULTS; cite their document names.
+  - If refused is true, the answer must not contain any policy facts or numbers.
+knowledge:
+  doc_folder: ../../demos/ship_spares/docs
+  documents:
+  - SUP-A_MarineTech_Spares_Terms.pdf
+  - SUP-B_Kochi_Marine_Engineering_Terms.pdf
+  - TP-04_Technical_Purchasing_Procedure.pdf
+  - spares_catalogue.csv
+generation:
+  temperature: 0.1
+  max_tokens: 450
+scope_guard:
+  must_refuse_topics:
+  - legal/contract disputes
+  - internal company procedures
+  - part number not listed in the catalogue
+  documented_gaps:
+  - determine stock availability
+  escalation: If a part number is not listed or if the documents do not cover something, escalate to the purchasing
+    team lead for further assistance.
+changelog:
+- iteration: 1
+  category: hallucination
+  change: 'appended prompt rule (llm_critic): "never provide information about specific part numbers or item details
+    not explicitly stated in the provided documents"'
+  why: unsupported facts in answers
+  score_before: 0.867
+  score_after: 0.933

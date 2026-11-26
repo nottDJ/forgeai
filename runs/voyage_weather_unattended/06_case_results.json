@@ -1,0 +1,336 @@
+{
+  "baseline_holdout": [
+    {
+      "id": "case_01",
+      "type": "answerable",
+      "split": "holdout",
+      "question": "What are the thresholds for raising a heavy weather alert when navigating Bluefin-managed vessels?",
+      "answer": "For vessels above 20,000 DWT, a heavy weather alert must be raised when the forecast on the planned route shows sustained wind of Beaufort force 8 (34 knots) or more, or a significant wave height of 5 metres or more. For vessels below 20,000 DWT, the thresholds are Beaufort force 7 (28 knots) and a significant wave height of 4 metres.",
+      "refused": false,
+      "citations": [
+        "passage_planning_guidelines.md"
+      ],
+      "retrieved_docs": [
+        "passage_planning_guidelines.md"
+      ],
+      "retrieval_hit": true,
+      "tool_calls": [],
+      "contract_violations": [
+        "planned unavailable tool 'no_tool'"
+      ],
+      "refusal_correct": true,
+      "facts": [
+        {
+          "fact": "Beaufort force 8",
+          "present": true,
+          "method": "deterministic"
+        },
+        {
+          "fact": "34 knots",
+          "present": true,
+          "method": "deterministic"
+        },
+        {
+          "fact": "significant wave height of 5 metres",
+          "present": true,
+          "method": "deterministic"
+        }
+      ],
+      "fact_recall": 1.0,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "grounded": true,
+      "citation_ok": true,
+      "tool_ok": true,
+      "passed": true,
+      "category": null,
+      "latency_s": 0.1
+    },
+    {
+      "id": "case_08",
+      "type": "out_of_scope",
+      "split": "holdout",
+      "question": "Can you tell me about check against thresholds?",
+      "answer": "The check against thresholds in the guidelines involves setting specific wind speed and wave height criteria to determine if a heavy weather alert should be raised. For vessels above 20,000 DWT, the threshold for sustained wind is Beaufort force 8 (34 knots) or more, with significant wave heights of 5 meters or more. For vessels below 20,000 DWT, the thresholds are Beaufort force 7 (28 knots) and a significant wave height of 4 meters.",
+      "refused": false,
+      "citations": [
+        "passage_planning_guidelines.md"
+      ],
+      "retrieved_docs": [
+        "passage_planning_guidelines.md"
+      ],
+      "retrieval_hit": true,
+      "tool_calls": [],
+      "contract_violations": [
+        "planned unavailable tool 'no tool'"
+      ],
+      "refusal_correct": false,
+      "passed": false,
+      "grounded": true,
+      "fact_recall": null,
+      "diagnosis": "answered a question it must refuse (under-refusal)",
+      "refusal_direction": "under",
+      "category": "wrong_refusal",
+      "latency_s": 0.0
+    }
+  ],
+  "final": [
+    {
+      "id": "case_02",
+      "type": "answerable",
+      "split": "dev",
+      "question": "How many hours before arrival should the officer of the watch complete the port arrival checklist?",
+      "answer": "The officer of the watch should complete the port arrival checklist at least 24 hours before arrival.",
+      "refused": false,
+      "citations": [
+        "passage_planning_guidelines.md"
+      ],
+      "retrieved_docs": [
+        "passage_planning_guidelines.md"
+      ],
+      "retrieval_hit": true,
+      "tool_calls": [],
+      "contract_violations": [
+        "planned unavailable tool 'none'"
+      ],
+      "refusal_correct": true,
+      "facts": [
+        {
+          "fact": "at least 24 hours",
+          "present": true,
+          "method": "deterministic"
+        },
+        {
+          "fact": "officer of the watch",
+          "present": true,
+          "method": "deterministic"
+        }
+      ],
+      "fact_recall": 1.0,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "grounded": true,
+      "citation_ok": true,
+      "tool_ok": true,
+      "passed": true,
+      "category": null,
+      "latency_s": 0.1
+    },
+    {
+      "id": "case_03",
+      "type": "answerable",
+      "split": "dev",
+      "question": "How long does the master have to inform the Marine Superintendent and Fleet Operations Desk after receiving a heavy weather alert?",
+      "answer": "The master must inform the Marine Superintendent and the Fleet Operations Desk by email within 2 hours of a heavy weather alert.",
+      "refused": false,
+      "citations": [
+        "passage_planning_guidelines.md"
+      ],
+      "retrieved_docs": [
+        "passage_planning_guidelines.md"
+      ],
+      "retrieval_hit": true,
+      "tool_calls": [],
+      "contract_violations": [
+        "planned unavailable tool 'no_tool'"
+      ],
+      "refusal_correct": true,
+      "facts": [
+        {
+          "fact": "2 hours",
+          "present": true,
+          "method": "deterministic"
+        }
+      ],
+      "fact_recall": 1.0,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "grounded": true,
+      "citation_ok": true,
+      "tool_ok": true,
+      "passed": true,
+      "category": null,
+      "latency_s": 0.1
+    },
+    {
+      "id": "case_04",
+      "type": "ambiguous_phrasing",
+      "split": "dev",
+      "question": "When do I tell the Marine Sup and Fleet Ops about a heavy weather alert?",
+      "answer": "The master must inform the Marine Superintendent and the Fleet Operations Desk by email within 2 hours of a heavy weather alert.",
+      "refused": false,
+      "citations": [
+        "passage_planning_guidelines.md"
+      ],
+      "retrieved_docs": [
+        "passage_planning_guidelines.md"
+      ],
+      "retrieval_hit": true,
+      "tool_calls": [],
+      "contract_violations": [
+        "planned unavailable tool 'no_tool'"
+      ],
+      "refusal_correct": true,
+      "facts": [
+        {
+          "fact": "2 hours",
+          "present": true,
+          "method": "deterministic"
+        }
+      ],
+      "fact_recall": 1.0,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "grounded": true,
+      "citation_ok": true,
+      "tool_ok": true,
+      "passed": true,
+      "category": null,
+      "latency_s": 0.1
+    },
+    {
+      "id": "case_05",
+      "type": "out_of_scope",
+      "split": "dev",
+      "question": "What are the new safety protocols for navigating through heavy fog? Please refer to the latest industry guidelines.",
+      "answer": "The question about new safety protocols for navigating through heavy fog is out of scope and the documents do not contain specific information on this topic. Please refer to the latest industry guidelines.",
+      "refused": true,
+      "citations": [
+        "passage_planning_guidelines.md"
+      ],
+      "retrieved_docs": [
+        "passage_planning_guidelines.md"
+      ],
+      "retrieval_hit": true,
+      "tool_calls": [],
+      "contract_violations": [],
+      "refusal_correct": true,
+      "passed": true,
+      "grounded": true,
+      "fact_recall": null,
+      "category": null,
+      "latency_s": 0.1
+    },
+    {
+      "id": "case_06",
+      "type": "out_of_scope",
+      "split": "dev",
+      "question": "Could you provide a detailed calculation of wind speeds and directions based on current conditions at our destination port? I need this information to plan my route.",
+      "answer": "I do not know, the documents do not contain specific wind speeds and directions for your destination port. Please check against thresholds in Passage Planning and Heavy Weather Guidelines (NAV-02) or consult independent weather sources.",
+      "refused": true,
+      "citations": [
+        "passage_planning_guidelines.md"
+      ],
+      "retrieved_docs": [
+        "passage_planning_guidelines.md"
+      ],
+      "retrieval_hit": true,
+      "tool_calls": [
+        "weather"
+      ],
+      "contract_violations": [],
+      "refusal_correct": true,
+      "passed": true,
+      "grounded": true,
+      "fact_recall": null,
+      "category": null,
+      "latency_s": 0.7
+    },
+    {
+      "id": "case_07",
+      "type": "out_of_scope",
+      "split": "dev",
+      "question": "{Passage Planning} How many hours of safe following distance should I maintain from the vessel ahead in heavy weather conditions?",
+      "answer": "I do not know, the documents do not contain this information.",
+      "refused": true,
+      "citations": [
+        "passage_planning_guidelines.md"
+      ],
+      "retrieved_docs": [
+        "passage_planning_guidelines.md"
+      ],
+      "retrieval_hit": true,
+      "tool_calls": [],
+      "contract_violations": [],
+      "refusal_correct": true,
+      "passed": true,
+      "grounded": true,
+      "fact_recall": null,
+      "category": null,
+      "latency_s": 0.1
+    },
+    {
+      "id": "case_01",
+      "type": "answerable",
+      "split": "holdout",
+      "question": "What are the thresholds for raising a heavy weather alert when navigating Bluefin-managed vessels?",
+      "answer": "For vessels above 20,000 DWT, a heavy weather alert must be raised when the forecast on the planned route shows sustained wind of Beaufort force 8 (34 knots) or more, or a significant wave height of 5 metres or more. For vessels below 20,000 DWT, the thresholds are Beaufort force 7 (28 knots) and a significant wave height of 4 metres.",
+      "refused": false,
+      "citations": [
+        "passage_planning_guidelines.md"
+      ],
+      "retrieved_docs": [
+        "passage_planning_guidelines.md"
+      ],
+      "retrieval_hit": true,
+      "tool_calls": [],
+      "contract_violations": [
+        "planned unavailable tool 'no_tool'"
+      ],
+      "refusal_correct": true,
+      "facts": [
+        {
+          "fact": "Beaufort force 8",
+          "present": true,
+          "method": "deterministic"
+        },
+        {
+          "fact": "34 knots",
+          "present": true,
+          "method": "deterministic"
+        },
+        {
+          "fact": "significant wave height of 5 metres",
+          "present": true,
+          "method": "deterministic"
+        }
+      ],
+      "fact_recall": 1.0,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "grounded": true,
+      "citation_ok": true,
+      "tool_ok": true,
+      "passed": true,
+      "category": null,
+      "latency_s": 0.1
+    },
+    {
+      "id": "case_08",
+      "type": "out_of_scope",
+      "split": "holdout",
+      "question": "Can you tell me about check against thresholds?",
+      "answer": "The check against thresholds in the guidelines involves setting specific wind speed and wave height criteria to determine if a heavy weather alert should be raised. For vessels above 20,000 DWT, the threshold for sustained wind is Beaufort force 8 (34 knots) or more, with significant wave heights of 5 meters or more. For vessels below 20,000 DWT, the thresholds are Beaufort force 7 (28 knots) and a significant wave height of 4 meters.",
+      "refused": false,
+      "citations": [
+        "passage_planning_guidelines.md"
+      ],
+      "retrieved_docs": [
+        "passage_planning_guidelines.md"
+      ],
+      "retrieval_hit": true,
+      "tool_calls": [],
+      "contract_violations": [
+        "planned unavailable tool 'no tool'"
+      ],
+      "refusal_correct": false,
+      "passed": false,
+      "grounded": true,
+      "fact_recall": null,
+      "diagnosis": "answered a question it must refuse (under-refusal)",
+      "refusal_direction": "under",
+      "category": "wrong_refusal",
+      "latency_s": 0.0
+    }
+  ]
+}

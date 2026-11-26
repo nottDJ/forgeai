@@ -1,0 +1,145 @@
+{
+  "topics": [
+    {
+      "topic": "Passage Planning",
+      "key_terms": [
+        "passage",
+        "planning"
+      ],
+      "key_terms_in_corpus": [
+        "passage",
+        "planning"
+      ],
+      "unanswered_example": "{Passage Planning} How many hours of safe following distance should I maintain from the vessel ahead in heavy weather conditions?",
+      "key_term_passages": 3,
+      "verdict": "partial",
+      "questions": [
+        "{Passage Planning} How many hours of safe following distance should I maintain from the vessel ahead in heavy weather conditions?",
+        "What do the documents say about Passage Planning?"
+      ],
+      "evidence_quote": "these guidelines apply to all masters and navigating officers of Bluefin-managed vessels when planning a passage and when heavy weather is forecast on the route",
+      "evidence_docs": [
+        "passage_planning_guidelines.md"
+      ],
+      "reason": "",
+      "checks": []
+    },
+    {
+      "topic": "Heavy Weather Guidelines",
+      "key_terms": [
+        "heavy",
+        "weather",
+        "guidelines"
+      ],
+      "key_terms_in_corpus": [
+        "heavy",
+        "weather",
+        "guidelines"
+      ],
+      "key_term_passages": 3,
+      "verdict": "partial",
+      "questions": [
+        "{Heavy Weather Guidelines} What is the maximum wave height for a ship to safely navigate without risking structural damage?",
+        "What do the documents say about Heavy Weather Guidelines?"
+      ],
+      "evidence_quote": "",
+      "evidence_docs": [
+        "passage_planning_guidelines.md"
+      ],
+      "reason": "",
+      "checks": [
+        "LLM found no answer, but key terms occur in 3 passages with strong retrieval -> kept as partial (needs human review)"
+      ]
+    },
+    {
+      "topic": "Current Wind Conditions",
+      "key_terms": [
+        "current",
+        "wind",
+        "conditions"
+      ],
+      "key_terms_in_corpus": [
+        "wind"
+      ],
+      "verdict": "tool",
+      "evidence_quote": "",
+      "evidence_docs": [],
+      "questions": [],
+      "reason": "live data: served by the 'weather' tool, not by the documents",
+      "checks": [
+        "live-data topic"
+      ]
+    },
+    {
+      "topic": "Forecasted Wind Conditions",
+      "key_terms": [
+        "forecasted",
+        "wind",
+        "conditions"
+      ],
+      "key_terms_in_corpus": [
+        "forecasted",
+        "wind"
+      ],
+      "verdict": "tool",
+      "evidence_quote": "",
+      "evidence_docs": [],
+      "questions": [],
+      "reason": "live data: served by the 'weather' tool, not by the documents",
+      "checks": [
+        "live-data topic"
+      ]
+    },
+    {
+      "topic": "current weather report",
+      "key_terms": [
+        "current",
+        "weather",
+        "report"
+      ],
+      "key_terms_in_corpus": [
+        "weather"
+      ],
+      "verdict": "tool",
+      "evidence_quote": "",
+      "evidence_docs": [],
+      "questions": [],
+      "reason": "live data: served by the 'weather' tool, not by the documents",
+      "checks": [
+        "live-data topic"
+      ]
+    },
+    {
+      "topic": "check against thresholds",
+      "key_terms": [
+        "against",
+        "thresholds"
+      ],
+      "key_terms_in_corpus": [
+        "thresholds"
+      ],
+      "key_term_passages": 1,
+      "verdict": "unsupported",
+      "questions": [
+        "{check against thresholds} Is it safe to proceed with a draft of 10 meters considering the expected minimum depth at our next port?",
+        "What do the documents say about check against thresholds?"
+      ],
+      "evidence_quote": "",
+      "evidence_docs": [
+        "passage_planning_guidelines.md"
+      ],
+      "reason": "",
+      "checks": []
+    }
+  ],
+  "gaps": [
+    "check against thresholds"
+  ],
+  "tool_served": [
+    "Current Wind Conditions",
+    "Forecasted Wind Conditions",
+    "current weather report"
+  ],
+  "unsupported_ratio": 0.33,
+  "blocking": false
+}

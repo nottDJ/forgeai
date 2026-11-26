@@ -1,0 +1,165 @@
+{
+  "topics": [
+    {
+      "topic": "spare parts lookup",
+      "key_terms": [
+        "spare",
+        "parts",
+        "lookup"
+      ],
+      "key_terms_in_corpus": [
+        "spare",
+        "parts"
+      ],
+      "unanswered_example": "How many spare parts does item number 456 get allocated each month?",
+      "key_term_passages": 58,
+      "verdict": "partial",
+      "questions": [
+        "How many spare parts does item number 456 get allocated each month?",
+        "What do the documents say about spare parts lookup?"
+      ],
+      "evidence_quote": "Every purchase starts with a requisition raised by the vessel's chief engineer in ShipPal, the planned maintenance and purchasing system. The requisition must quote the Bluefin part number, the quantity required and the latest date by which the part must be on board",
+      "evidence_docs": [
+        "SUP-A_MarineTech_Spares_Terms.pdf",
+        "TP-04_Technical_Purchasing_Procedure.pdf",
+        "spares_catalogue.csv"
+      ],
+      "reason": "",
+      "checks": []
+    },
+    {
+      "topic": "order totals calculation",
+      "key_terms": [
+        "order",
+        "totals",
+        "calculation"
+      ],
+      "key_terms_in_corpus": [
+        "order",
+        "totals",
+        "calculation"
+      ],
+      "unanswered_example": "What is the total order amount for contract number ABC123?",
+      "key_term_passages": 59,
+      "verdict": "partial",
+      "questions": [
+        "What is the total order amount for contract number ABC123?",
+        "What do the documents say about order totals calculation?"
+      ],
+      "evidence_quote": "order totals calculation... are quoted in US dollars and are fixed for the validity of this agreement, except where the original equipment maker raises its list price by more than 5 percent, in which case SUP-A may revise prices with 30 days' written notice",
+      "evidence_docs": [
+        "spares_catalogue.csv"
+      ],
+      "reason": "",
+      "checks": []
+    },
+    {
+      "topic": "approval level check",
+      "key_terms": [
+        "approval",
+        "level"
+      ],
+      "key_terms_in_corpus": [
+        "approval",
+        "level"
+      ],
+      "unanswered_example": "What is the approval level required to purchase a new vessel?",
+      "key_term_passages": 5,
+      "verdict": "partial",
+      "questions": [
+        "What is the approval level required to purchase a new vessel?",
+        "What do the documents say about approval level check?"
+      ],
+      "evidence_quote": "orders above USD 15,000 require approval from the fleet director",
+      "evidence_docs": [
+        "TP-04_Technical_Purchasing_Procedure.pdf"
+      ],
+      "reason": "",
+      "checks": []
+    },
+    {
+      "topic": "number of quotations needed",
+      "key_terms": [
+        "number",
+        "quotations",
+        "needed"
+      ],
+      "key_terms_in_corpus": [
+        "number",
+        "quotations"
+      ],
+      "unanswered_example": "For a project requiring multiple quotes, how many quotations are typically needed?",
+      "key_term_passages": 4,
+      "verdict": "partial",
+      "questions": [
+        "For a project requiring multiple quotes, how many quotations are typically needed?",
+        "What do the documents say about number of quotations needed?"
+      ],
+      "evidence_quote": "at least two quotations are required for orders above USD 2,500, and at least three quotations for orders above USD 15,000",
+      "evidence_docs": [
+        "TP-04_Technical_Purchasing_Procedure.pdf",
+        "spares_catalogue.csv"
+      ],
+      "reason": "",
+      "checks": []
+    },
+    {
+      "topic": "compare supplier terms",
+      "key_terms": [
+        "compare",
+        "supplier",
+        "terms"
+      ],
+      "key_terms_in_corpus": [
+        "supplier",
+        "terms"
+      ],
+      "unanswered_example": "When comparing suppliers XYZ and DEF, what terms should I prioritize for my company?",
+      "key_term_passages": 60,
+      "verdict": "partial",
+      "questions": [
+        "When comparing suppliers XYZ and DEF, what terms should I prioritize for my company?",
+        "What do the documents say about compare supplier terms?"
+      ],
+      "evidence_quote": "Purchasers select the approved supplier offering the lowest landed cost, which is the item price plus freight, surcharges and duties minus any applicable discounts",
+      "evidence_docs": [
+        "SUP-A_MarineTech_Spares_Terms.pdf",
+        "TP-04_Technical_Purchasing_Procedure.pdf"
+      ],
+      "reason": "",
+      "checks": []
+    },
+    {
+      "topic": "determine stock availability",
+      "key_terms": [
+        "stock",
+        "availability"
+      ],
+      "key_terms_in_corpus": [
+        "stock",
+        "availability"
+      ],
+      "key_term_passages": 4,
+      "verdict": "unsupported",
+      "questions": [
+        "How many units of stock are currently available for item number 789?",
+        "What do the documents say about determine stock availability?"
+      ],
+      "evidence_quote": "",
+      "evidence_docs": [
+        "TP-04_Technical_Purchasing_Procedure.pdf",
+        "spares_catalogue.csv"
+      ],
+      "reason": "",
+      "checks": [
+        "Q2: model's quote not found in documents -> claim discarded"
+      ]
+    }
+  ],
+  "gaps": [
+    "determine stock availability"
+  ],
+  "tool_served": [],
+  "unsupported_ratio": 0.17,
+  "blocking": false
+}

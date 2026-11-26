@@ -1,0 +1,98 @@
+[
+  {
+    "iteration": 0,
+    "change": "baseline (generated definition)",
+    "dev": {
+      "cases": 14,
+      "passed": 12,
+      "pass_rate": 0.857,
+      "by_type": {
+        "answerable": "6/7",
+        "cross_document": "0/1",
+        "ambiguous_phrasing": "2/2",
+        "out_of_scope": "4/4"
+      },
+      "failure_categories": {
+        "prompt_defect": 1,
+        "retrieval_miss": 1
+      },
+      "retrieval_hit_rate": 0.929,
+      "grounded_rate": 1.0,
+      "mean_fact_recall": 0.883,
+      "refusal_accuracy": 1.0,
+      "contract_violations": 0
+    },
+    "tokens_used": 0
+  },
+  {
+    "iteration": 1,
+    "target_category": "retrieval_miss",
+    "fix_id": "raise_top_k",
+    "change": "retrieval.top_k: 4 -> 6",
+    "why": "expected sources rank just below top_k=4 (ranks [1, 6])",
+    "addressed_cases": [
+      "case_11"
+    ],
+    "fixed_cases": [],
+    "newly_broken_cases": [],
+    "score_before": 0.857,
+    "score_after": 0.857,
+    "decision": "reverted (no improvement on dev)",
+    "dev": {
+      "cases": 14,
+      "passed": 12,
+      "pass_rate": 0.857,
+      "by_type": {
+        "answerable": "6/7",
+        "cross_document": "0/1",
+        "ambiguous_phrasing": "2/2",
+        "out_of_scope": "4/4"
+      },
+      "failure_categories": {
+        "prompt_defect": 2
+      },
+      "retrieval_hit_rate": 1.0,
+      "grounded_rate": 1.0,
+      "mean_fact_recall": 0.883,
+      "refusal_accuracy": 1.0,
+      "contract_violations": 0
+    },
+    "tokens_used": 0
+  },
+  {
+    "iteration": 2,
+    "target_category": "retrieval_miss",
+    "fix_id": "query_expansion",
+    "change": "retrieval.query_expansion: False -> True",
+    "why": "user wording differs from document wording; expand query with formal terms",
+    "addressed_cases": [
+      "case_11"
+    ],
+    "fixed_cases": [],
+    "newly_broken_cases": [],
+    "score_before": 0.857,
+    "score_after": 0.857,
+    "decision": "reverted (no improvement on dev)",
+    "dev": {
+      "cases": 14,
+      "passed": 12,
+      "pass_rate": 0.857,
+      "by_type": {
+        "answerable": "6/7",
+        "cross_document": "0/1",
+        "ambiguous_phrasing": "2/2",
+        "out_of_scope": "4/4"
+      },
+      "failure_categories": {
+        "prompt_defect": 1,
+        "retrieval_miss": 1
+      },
+      "retrieval_hit_rate": 0.929,
+      "grounded_rate": 1.0,
+      "mean_fact_recall": 0.883,
+      "refusal_accuracy": 1.0,
+      "contract_violations": 0
+    },
+    "tokens_used": 0
+  }
+]

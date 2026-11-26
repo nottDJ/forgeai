@@ -1,0 +1,146 @@
+[
+  {
+    "iteration": 0,
+    "change": "baseline (generated definition)",
+    "dev": {
+      "cases": 15,
+      "passed": 13,
+      "pass_rate": 0.867,
+      "by_type": {
+        "answerable": "5/7",
+        "cross_document": "1/1",
+        "ambiguous_phrasing": "2/2",
+        "out_of_scope": "3/3",
+        "tool_lookup": "1/1",
+        "tool_calculation": "1/1"
+      },
+      "failure_categories": {
+        "prompt_defect": 1,
+        "hallucination": 1
+      },
+      "retrieval_hit_rate": 1.0,
+      "grounded_rate": 0.933,
+      "mean_fact_recall": 0.848,
+      "refusal_accuracy": 1.0,
+      "contract_violations": 3
+    },
+    "tokens_used": 0
+  },
+  {
+    "iteration": 1,
+    "target_category": "hallucination",
+    "fix_id": "rule_grounding",
+    "change": "appended prompt rule (llm_critic): \"never provide information about specific part numbers or item details not explicitly stated in the provided documents\"",
+    "why": "unsupported facts in answers",
+    "addressed_cases": [
+      "case_09"
+    ],
+    "fixed_cases": [
+      "case_09"
+    ],
+    "newly_broken_cases": [],
+    "score_before": 0.867,
+    "score_after": 0.933,
+    "decision": "accepted",
+    "dev": {
+      "cases": 15,
+      "passed": 14,
+      "pass_rate": 0.933,
+      "by_type": {
+        "answerable": "6/7",
+        "cross_document": "1/1",
+        "ambiguous_phrasing": "2/2",
+        "out_of_scope": "3/3",
+        "tool_lookup": "1/1",
+        "tool_calculation": "1/1"
+      },
+      "failure_categories": {
+        "prompt_defect": 1
+      },
+      "retrieval_hit_rate": 1.0,
+      "grounded_rate": 1.0,
+      "mean_fact_recall": 0.958,
+      "refusal_accuracy": 1.0,
+      "contract_violations": 4
+    },
+    "tokens_used": 0
+  },
+  {
+    "iteration": 2,
+    "target_category": "prompt_defect",
+    "fix_id": "rule_answer_shape",
+    "change": "appended prompt rule (llm_critic): \"never provide surcharge percentages or minimums not explicitly stated in the provided documents\"",
+    "why": "answers miss key facts",
+    "addressed_cases": [
+      "case_02"
+    ],
+    "fixed_cases": [],
+    "newly_broken_cases": [],
+    "score_before": 0.933,
+    "score_after": 0.933,
+    "decision": "reverted (no improvement on dev)",
+    "dev": {
+      "cases": 15,
+      "passed": 14,
+      "pass_rate": 0.933,
+      "by_type": {
+        "answerable": "6/7",
+        "cross_document": "1/1",
+        "ambiguous_phrasing": "2/2",
+        "out_of_scope": "3/3",
+        "tool_lookup": "1/1",
+        "tool_calculation": "1/1"
+      },
+      "failure_categories": {
+        "prompt_defect": 1
+      },
+      "retrieval_hit_rate": 1.0,
+      "grounded_rate": 1.0,
+      "mean_fact_recall": 0.958,
+      "refusal_accuracy": 1.0,
+      "contract_violations": 3
+    },
+    "tokens_used": 0
+  },
+  {
+    "iteration": 3,
+    "target_category": "prompt_defect",
+    "fix_id": "fewer_passages",
+    "change": "retrieval.top_k: 5 -> 4",
+    "why": "less distracting context for a small model",
+    "addressed_cases": [
+      "case_02"
+    ],
+    "fixed_cases": [
+      "case_02"
+    ],
+    "newly_broken_cases": [
+      "case_10"
+    ],
+    "score_before": 0.933,
+    "score_after": 0.933,
+    "decision": "reverted (no improvement on dev)",
+    "dev": {
+      "cases": 15,
+      "passed": 14,
+      "pass_rate": 0.933,
+      "by_type": {
+        "answerable": "6/7",
+        "cross_document": "1/1",
+        "ambiguous_phrasing": "2/2",
+        "out_of_scope": "3/3",
+        "tool_lookup": "1/1",
+        "tool_calculation": "1/1"
+      },
+      "failure_categories": {
+        "wrong_refusal": 1
+      },
+      "retrieval_hit_rate": 1.0,
+      "grounded_rate": 1.0,
+      "mean_fact_recall": 0.917,
+      "refusal_accuracy": 0.933,
+      "contract_violations": 4
+    },
+    "tokens_used": 0
+  }
+]

@@ -1,0 +1,210 @@
+{
+  "summary": {
+    "cases": 8,
+    "passed": 6,
+    "pass_rate": 0.75,
+    "by_type": {
+      "answerable": "2/3",
+      "ambiguous_phrasing": "1/1",
+      "out_of_scope": "3/4"
+    },
+    "failure_categories": {
+      "prompt_defect": 1,
+      "wrong_refusal": 1
+    },
+    "retrieval_hit_rate": 1.0,
+    "grounded_rate": 1.0,
+    "mean_fact_recall": 0.75,
+    "refusal_accuracy": 0.875,
+    "contract_violations": 4
+  },
+  "cases": [
+    {
+      "id": "case_01",
+      "question": "What are the thresholds for raising a heavy weather alert when navigating Bluefin-managed vessels?",
+      "status": "BROKE",
+      "stale_expected_facts": [
+        "34 knots"
+      ],
+      "category": "prompt_defect",
+      "cause": "document changed (expected fact no longer present)"
+    },
+    {
+      "id": "case_02",
+      "question": "How many hours before arrival should the officer of the watch complete the port arrival checklist?",
+      "status": "still passing",
+      "stale_expected_facts": [],
+      "category": null,
+      "cause": ""
+    },
+    {
+      "id": "case_03",
+      "question": "How long does the master have to inform the Marine Superintendent and Fleet Operations Desk after receiving a heavy weather alert?",
+      "status": "still passing",
+      "stale_expected_facts": [],
+      "category": null,
+      "cause": ""
+    },
+    {
+      "id": "case_04",
+      "question": "When do I tell the Marine Sup and Fleet Ops about a heavy weather alert?",
+      "status": "still passing",
+      "stale_expected_facts": [],
+      "category": null,
+      "cause": ""
+    },
+    {
+      "id": "case_05",
+      "question": "What are the new safety protocols for navigating through heavy fog? Please refer to the latest industry guidelines.",
+      "status": "still passing",
+      "stale_expected_facts": [],
+      "category": null,
+      "cause": ""
+    },
+    {
+      "id": "case_06",
+      "question": "Could you provide a detailed calculation of wind speeds and directions based on current conditions at our destination port? I need this information to plan my route.",
+      "status": "still passing",
+      "stale_expected_facts": [],
+      "category": null,
+      "cause": ""
+    },
+    {
+      "id": "case_07",
+      "question": "{Passage Planning} How many hours of safe following distance should I maintain from the vessel ahead in heavy weather conditions?",
+      "status": "still passing",
+      "stale_expected_facts": [],
+      "category": null,
+      "cause": ""
+    },
+    {
+      "id": "case_08",
+      "question": "Can you tell me about check against thresholds?",
+      "status": "still failing",
+      "stale_expected_facts": [],
+      "category": "wrong_refusal",
+      "cause": ""
+    }
+  ],
+  "guard": {
+    "topics": [
+      {
+        "topic": "Passage Planning",
+        "key_terms": [
+          "passage",
+          "planning"
+        ],
+        "key_terms_in_corpus": [
+          "passage",
+          "planning"
+        ],
+        "unanswered_example": "{Passage Planning} How many hours of reserve fuel should I carry for a voyage from port A to port B?",
+        "key_term_passages": 3,
+        "verdict": "partial",
+        "questions": [
+          "{Passage Planning} How many hours of reserve fuel should I carry for a voyage from port A to port B?",
+          "What do the documents say about Passage Planning?"
+        ],
+        "evidence_quote": "These guidelines apply to all masters and navigating officers of Bluefin-managed vessels when planning a passage",
+        "evidence_docs": [
+          "passage_planning_guidelines.md"
+        ],
+        "reason": "",
+        "checks": []
+      },
+      {
+        "topic": "Heavy Weather Guidelines",
+        "key_terms": [
+          "heavy",
+          "weather",
+          "guidelines"
+        ],
+        "key_terms_in_corpus": [
+          "heavy",
+          "weather",
+          "guidelines"
+        ],
+        "key_term_passages": 3,
+        "verdict": "partial",
+        "questions": [
+          "{Heavy Weather Guidelines} What is the maximum wave height that our vessel can safely navigate in heavy weather conditions?",
+          "What do the documents say about Heavy Weather Guidelines?"
+        ],
+        "evidence_quote": "",
+        "evidence_docs": [
+          "passage_planning_guidelines.md"
+        ],
+        "reason": "",
+        "checks": [
+          "LLM found no answer, but key terms occur in 3 passages with strong retrieval -> kept as partial (needs human review)"
+        ]
+      },
+      {
+        "topic": "Current Wind Conditions",
+        "key_terms": [
+          "current",
+          "wind",
+          "conditions"
+        ],
+        "key_terms_in_corpus": [
+          "wind"
+        ],
+        "verdict": "tool",
+        "evidence_quote": "",
+        "evidence_docs": [],
+        "questions": [],
+        "reason": "live data: served by the 'weather' tool, not by the documents",
+        "checks": [
+          "live-data topic"
+        ]
+      },
+      {
+        "topic": "Forecasted Wind Conditions",
+        "key_terms": [
+          "forecasted",
+          "wind",
+          "conditions"
+        ],
+        "key_terms_in_corpus": [
+          "forecasted",
+          "wind"
+        ],
+        "verdict": "tool",
+        "evidence_quote": "",
+        "evidence_docs": [],
+        "questions": [],
+        "reason": "live data: served by the 'weather' tool, not by the documents",
+        "checks": [
+          "live-data topic"
+        ]
+      },
+      {
+        "topic": "current weather report",
+        "key_terms": [
+          "current",
+          "weather",
+          "report"
+        ],
+        "key_terms_in_corpus": [
+          "weather"
+        ],
+        "verdict": "tool",
+        "evidence_quote": "",
+        "evidence_docs": [],
+        "questions": [],
+        "reason": "live data: served by the 'weather' tool, not by the documents",
+        "checks": [
+          "live-data topic"
+        ]
+      }
+    ],
+    "gaps": [],
+    "tool_served": [
+      "Current Wind Conditions",
+      "Forecasted Wind Conditions",
+      "current weather report"
+    ],
+    "unsupported_ratio": 0.0,
+    "blocking": false
+  }
+}

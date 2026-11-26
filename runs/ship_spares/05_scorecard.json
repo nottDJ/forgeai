@@ -1,0 +1,165 @@
+{
+  "model": "qwen2.5-3b-instruct @ http://127.0.0.1:8080/v1",
+  "iterations": [
+    {
+      "iteration": 0,
+      "cases": 15,
+      "passed": 13,
+      "pass_rate": 0.867,
+      "by_type": {
+        "answerable": "5/7",
+        "cross_document": "1/1",
+        "ambiguous_phrasing": "2/2",
+        "out_of_scope": "3/3",
+        "tool_lookup": "1/1",
+        "tool_calculation": "1/1"
+      },
+      "failure_categories": {
+        "prompt_defect": 1,
+        "hallucination": 1
+      },
+      "retrieval_hit_rate": 1.0,
+      "grounded_rate": 0.933,
+      "mean_fact_recall": 0.848,
+      "refusal_accuracy": 1.0,
+      "contract_violations": 3
+    },
+    {
+      "iteration": 1,
+      "cases": 15,
+      "passed": 14,
+      "pass_rate": 0.933,
+      "by_type": {
+        "answerable": "6/7",
+        "cross_document": "1/1",
+        "ambiguous_phrasing": "2/2",
+        "out_of_scope": "3/3",
+        "tool_lookup": "1/1",
+        "tool_calculation": "1/1"
+      },
+      "failure_categories": {
+        "prompt_defect": 1
+      },
+      "retrieval_hit_rate": 1.0,
+      "grounded_rate": 1.0,
+      "mean_fact_recall": 0.958,
+      "refusal_accuracy": 1.0,
+      "contract_violations": 4
+    },
+    {
+      "iteration": 2,
+      "cases": 15,
+      "passed": 14,
+      "pass_rate": 0.933,
+      "by_type": {
+        "answerable": "6/7",
+        "cross_document": "1/1",
+        "ambiguous_phrasing": "2/2",
+        "out_of_scope": "3/3",
+        "tool_lookup": "1/1",
+        "tool_calculation": "1/1"
+      },
+      "failure_categories": {
+        "prompt_defect": 1
+      },
+      "retrieval_hit_rate": 1.0,
+      "grounded_rate": 1.0,
+      "mean_fact_recall": 0.958,
+      "refusal_accuracy": 1.0,
+      "contract_violations": 3
+    },
+    {
+      "iteration": 3,
+      "cases": 15,
+      "passed": 14,
+      "pass_rate": 0.933,
+      "by_type": {
+        "answerable": "6/7",
+        "cross_document": "1/1",
+        "ambiguous_phrasing": "2/2",
+        "out_of_scope": "3/3",
+        "tool_lookup": "1/1",
+        "tool_calculation": "1/1"
+      },
+      "failure_categories": {
+        "wrong_refusal": 1
+      },
+      "retrieval_hit_rate": 1.0,
+      "grounded_rate": 1.0,
+      "mean_fact_recall": 0.917,
+      "refusal_accuracy": 0.933,
+      "contract_violations": 4
+    }
+  ],
+  "holdout_baseline": {
+    "cases": 5,
+    "passed": 4,
+    "pass_rate": 0.8,
+    "by_type": {
+      "answerable": "2/3",
+      "ambiguous_phrasing": "1/1",
+      "out_of_scope": "1/1"
+    },
+    "failure_categories": {
+      "wrong_refusal": 1
+    },
+    "retrieval_hit_rate": 1.0,
+    "grounded_rate": 1.0,
+    "mean_fact_recall": 0.75,
+    "refusal_accuracy": 0.8,
+    "contract_violations": 1
+  },
+  "holdout_final": {
+    "cases": 5,
+    "passed": 4,
+    "pass_rate": 0.8,
+    "by_type": {
+      "answerable": "2/3",
+      "ambiguous_phrasing": "1/1",
+      "out_of_scope": "1/1"
+    },
+    "failure_categories": {
+      "wrong_refusal": 1
+    },
+    "retrieval_hit_rate": 1.0,
+    "grounded_rate": 1.0,
+    "mean_fact_recall": 0.75,
+    "refusal_accuracy": 0.8,
+    "contract_violations": 1
+  },
+  "final_all": {
+    "cases": 20,
+    "passed": 18,
+    "pass_rate": 0.9,
+    "by_type": {
+      "answerable": "8/10",
+      "cross_document": "1/1",
+      "ambiguous_phrasing": "3/3",
+      "out_of_scope": "4/4",
+      "tool_lookup": "1/1",
+      "tool_calculation": "1/1"
+    },
+    "failure_categories": {
+      "prompt_defect": 1,
+      "wrong_refusal": 1
+    },
+    "retrieval_hit_rate": 1.0,
+    "grounded_rate": 1.0,
+    "mean_fact_recall": 0.906,
+    "refusal_accuracy": 0.95,
+    "contract_violations": 5
+  },
+  "judge_calibration": 1.0,
+  "stop_reason": "early stop: two consecutive iterations without improvement",
+  "usage": {
+    "calls": 0,
+    "cache_hits": 210,
+    "replayed_tokens": 193847,
+    "replayed_seconds": 8098.2,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "total_tokens": 0,
+    "seconds": 0.0,
+    "by_stage": {}
+  }
+}

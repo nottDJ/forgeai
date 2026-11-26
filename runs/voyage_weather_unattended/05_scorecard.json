@@ -1,0 +1,87 @@
+{
+  "model": "qwen2.5-3b-instruct @ http://127.0.0.1:8080/v1",
+  "iterations": [
+    {
+      "iteration": 0,
+      "cases": 6,
+      "passed": 6,
+      "pass_rate": 1.0,
+      "by_type": {
+        "answerable": "2/2",
+        "ambiguous_phrasing": "1/1",
+        "out_of_scope": "3/3"
+      },
+      "failure_categories": {},
+      "retrieval_hit_rate": 1.0,
+      "grounded_rate": 1.0,
+      "mean_fact_recall": 1.0,
+      "refusal_accuracy": 1.0,
+      "contract_violations": 3
+    }
+  ],
+  "holdout_baseline": {
+    "cases": 2,
+    "passed": 1,
+    "pass_rate": 0.5,
+    "by_type": {
+      "answerable": "1/1",
+      "out_of_scope": "0/1"
+    },
+    "failure_categories": {
+      "wrong_refusal": 1
+    },
+    "retrieval_hit_rate": 1.0,
+    "grounded_rate": 1.0,
+    "mean_fact_recall": 1.0,
+    "refusal_accuracy": 0.5,
+    "contract_violations": 2
+  },
+  "holdout_final": {
+    "cases": 2,
+    "passed": 1,
+    "pass_rate": 0.5,
+    "by_type": {
+      "answerable": "1/1",
+      "out_of_scope": "0/1"
+    },
+    "failure_categories": {
+      "wrong_refusal": 1
+    },
+    "retrieval_hit_rate": 1.0,
+    "grounded_rate": 1.0,
+    "mean_fact_recall": 1.0,
+    "refusal_accuracy": 0.5,
+    "contract_violations": 2
+  },
+  "final_all": {
+    "cases": 8,
+    "passed": 7,
+    "pass_rate": 0.875,
+    "by_type": {
+      "answerable": "3/3",
+      "ambiguous_phrasing": "1/1",
+      "out_of_scope": "3/4"
+    },
+    "failure_categories": {
+      "wrong_refusal": 1
+    },
+    "retrieval_hit_rate": 1.0,
+    "grounded_rate": 1.0,
+    "mean_fact_recall": 1.0,
+    "refusal_accuracy": 0.875,
+    "contract_violations": 5
+  },
+  "judge_calibration": 1.0,
+  "stop_reason": "all dev cases pass",
+  "usage": {
+    "calls": 0,
+    "cache_hits": 41,
+    "replayed_tokens": 24475,
+    "replayed_seconds": 1282.5,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "total_tokens": 0,
+    "seconds": 0.0,
+    "by_stage": {}
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "documents": [
+    {
+      "doc_id": "SUP-A_MarineTech_Spares_Terms.pdf",
+      "kind": "pdf",
+      "words": 361,
+      "pages": 2,
+      "headings": [
+        "1. Scope of Supply",
+        "2. Prices and Currency",
+        "3. Volume Discounts",
+        "4. Payment Terms",
+        "5. Delivery",
+        "6. Urgent Dispatch",
+        "7. Warranty",
+        "8. Returns"
+      ],
+      "opening": "Supplier Terms of Business: MarineTech Spares FZE (SUP-A) Jebel Ali Free Zone, Dubai | Framework agreement with Bluefin Shipmanagement Pvt. Ltd. | Valid 1 Jan 2026 to 31 Dec 2027 1. Scope of Supply MarineTech Spares FZE (supplier code SUP-A) supplies genuine and OEM-approved spare parts for main engines, turbochargers, steering gear, purifiers and control equipment to vessels managed by"
+    },
+    {
+      "doc_id": "SUP-B_Kochi_Marine_Engineering_Terms.pdf",
+      "kind": "pdf",
+      "words": 315,
+      "pages": 1,
+      "headings": [
+        "1. Scope of Supply",
+        "2. Prices and Currency",
+        "3. Minimum Order Value",
+        "4. Payment Terms and Early-Payment Discount",
+        "5. Delivery",
+        "6. Urgent Dispatch",
+        "7. Warranty",
+        "8. Returns"
+      ],
+      "opening": "Supplier Terms of Business: Kochi Marine Engineering Supplies (SUP-B) Willingdon Island, Kochi | Framework agreement with Bluefin Shipmanagement Pvt. Ltd. | Valid 1 Apr 2026 to 31 Mar 2027 1. Scope of Supply Kochi Marine Engineering Supplies (supplier code SUP-B) supplies consumables, seals, filters, bearings and wear parts for auxiliary engines, pumps, purifiers, compressors, oily water separators and boilers. SUP-B"
+    },
+    {
+      "doc_id": "TP-04_Technical_Purchasing_Procedure.pdf",
+      "kind": "pdf",
+      "words": 451,
+      "pages": 2,
+      "headings": [
+        "1. Purpose",
+        "2. Requisition",
+        "3. Approval Thresholds",
+        "4. Quotations",
+        "5. Supplier Selection",
+        "6. Lead Time Planning",
+        "7. Criticality A Spares",
+        "8. Emergency Purchases",
+        "9. Receipt and Records"
+      ],
+      "opening": "Technical Purchasing Procedure (TP-04) Bluefin Shipmanagement Pvt. Ltd. | Technical Department | Revision 7 | Effective 1 March 2026 1. Purpose This procedure governs how spare parts for the managed fleet are requisitioned, approved, ordered and delivered. It applies to all superintendents, technical managers and purchasers in the Technical Department. 2. Requisition Every purchase starts with a requisition raised by"
+    },
+    {
+      "doc_id": "spares_catalogue.csv",
+      "kind": "csv",
+      "words": 1305,
+      "rows": 48,
+      "columns": [
+        "part_no",
+        "description",
+        "equipment",
+        "maker",
+        "maker_ref",
+        "unit",
+        "unit_price_usd",
+        "supplier_id",
+        "lead_time_days",
+        "min_order_qty",
+        "criticality"
+      ],
+      "sample": [
+        "part_no: BF-ME-1001; description: Fuel injection valve nozzle; equipment: Main Engine; maker: Nordhavn Diesel Works; maker_ref: NDW-FIV-220; unit: pc; unit_price_usd: 412.50; supplier_id: SUP-A; lead_time_days: 21; min_order_qty: 4; criticality: A",
+        "part_no: BF-ME-1002; description: Exhaust valve spindle; equipment: Main Engine; maker: Nordhavn Diesel Works; maker_ref: NDW-EVS-118; unit: pc; unit_price_usd: 2860.00; supplier_id: SUP-A; lead_time_days: 35; min_order_qty: 1; criticality: A"
+      ]
+    }
+  ],
+  "total_words": 2432,
+  "has_csv": true
+}

@@ -1,0 +1,136 @@
+{
+  "model": "qwen2.5-3b-instruct @ http://127.0.0.1:8080/v1",
+  "started": "2026-11-26T17:16:50",
+  "checkpoint": "auto-approved (unattended run)",
+  "calibration": {
+    "probes": [
+      {
+        "case": "case_02",
+        "probe": "gold",
+        "expected": true,
+        "judge_verdict": true,
+        "correct": true
+      },
+      {
+        "case": "case_02",
+        "probe": "gold+padding",
+        "expected": true,
+        "judge_verdict": true,
+        "correct": true
+      },
+      {
+        "case": "case_02",
+        "probe": "fluff_only",
+        "expected": false,
+        "judge_verdict": false,
+        "correct": true
+      },
+      {
+        "case": "case_02",
+        "probe": "corrupted",
+        "expected": false,
+        "judge_verdict": false,
+        "correct": true
+      },
+      {
+        "case": "case_04",
+        "probe": "gold",
+        "expected": true,
+        "judge_verdict": true,
+        "correct": true
+      },
+      {
+        "case": "case_04",
+        "probe": "gold+padding",
+        "expected": true,
+        "judge_verdict": true,
+        "correct": true
+      },
+      {
+        "case": "case_04",
+        "probe": "fluff_only",
+        "expected": false,
+        "judge_verdict": false,
+        "correct": true
+      },
+      {
+        "case": "case_04",
+        "probe": "corrupted",
+        "expected": false,
+        "judge_verdict": false,
+        "correct": true
+      },
+      {
+        "case": "case_05",
+        "probe": "gold",
+        "expected": true,
+        "judge_verdict": true,
+        "correct": true
+      },
+      {
+        "case": "case_05",
+        "probe": "gold+padding",
+        "expected": true,
+        "judge_verdict": true,
+        "correct": true
+      },
+      {
+        "case": "case_05",
+        "probe": "fluff_only",
+        "expected": false,
+        "judge_verdict": false,
+        "correct": true
+      },
+      {
+        "case": "case_05",
+        "probe": "corrupted",
+        "expected": false,
+        "judge_verdict": false,
+        "correct": true
+      }
+    ],
+    "accuracy": 1.0,
+    "trustworthy": true
+  },
+  "tournament": {
+    "candidates": [
+      {
+        "style": "A_rules",
+        "pass_rate": 0.667,
+        "passed": 6,
+        "cases": 9,
+        "prompt_words": 141,
+        "chosen": false
+      },
+      {
+        "style": "B_procedure",
+        "pass_rate": 0.667,
+        "passed": 6,
+        "cases": 9,
+        "prompt_words": 162,
+        "chosen": false
+      },
+      {
+        "style": "C_persona",
+        "pass_rate": 0.778,
+        "passed": 7,
+        "cases": 9,
+        "prompt_words": 184,
+        "chosen": true
+      }
+    ],
+    "subset_ids": [
+      "case_11",
+      "case_13",
+      "case_14",
+      "case_15",
+      "case_20",
+      "case_07",
+      "case_09",
+      "case_10",
+      "case_17"
+    ],
+    "note": "Winner = highest pass rate on the subset (ties -> shorter prompt). Scored with the same pointwise judge, so there is no pairwise position bias."
+  },
+  "wall_s": 59.19638991355896
+}
