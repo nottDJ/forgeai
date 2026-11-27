@@ -173,8 +173,12 @@ def groundability_guard(llm: LLM, req: dict, retriever: Retriever, abort_ratio: 
             q = parse_json(q) or q
         if isinstance(q, dict):
             q = q.get("question") or next(iter(q.values()), "")
-        if str(q).strip():
-            gen_qs.append(str(q).strip())
+        q = str(q).strip()
+        # reject template placeholders and fragments the small model sometimes returns
+        if q and "{" not in q and "}" not in q and len(q.split()) >= 4:
+            gen_qs.append(q)
+        else:
+            gen_qs.append("")  # keep alignment with topics; empty -> no concrete question for this topic
     results = []
     for topic in topics:
         key_terms = [t for t in content_terms(topic) if t not in GENERIC] or content_terms(topic)
@@ -194,7 +198,7 @@ def groundability_guard(llm: LLM, req: dict, retriever: Retriever, abort_ratio: 
             continue
         idx = topics.index(topic)
         # Q1 = concrete instance a user would ask; Q2 = open "what do the documents say" question.
-        questions = ([gen_qs[idx]] if idx < len(gen_qs) and len(gen_qs) == len(topics) else []) + \
+        questions = ([gen_qs[idx]] if idx < len(gen_qs) and len(gen_qs) == len(topics) and gen_qs[idx] else []) + \
             [f"What do the documents say about {topic}?"]
         hits = []
         for q in questions:

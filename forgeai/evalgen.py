@@ -195,7 +195,7 @@ class EvalGenerator:
             if len(cases) >= n:
                 break
         for topic, q in list((self.req.get("unanswerable_examples") or {}).items())[:2]:
-            if not _dup(q, self.seen):  # concrete request the guard verified the docs cannot answer
+            if q and "{" not in q and not _dup(q, self.seen):  # concrete request the guard found unanswerable
                 self.seen.append(q)
                 cases.append({"type": "out_of_scope", "subtype": "partial_gap", "question": q, "key_facts": [],
                               "expected_sources": [], "expect_refusal": True, "topic": topic})
