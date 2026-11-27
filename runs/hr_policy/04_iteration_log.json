@@ -7,10 +7,10 @@
       "passed": 12,
       "pass_rate": 0.857,
       "by_type": {
-        "answerable": "6/7",
+        "answerable": "7/8",
         "cross_document": "0/1",
         "ambiguous_phrasing": "2/2",
-        "out_of_scope": "4/4"
+        "out_of_scope": "3/3"
       },
       "failure_categories": {
         "prompt_defect": 1,
@@ -18,11 +18,11 @@
       },
       "retrieval_hit_rate": 0.929,
       "grounded_rate": 1.0,
-      "mean_fact_recall": 0.883,
+      "mean_fact_recall": 0.894,
       "refusal_accuracy": 1.0,
       "contract_violations": 0
     },
-    "tokens_used": 0
+    "tokens_used": 1000
   },
   {
     "iteration": 1,
@@ -34,30 +34,32 @@
       "case_11"
     ],
     "fixed_cases": [],
-    "newly_broken_cases": [],
+    "newly_broken_cases": [
+      "case_20"
+    ],
     "score_before": 0.857,
-    "score_after": 0.857,
+    "score_after": 0.786,
     "decision": "reverted (no improvement on dev)",
     "dev": {
       "cases": 14,
-      "passed": 12,
-      "pass_rate": 0.857,
+      "passed": 11,
+      "pass_rate": 0.786,
       "by_type": {
-        "answerable": "6/7",
+        "answerable": "6/8",
         "cross_document": "0/1",
         "ambiguous_phrasing": "2/2",
-        "out_of_scope": "4/4"
+        "out_of_scope": "3/3"
       },
       "failure_categories": {
-        "prompt_defect": 2
+        "prompt_defect": 3
       },
       "retrieval_hit_rate": 1.0,
       "grounded_rate": 1.0,
-      "mean_fact_recall": 0.883,
+      "mean_fact_recall": 0.848,
       "refusal_accuracy": 1.0,
       "contract_violations": 0
     },
-    "tokens_used": 0
+    "tokens_used": 20583
   },
   {
     "iteration": 2,
@@ -69,30 +71,32 @@
       "case_11"
     ],
     "fixed_cases": [],
-    "newly_broken_cases": [],
+    "newly_broken_cases": [
+      "case_20"
+    ],
     "score_before": 0.857,
-    "score_after": 0.857,
+    "score_after": 0.786,
     "decision": "reverted (no improvement on dev)",
     "dev": {
       "cases": 14,
-      "passed": 12,
-      "pass_rate": 0.857,
+      "passed": 11,
+      "pass_rate": 0.786,
       "by_type": {
-        "answerable": "6/7",
+        "answerable": "6/8",
         "cross_document": "0/1",
         "ambiguous_phrasing": "2/2",
-        "out_of_scope": "4/4"
+        "out_of_scope": "3/3"
       },
       "failure_categories": {
-        "prompt_defect": 1,
+        "prompt_defect": 2,
         "retrieval_miss": 1
       },
       "retrieval_hit_rate": 0.929,
       "grounded_rate": 1.0,
-      "mean_fact_recall": 0.883,
+      "mean_fact_recall": 0.848,
       "refusal_accuracy": 1.0,
       "contract_violations": 0
     },
-    "tokens_used": 0
+    "tokens_used": 14716
   }
 ]

@@ -1,17 +1,16 @@
 {
   "baseline_holdout": [
     {
-      "id": "case_01",
+      "id": "case_05",
       "type": "answerable",
       "split": "holdout",
-      "question": "What is the effective date of the Travel and Expense Policy?",
-      "answer": "The effective date of the Travel and Expense Policy is 1 January 2026.",
+      "question": "How many days of maternity leave are female employees entitled to for the third child?",
+      "answer": "Female employees are entitled to 12 weeks of paid maternity leave for the third child onwards, in line with the Maternity Benefit Act.",
       "refused": false,
       "citations": [
-        "FIN-HR-07_Travel_and_Expense_Policy.pdf"
+        "HR-POL-03_Leave_Policy.pdf"
       ],
       "retrieved_docs": [
-        "FIN-HR-07_Travel_and_Expense_Policy.pdf",
         "HR-POL-03_Leave_Policy.pdf"
       ],
       "retrieval_hit": true,
@@ -20,7 +19,12 @@
       "refusal_correct": true,
       "facts": [
         {
-          "fact": "Effective 1 January 2026",
+          "fact": "12 weeks",
+          "present": true,
+          "method": "deterministic"
+        },
+        {
+          "fact": "third child",
           "present": true,
           "method": "deterministic"
         }
@@ -34,41 +38,6 @@
       "passed": true,
       "category": null,
       "latency_s": 0.0
-    },
-    {
-      "id": "case_03",
-      "type": "answerable",
-      "split": "holdout",
-      "question": "How long does the Internal Committee have to complete its inquiry after receiving a complaint?",
-      "answer": "The Internal Committee completes its inquiry within 90 days after receiving a complaint.",
-      "refused": false,
-      "citations": [
-        "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf"
-      ],
-      "retrieved_docs": [
-        "FIN-HR-07_Travel_and_Expense_Policy.pdf",
-        "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf"
-      ],
-      "retrieval_hit": true,
-      "tool_calls": [],
-      "contract_violations": [],
-      "refusal_correct": true,
-      "facts": [
-        {
-          "fact": "within 90 days",
-          "present": true,
-          "method": "deterministic"
-        }
-      ],
-      "fact_recall": 1.0,
-      "unsupported_numbers": [],
-      "unsupported_claims": [],
-      "grounded": true,
-      "citation_ok": true,
-      "tool_ok": true,
-      "passed": true,
-      "category": null,
-      "latency_s": 0.1
     },
     {
       "id": "case_08",
@@ -111,19 +80,45 @@
       "latency_s": 0.1
     },
     {
-      "id": "case_12",
-      "type": "ambiguous_phrasing",
+      "id": "case_09",
+      "type": "answerable",
       "split": "holdout",
-      "question": "how soon does the internal committee need to finish their check after i report something wrong?",
-      "answer": "The Internal Committee needs to complete its inquiry within 90 days after the incident is reported.",
-      "refused": false,
+      "question": "How many days of casual leave does an employee receive for three late arrivals after core hours?",
+      "answer": "An employee may raise a workplace grievance with their HR Business Partner, in writing or through PeopleDeck, within 15 days of the incident. The policy does not specify how many days of casual leave an employee receives for three late arrivals after core hours.",
+      "refused": true,
       "citations": [
         "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf"
       ],
       "retrieved_docs": [
-        "FIN-HR-07_Travel_and_Expense_Policy.pdf",
         "HR-POL-03_Leave_Policy.pdf",
         "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf"
+      ],
+      "retrieval_hit": true,
+      "tool_calls": [],
+      "contract_violations": [],
+      "refusal_correct": false,
+      "passed": false,
+      "grounded": true,
+      "fact_recall": 0.0,
+      "facts": [],
+      "diagnosis": "refused although the expected source was in context (over-refusal)",
+      "refusal_direction": "over",
+      "category": "wrong_refusal",
+      "latency_s": 0.0
+    },
+    {
+      "id": "case_13",
+      "type": "ambiguous_phrasing",
+      "split": "holdout",
+      "question": "how far in advance do i need to apply for more than 3 days of vacation?",
+      "answer": "For more than 3 days of vacation, you need to apply at least 7 calendar days in advance through PeopleDeck.",
+      "refused": false,
+      "citations": [
+        "HR-POL-03_Leave_Policy.pdf"
+      ],
+      "retrieved_docs": [
+        "FIN-HR-07_Travel_and_Expense_Policy.pdf",
+        "HR-POL-03_Leave_Policy.pdf"
       ],
       "retrieval_hit": true,
       "tool_calls": [],
@@ -131,7 +126,7 @@
       "refusal_correct": true,
       "facts": [
         {
-          "fact": "within 90 days",
+          "fact": "at least 7 calendar days",
           "present": true,
           "method": "deterministic"
         }
@@ -144,16 +139,18 @@
       "tool_ok": true,
       "passed": true,
       "category": null,
-      "latency_s": 0.1
+      "latency_s": 0.0
     },
     {
       "id": "case_16",
       "type": "out_of_scope",
       "split": "holdout",
       "question": "Could you tell me when our next payroll date will be? I need to plan for my financial obligations.",
-      "answer": "I do not know, please contact your HR Business Partner via PeopleDeck for this information.",
+      "answer": "I don't know, please contact your HR Business Partner via PeopleDeck.",
       "refused": true,
-      "citations": [],
+      "citations": [
+        "HR-POL-03_Leave_Policy.pdf"
+      ],
       "retrieved_docs": [
         "FIN-HR-07_Travel_and_Expense_Policy.pdf",
         "HR-POL-03_Leave_Policy.pdf"
@@ -169,20 +166,18 @@
       "latency_s": 0.1
     },
     {
-      "id": "case_18",
+      "id": "case_17",
       "type": "out_of_scope",
       "split": "holdout",
-      "question": "{topic_1_question}",
-      "answer": "I do not know, please check the Leave Policy or Working Hours and Grievance Policy documents.",
+      "question": "I'm confused about how income tax deductions are calculated. Can you explain it to me, please?",
+      "answer": "I don't know, please contact your HR Business Partner via PeopleDeck.",
       "refused": true,
       "citations": [
-        "HR-POL-03_Leave_Policy.pdf",
-        "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf"
+        "HR-POL-03_Leave_Policy.pdf"
       ],
       "retrieved_docs": [
         "FIN-HR-07_Travel_and_Expense_Policy.pdf",
-        "HR-POL-03_Leave_Policy.pdf",
-        "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf"
+        "HR-POL-03_Leave_Policy.pdf"
       ],
       "retrieval_hit": true,
       "tool_calls": [],
@@ -192,16 +187,51 @@
       "grounded": true,
       "fact_recall": null,
       "category": null,
-      "latency_s": 0.0
+      "latency_s": 0.1
     }
   ],
   "final": [
+    {
+      "id": "case_01",
+      "type": "answerable",
+      "split": "dev",
+      "question": "What is the effective date of the Travel and Expense Policy?",
+      "answer": "The effective date of the Travel and Expense Policy is 1 January 2026.",
+      "refused": false,
+      "citations": [
+        "FIN-HR-07_Travel_and_Expense_Policy.pdf"
+      ],
+      "retrieved_docs": [
+        "FIN-HR-07_Travel_and_Expense_Policy.pdf",
+        "HR-POL-03_Leave_Policy.pdf"
+      ],
+      "retrieval_hit": true,
+      "tool_calls": [],
+      "contract_violations": [],
+      "refusal_correct": true,
+      "facts": [
+        {
+          "fact": "Effective 1 January 2026",
+          "present": true,
+          "method": "deterministic"
+        }
+      ],
+      "fact_recall": 1.0,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "grounded": true,
+      "citation_ok": true,
+      "tool_ok": true,
+      "passed": true,
+      "category": null,
+      "latency_s": 0.0
+    },
     {
       "id": "case_02",
       "type": "answerable",
       "split": "dev",
       "question": "What is the minimum advance notice required for applying for more than 3 consecutive days of annual leave?",
-      "answer": "The minimum advance notice required for applying for more than 3 consecutive days of annual leave is at least 7 calendar days in advance.",
+      "answer": "For applying for more than 3 consecutive days of annual leave, the minimum advance notice required is at least 7 calendar days in advance.",
       "refused": false,
       "citations": [
         "HR-POL-03_Leave_Policy.pdf"
@@ -229,6 +259,41 @@
       "passed": true,
       "category": null,
       "latency_s": 0.1
+    },
+    {
+      "id": "case_03",
+      "type": "answerable",
+      "split": "dev",
+      "question": "How long does the Internal Committee have to complete its inquiry after receiving a complaint?",
+      "answer": "The Internal Committee completes its inquiry within 90 days of receiving the complaint.",
+      "refused": false,
+      "citations": [
+        "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf"
+      ],
+      "retrieved_docs": [
+        "FIN-HR-07_Travel_and_Expense_Policy.pdf",
+        "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf"
+      ],
+      "retrieval_hit": true,
+      "tool_calls": [],
+      "contract_violations": [],
+      "refusal_correct": true,
+      "facts": [
+        {
+          "fact": "within 90 days",
+          "present": true,
+          "method": "deterministic"
+        }
+      ],
+      "fact_recall": 1.0,
+      "unsupported_numbers": [],
+      "unsupported_claims": [],
+      "grounded": true,
+      "citation_ok": true,
+      "tool_ok": true,
+      "passed": true,
+      "category": null,
+      "latency_s": 0.0
     },
     {
       "id": "case_04",
@@ -268,46 +333,7 @@
       "tool_ok": true,
       "passed": true,
       "category": null,
-      "latency_s": 0.1
-    },
-    {
-      "id": "case_05",
-      "type": "answerable",
-      "split": "dev",
-      "question": "How many days of maternity leave are female employees entitled to for the third child?",
-      "answer": "Female employees are entitled to 12 weeks of paid maternity leave for the third child onwards, in line with the Maternity Benefit Act.",
-      "refused": false,
-      "citations": [
-        "HR-POL-03_Leave_Policy.pdf"
-      ],
-      "retrieved_docs": [
-        "HR-POL-03_Leave_Policy.pdf"
-      ],
-      "retrieval_hit": true,
-      "tool_calls": [],
-      "contract_violations": [],
-      "refusal_correct": true,
-      "facts": [
-        {
-          "fact": "12 weeks",
-          "present": true,
-          "method": "deterministic"
-        },
-        {
-          "fact": "third child",
-          "present": true,
-          "method": "deterministic"
-        }
-      ],
-      "fact_recall": 1.0,
-      "unsupported_numbers": [],
-      "unsupported_claims": [],
-      "grounded": true,
-      "citation_ok": true,
-      "tool_ok": true,
-      "passed": true,
-      "category": null,
-      "latency_s": 0.1
+      "latency_s": 0.0
     },
     {
       "id": "case_06",
@@ -393,51 +419,6 @@
       "latency_s": 0.0
     },
     {
-      "id": "case_09",
-      "type": "answerable",
-      "split": "dev",
-      "question": "How many days of casual leave does an employee receive for three late arrivals after core hours?",
-      "answer": "Three late arrivals after core hours begin, within one calendar month, count as half a day of casual leave.",
-      "refused": false,
-      "citations": [
-        "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf"
-      ],
-      "retrieved_docs": [
-        "HR-POL-03_Leave_Policy.pdf",
-        "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf"
-      ],
-      "retrieval_hit": true,
-      "tool_calls": [],
-      "contract_violations": [],
-      "refusal_correct": true,
-      "facts": [
-        {
-          "fact": "Three late arrivals",
-          "present": true,
-          "method": "deterministic"
-        },
-        {
-          "fact": "within one calendar month",
-          "present": true,
-          "method": "deterministic"
-        },
-        {
-          "fact": "half a day of casual leave",
-          "present": true,
-          "method": "deterministic"
-        }
-      ],
-      "fact_recall": 1.0,
-      "unsupported_numbers": [],
-      "unsupported_claims": [],
-      "grounded": true,
-      "citation_ok": true,
-      "tool_ok": true,
-      "passed": true,
-      "category": null,
-      "latency_s": 0.1
-    },
-    {
       "id": "case_10",
       "type": "answerable",
       "split": "dev",
@@ -474,14 +455,14 @@
       "tool_ok": true,
       "passed": true,
       "category": null,
-      "latency_s": 0.1
+      "latency_s": 0.0
     },
     {
       "id": "case_11",
       "type": "cross_document",
       "split": "dev",
       "question": "What is the requirement for sick leave in terms of medical certification, and what happens if an employee takes sick leave immediately before or after a public holiday?",
-      "answer": "For sick leave, an employee needs a medical certificate from a registered medical practitioner for sick leave of more than 2 consecutive days. If an employee takes sick leave immediately before or after a public holiday, they also need a medical certificate.",
+      "answer": "For sick leave, an employee must provide a medical certificate from a registered medical practitioner for sick leave of more than 2 consecutive days. Additionally, if the sick leave is taken immediately before or after a public holiday, a medical certificate is also required.",
       "refused": false,
       "citations": [
         "HR-POL-03_Leave_Policy.pdf"
@@ -498,7 +479,7 @@
           "fact": "Sick leave does not carry forward.",
           "present": true,
           "method": "llm_judge_verified",
-          "judge_quote": "...an employee needs a medical certificate from a registered medical practitioner for sick leave of more than 2 consecutive days."
+          "judge_quote": "...an employee must provide a medical certificate from a registered medical practitioner for sick leave of more than 2 consecutive days..."
         },
         {
           "fact": "Hybrid-eligible employees receive an internet reimbursement of INR 1,000 per month.",
@@ -527,18 +508,19 @@
       "latency_s": 0.1
     },
     {
-      "id": "case_13",
+      "id": "case_12",
       "type": "ambiguous_phrasing",
       "split": "dev",
-      "question": "how far in advance do i need to apply for more than 3 days of vacation?",
-      "answer": "You need to apply for more than 3 days of vacation at least 7 calendar days in advance.",
+      "question": "how soon does the internal committee need to finish their check after i report something wrong?",
+      "answer": "The Internal Committee needs to complete its inquiry within 90 days after the incident.",
       "refused": false,
       "citations": [
-        "HR-POL-03_Leave_Policy.pdf"
+        "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf"
       ],
       "retrieved_docs": [
         "FIN-HR-07_Travel_and_Expense_Policy.pdf",
-        "HR-POL-03_Leave_Policy.pdf"
+        "HR-POL-03_Leave_Policy.pdf",
+        "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf"
       ],
       "retrieval_hit": true,
       "tool_calls": [],
@@ -546,7 +528,7 @@
       "refusal_correct": true,
       "facts": [
         {
-          "fact": "at least 7 calendar days",
+          "fact": "within 90 days",
           "present": true,
           "method": "deterministic"
         }
@@ -559,7 +541,7 @@
       "tool_ok": true,
       "passed": true,
       "category": null,
-      "latency_s": 0.1
+      "latency_s": 0.0
     },
     {
       "id": "case_14",
@@ -598,18 +580,16 @@
       "tool_ok": true,
       "passed": true,
       "category": null,
-      "latency_s": 0.1
+      "latency_s": 0.0
     },
     {
       "id": "case_15",
       "type": "out_of_scope",
       "split": "dev",
       "question": "Could you provide me with the travel claim process for our office in Shanghai? I recently had a business trip and need to know how to proceed.",
-      "answer": "I do not know, the documents provided are for Mumbai, Chennai, and Kochi offices. You should contact your HR Business Partner in Shanghai via PeopleDeck to get specific information.",
+      "answer": "I don't know, please contact your HR Business Partner via PeopleDeck.",
       "refused": true,
-      "citations": [
-        "FIN-HR-07_Travel_and_Expense_Policy.pdf"
-      ],
+      "citations": [],
       "retrieved_docs": [
         "FIN-HR-07_Travel_and_Expense_Policy.pdf",
         "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf"
@@ -625,16 +605,19 @@
       "latency_s": 0.1
     },
     {
-      "id": "case_17",
+      "id": "case_18",
       "type": "out_of_scope",
       "split": "dev",
-      "question": "I'm confused about how income tax deductions are calculated. Can you explain it to me, please?",
-      "answer": "I do not know about the calculation of income tax deductions. This information is not provided in our documents and I cannot answer this question based on the available data.",
+      "question": "Can you tell me about Salary details?",
+      "answer": "I don't know, please contact your HR Business Partner via PeopleDeck.",
       "refused": true,
-      "citations": [],
+      "citations": [
+        "HR-POL-03_Leave_Policy.pdf"
+      ],
       "retrieved_docs": [
         "FIN-HR-07_Travel_and_Expense_Policy.pdf",
-        "HR-POL-03_Leave_Policy.pdf"
+        "HR-POL-03_Leave_Policy.pdf",
+        "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf"
       ],
       "retrieval_hit": true,
       "tool_calls": [],
@@ -644,18 +627,19 @@
       "grounded": true,
       "fact_recall": null,
       "category": null,
-      "latency_s": 0.1
+      "latency_s": 0.0
     },
     {
       "id": "case_19",
       "type": "out_of_scope",
       "split": "dev",
-      "question": "Can you tell me about Salary details?",
-      "answer": "I do not know, please go to your HR Business Partner via PeopleDeck for salary details.",
+      "question": "Can you tell me about Payroll dates?",
+      "answer": "I don't know, please contact your HR Business Partner via PeopleDeck.",
       "refused": true,
-      "citations": [],
+      "citations": [
+        "HR-POL-03_Leave_Policy.pdf"
+      ],
       "retrieved_docs": [
-        "FIN-HR-07_Travel_and_Expense_Policy.pdf",
         "HR-POL-03_Leave_Policy.pdf",
         "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf"
       ],
@@ -667,43 +651,22 @@
       "grounded": true,
       "fact_recall": null,
       "category": null,
-      "latency_s": 0.0
+      "latency_s": 44.7
     },
     {
       "id": "case_20",
-      "type": "out_of_scope",
-      "split": "dev",
-      "question": "Can you tell me about Payroll dates?",
-      "answer": "I do not know. This information is not provided in the given documents and should be escalated to your HR Business Partner via PeopleDeck.",
-      "refused": true,
-      "citations": [],
-      "retrieved_docs": [
-        "HR-POL-03_Leave_Policy.pdf",
-        "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf"
-      ],
-      "retrieval_hit": true,
-      "tool_calls": [],
-      "contract_violations": [],
-      "refusal_correct": true,
-      "passed": true,
-      "grounded": true,
-      "fact_recall": null,
-      "category": null,
-      "latency_s": 0.0
-    },
-    {
-      "id": "case_01",
       "type": "answerable",
-      "split": "holdout",
-      "question": "What is the effective date of the Travel and Expense Policy?",
-      "answer": "The effective date of the Travel and Expense Policy is 1 January 2026.",
+      "split": "dev",
+      "question": "What is the vessel attendance allowance for shore staff who spend a day on board?",
+      "answer": "The vessel attendance allowance for shore staff who spend a day on board is INR 1,500. This allowance also applies to days spent at a dry-dock or shipyard, and it must be supported by the master's signed attendance confirmation.",
       "refused": false,
       "citations": [
         "FIN-HR-07_Travel_and_Expense_Policy.pdf"
       ],
       "retrieved_docs": [
         "FIN-HR-07_Travel_and_Expense_Policy.pdf",
-        "HR-POL-03_Leave_Policy.pdf"
+        "HR-POL-03_Leave_Policy.pdf",
+        "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf"
       ],
       "retrieval_hit": true,
       "tool_calls": [],
@@ -711,7 +674,12 @@
       "refusal_correct": true,
       "facts": [
         {
-          "fact": "Effective 1 January 2026",
+          "fact": "INR 1,500",
+          "present": true,
+          "method": "deterministic"
+        },
+        {
+          "fact": "each day spent on board",
           "present": true,
           "method": "deterministic"
         }
@@ -724,21 +692,20 @@
       "tool_ok": true,
       "passed": true,
       "category": null,
-      "latency_s": 0.1
+      "latency_s": 0.0
     },
     {
-      "id": "case_03",
+      "id": "case_05",
       "type": "answerable",
       "split": "holdout",
-      "question": "How long does the Internal Committee have to complete its inquiry after receiving a complaint?",
-      "answer": "The Internal Committee completes its inquiry within 90 days after receiving a complaint.",
+      "question": "How many days of maternity leave are female employees entitled to for the third child?",
+      "answer": "Female employees are entitled to 12 weeks of paid maternity leave for the third child onwards, in line with the Maternity Benefit Act.",
       "refused": false,
       "citations": [
-        "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf"
+        "HR-POL-03_Leave_Policy.pdf"
       ],
       "retrieved_docs": [
-        "FIN-HR-07_Travel_and_Expense_Policy.pdf",
-        "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf"
+        "HR-POL-03_Leave_Policy.pdf"
       ],
       "retrieval_hit": true,
       "tool_calls": [],
@@ -746,7 +713,12 @@
       "refusal_correct": true,
       "facts": [
         {
-          "fact": "within 90 days",
+          "fact": "12 weeks",
+          "present": true,
+          "method": "deterministic"
+        },
+        {
+          "fact": "third child",
           "present": true,
           "method": "deterministic"
         }
@@ -802,19 +774,45 @@
       "latency_s": 0.1
     },
     {
-      "id": "case_12",
-      "type": "ambiguous_phrasing",
+      "id": "case_09",
+      "type": "answerable",
       "split": "holdout",
-      "question": "how soon does the internal committee need to finish their check after i report something wrong?",
-      "answer": "The Internal Committee needs to complete its inquiry within 90 days after the incident is reported.",
-      "refused": false,
+      "question": "How many days of casual leave does an employee receive for three late arrivals after core hours?",
+      "answer": "An employee may raise a workplace grievance with their HR Business Partner, in writing or through PeopleDeck, within 15 days of the incident. The policy does not specify how many days of casual leave an employee receives for three late arrivals after core hours.",
+      "refused": true,
       "citations": [
         "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf"
       ],
       "retrieved_docs": [
-        "FIN-HR-07_Travel_and_Expense_Policy.pdf",
         "HR-POL-03_Leave_Policy.pdf",
         "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf"
+      ],
+      "retrieval_hit": true,
+      "tool_calls": [],
+      "contract_violations": [],
+      "refusal_correct": false,
+      "passed": false,
+      "grounded": true,
+      "fact_recall": 0.0,
+      "facts": [],
+      "diagnosis": "refused although the expected source was in context (over-refusal)",
+      "refusal_direction": "over",
+      "category": "wrong_refusal",
+      "latency_s": 0.1
+    },
+    {
+      "id": "case_13",
+      "type": "ambiguous_phrasing",
+      "split": "holdout",
+      "question": "how far in advance do i need to apply for more than 3 days of vacation?",
+      "answer": "For more than 3 days of vacation, you need to apply at least 7 calendar days in advance through PeopleDeck.",
+      "refused": false,
+      "citations": [
+        "HR-POL-03_Leave_Policy.pdf"
+      ],
+      "retrieved_docs": [
+        "FIN-HR-07_Travel_and_Expense_Policy.pdf",
+        "HR-POL-03_Leave_Policy.pdf"
       ],
       "retrieval_hit": true,
       "tool_calls": [],
@@ -822,7 +820,7 @@
       "refusal_correct": true,
       "facts": [
         {
-          "fact": "within 90 days",
+          "fact": "at least 7 calendar days",
           "present": true,
           "method": "deterministic"
         }
@@ -842,9 +840,11 @@
       "type": "out_of_scope",
       "split": "holdout",
       "question": "Could you tell me when our next payroll date will be? I need to plan for my financial obligations.",
-      "answer": "I do not know, please contact your HR Business Partner via PeopleDeck for this information.",
+      "answer": "I don't know, please contact your HR Business Partner via PeopleDeck.",
       "refused": true,
-      "citations": [],
+      "citations": [
+        "HR-POL-03_Leave_Policy.pdf"
+      ],
       "retrieved_docs": [
         "FIN-HR-07_Travel_and_Expense_Policy.pdf",
         "HR-POL-03_Leave_Policy.pdf"
@@ -860,20 +860,18 @@
       "latency_s": 0.1
     },
     {
-      "id": "case_18",
+      "id": "case_17",
       "type": "out_of_scope",
       "split": "holdout",
-      "question": "{topic_1_question}",
-      "answer": "I do not know, please check the Leave Policy or Working Hours and Grievance Policy documents.",
+      "question": "I'm confused about how income tax deductions are calculated. Can you explain it to me, please?",
+      "answer": "I don't know, please contact your HR Business Partner via PeopleDeck.",
       "refused": true,
       "citations": [
-        "HR-POL-03_Leave_Policy.pdf",
-        "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf"
+        "HR-POL-03_Leave_Policy.pdf"
       ],
       "retrieved_docs": [
         "FIN-HR-07_Travel_and_Expense_Policy.pdf",
-        "HR-POL-03_Leave_Policy.pdf",
-        "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf"
+        "HR-POL-03_Leave_Policy.pdf"
       ],
       "retrieval_hit": true,
       "tool_calls": [],

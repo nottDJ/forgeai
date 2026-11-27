@@ -51,14 +51,5 @@ documented_gaps:
 - Salary details
 - Payroll dates
 - Income tax deductions
-partially_supported_topics:
-- Leave balances
-- Travel claims
-- Hybrid work rules
-- Working hours
-- Grievance procedures
-unanswerable_examples:
-  Leave balances: '{topic_1_question}'
-  Travel claims: '{topic_2_question}'
-  Working hours: '{topic_7_question}'
-  Grievance procedures: '{topic_8_question}'
+partially_supported_topics: []
+unanswerable_examples: {}

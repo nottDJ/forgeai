@@ -10,18 +10,14 @@
         "leave",
         "balances"
       ],
-      "unanswered_example": "{topic_1_question}",
       "key_term_passages": 8,
-      "verdict": "partial",
+      "verdict": "supported",
       "questions": [
-        "{topic_1_question}",
         "What do the documents say about Leave balances?"
       ],
-      "evidence_quote": "Leave balances... may be carried forward into the next leave year. Any balance above 10 days lapses on 31 December unless the Head of HR has approved an exception in writing because of business requirements",
+      "evidence_quote": "Unused annual leave of up to 10 days may be carried forward into the next leave year. Any balance above 10 days lapses on 31 December unless the Head of HR has approved an exception in writing because of business requirements",
       "evidence_docs": [
-        "FIN-HR-07_Travel_and_Expense_Policy.pdf",
-        "HR-POL-03_Leave_Policy.pdf",
-        "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf"
+        "HR-POL-03_Leave_Policy.pdf"
       ],
       "reason": "",
       "checks": []
@@ -36,18 +32,14 @@
         "travel",
         "claims"
       ],
-      "unanswered_example": "{topic_2_question}",
       "key_term_passages": 7,
-      "verdict": "partial",
+      "verdict": "supported",
       "questions": [
-        "{topic_2_question}",
         "What do the documents say about Travel claims?"
       ],
-      "evidence_quote": "Travel and Expense Policy (FIN-HR-07) covers business travel by shore staff, including travel to attend vessels in port, dry-docks, vendor sites, training and client meetings",
+      "evidence_quote": "Expense claims must be submitted in PeopleDeck within 30 days of returning from the trip",
       "evidence_docs": [
-        "FIN-HR-07_Travel_and_Expense_Policy.pdf",
-        "HR-POL-03_Leave_Policy.pdf",
-        "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf"
+        "FIN-HR-07_Travel_and_Expense_Policy.pdf"
       ],
       "reason": "",
       "checks": []
@@ -61,21 +53,16 @@
         "hybrid"
       ],
       "key_term_passages": 5,
-      "verdict": "partial",
+      "verdict": "supported",
       "questions": [
-        "{topic_3_question}",
         "What do the documents say about Hybrid work rules?"
       ],
-      "evidence_quote": "",
+      "evidence_quote": "Hybrid-eligible employees receive an internet reimbursement of INR 1,000 per month, claimed through PeopleDeck with the monthly bill. The company provides a laptop and headset; a one-time home office allowance of INR 5,000 is paid after the first 3 months of hybrid work. Employees must use the company VPN for all work from home",
       "evidence_docs": [
-        "HR-POL-03_Leave_Policy.pdf",
         "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf"
       ],
       "reason": "",
-      "checks": [
-        "Q2: model's quote not found in documents -> claim discarded",
-        "LLM found no answer, but key terms occur in 5 passages with strong retrieval -> kept as partial (needs human review)"
-      ]
+      "checks": []
     },
     {
       "topic": "Salary details",
@@ -88,7 +75,6 @@
       "key_term_passages": 1,
       "verdict": "unsupported",
       "questions": [
-        "{topic_4_question}",
         "What do the documents say about Salary details?"
       ],
       "evidence_quote": "",
@@ -97,9 +83,7 @@
         "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf"
       ],
       "reason": "",
-      "checks": [
-        "Q2: quote not relevant to the question (no shared key term, similarity 0.53) -> claim discarded"
-      ]
+      "checks": []
     },
     {
       "topic": "Payroll dates",
@@ -143,16 +127,13 @@
         "working",
         "hours"
       ],
-      "unanswered_example": "{topic_7_question}",
       "key_term_passages": 12,
-      "verdict": "partial",
+      "verdict": "supported",
       "questions": [
-        "{topic_7_question}",
         "What do the documents say about Working hours?"
       ],
-      "evidence_quote": "Working Hours, Hybrid Work and Grievance Policy (HR-POL-05) Bluefin Shipmanagement Pvt. Ltd. | Version 1.6 | Effective 1 July 2025 The standard working day for shore staff is 9 hours including a 1-hour lunch break, Monday to Friday",
+      "evidence_quote": "the standard working day for shore staff is 9 hours including a 1-hour lunch break, Monday to Friday",
       "evidence_docs": [
-        "FIN-HR-07_Travel_and_Expense_Policy.pdf",
         "HR-POL-03_Leave_Policy.pdf",
         "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf"
       ],
@@ -167,17 +148,14 @@
       "key_terms_in_corpus": [
         "grievance"
       ],
-      "unanswered_example": "{topic_8_question}",
       "key_term_passages": 5,
-      "verdict": "partial",
+      "verdict": "supported",
       "questions": [
-        "{topic_8_question}",
         "What do the documents say about Grievance procedures?"
       ],
       "evidence_quote": "An employee may raise a workplace grievance with their HR Business Partner, in writing or through PeopleDeck, within 15 days of the incident. HR acknowledges the grievance within 3 working days and aims to resolve it within 21 working days",
       "evidence_docs": [
-        "FIN-HR-07_Travel_and_Expense_Policy.pdf",
-        "HR-POL-03_Leave_Policy.pdf"
+        "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf"
       ],
       "reason": "",
       "checks": []

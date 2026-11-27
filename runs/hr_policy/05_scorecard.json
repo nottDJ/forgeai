@@ -7,10 +7,10 @@
       "passed": 12,
       "pass_rate": 0.857,
       "by_type": {
-        "answerable": "6/7",
+        "answerable": "7/8",
         "cross_document": "0/1",
         "ambiguous_phrasing": "2/2",
-        "out_of_scope": "4/4"
+        "out_of_scope": "3/3"
       },
       "failure_categories": {
         "prompt_defect": 1,
@@ -18,115 +18,133 @@
       },
       "retrieval_hit_rate": 0.929,
       "grounded_rate": 1.0,
-      "mean_fact_recall": 0.883,
+      "mean_fact_recall": 0.894,
       "refusal_accuracy": 1.0,
       "contract_violations": 0
     },
     {
       "iteration": 1,
       "cases": 14,
-      "passed": 12,
-      "pass_rate": 0.857,
+      "passed": 11,
+      "pass_rate": 0.786,
       "by_type": {
-        "answerable": "6/7",
+        "answerable": "6/8",
         "cross_document": "0/1",
         "ambiguous_phrasing": "2/2",
-        "out_of_scope": "4/4"
+        "out_of_scope": "3/3"
       },
       "failure_categories": {
-        "prompt_defect": 2
+        "prompt_defect": 3
       },
       "retrieval_hit_rate": 1.0,
       "grounded_rate": 1.0,
-      "mean_fact_recall": 0.883,
+      "mean_fact_recall": 0.848,
       "refusal_accuracy": 1.0,
       "contract_violations": 0
     },
     {
       "iteration": 2,
       "cases": 14,
-      "passed": 12,
-      "pass_rate": 0.857,
+      "passed": 11,
+      "pass_rate": 0.786,
       "by_type": {
-        "answerable": "6/7",
+        "answerable": "6/8",
         "cross_document": "0/1",
         "ambiguous_phrasing": "2/2",
-        "out_of_scope": "4/4"
+        "out_of_scope": "3/3"
       },
       "failure_categories": {
-        "prompt_defect": 1,
+        "prompt_defect": 2,
         "retrieval_miss": 1
       },
       "retrieval_hit_rate": 0.929,
       "grounded_rate": 1.0,
-      "mean_fact_recall": 0.883,
+      "mean_fact_recall": 0.848,
       "refusal_accuracy": 1.0,
       "contract_violations": 0
     }
   ],
   "holdout_baseline": {
     "cases": 6,
-    "passed": 6,
-    "pass_rate": 1.0,
+    "passed": 5,
+    "pass_rate": 0.833,
     "by_type": {
-      "answerable": "3/3",
+      "answerable": "2/3",
       "ambiguous_phrasing": "1/1",
       "out_of_scope": "2/2"
     },
-    "failure_categories": {},
+    "failure_categories": {
+      "wrong_refusal": 1
+    },
     "retrieval_hit_rate": 1.0,
     "grounded_rate": 1.0,
-    "mean_fact_recall": 1.0,
-    "refusal_accuracy": 1.0,
+    "mean_fact_recall": 0.75,
+    "refusal_accuracy": 0.833,
     "contract_violations": 0
   },
   "holdout_final": {
     "cases": 6,
-    "passed": 6,
-    "pass_rate": 1.0,
+    "passed": 5,
+    "pass_rate": 0.833,
     "by_type": {
-      "answerable": "3/3",
+      "answerable": "2/3",
       "ambiguous_phrasing": "1/1",
       "out_of_scope": "2/2"
     },
-    "failure_categories": {},
+    "failure_categories": {
+      "wrong_refusal": 1
+    },
     "retrieval_hit_rate": 1.0,
     "grounded_rate": 1.0,
-    "mean_fact_recall": 1.0,
-    "refusal_accuracy": 1.0,
+    "mean_fact_recall": 0.75,
+    "refusal_accuracy": 0.833,
     "contract_violations": 0
   },
   "final_all": {
     "cases": 20,
-    "passed": 18,
-    "pass_rate": 0.9,
+    "passed": 17,
+    "pass_rate": 0.85,
     "by_type": {
-      "answerable": "9/10",
+      "answerable": "9/11",
       "cross_document": "0/1",
       "ambiguous_phrasing": "3/3",
-      "out_of_scope": "6/6"
+      "out_of_scope": "5/5"
     },
     "failure_categories": {
       "prompt_defect": 1,
-      "retrieval_miss": 1
+      "retrieval_miss": 1,
+      "wrong_refusal": 1
     },
     "retrieval_hit_rate": 0.95,
     "grounded_rate": 1.0,
-    "mean_fact_recall": 0.916,
-    "refusal_accuracy": 1.0,
+    "mean_fact_recall": 0.855,
+    "refusal_accuracy": 0.95,
     "contract_violations": 0
   },
   "judge_calibration": 1.0,
   "stop_reason": "early stop: two consecutive iterations without improvement",
   "usage": {
-    "calls": 0,
-    "cache_hits": 180,
-    "replayed_tokens": 144282,
-    "replayed_seconds": 6117.1,
-    "prompt_tokens": 0,
-    "completion_tokens": 0,
-    "total_tokens": 0,
-    "seconds": 0.0,
-    "by_stage": {}
+    "calls": 37,
+    "cache_hits": 163,
+    "replayed_tokens": 109477,
+    "replayed_seconds": 5880.1,
+    "prompt_tokens": 34311,
+    "completion_tokens": 1988,
+    "total_tokens": 36299,
+    "seconds": 1377.7,
+    "by_stage": {
+      "agent": {
+        "calls": 32,
+        "prompt_tokens": 30473,
+        "completion_tokens": 1836,
+        "seconds": 1206.45
+      },
+      "judge": {
+        "calls": 5,
+        "prompt_tokens": 3838,
+        "completion_tokens": 152,
+        "seconds": 171.25
+      }
+    }
   }
 }

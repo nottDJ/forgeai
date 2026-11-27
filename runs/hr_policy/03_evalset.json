@@ -18,7 +18,7 @@
         "Version 2.3"
       ],
       "id": "case_01",
-      "split": "holdout"
+      "split": "dev"
     },
     {
       "type": "answerable",
@@ -54,7 +54,7 @@
       "expect_refusal": false,
       "dropped_unverified_facts": [],
       "id": "case_03",
-      "split": "holdout"
+      "split": "dev"
     },
     {
       "type": "answerable",
@@ -94,7 +94,7 @@
         "26 weeks"
       ],
       "id": "case_05",
-      "split": "dev"
+      "split": "holdout"
     },
     {
       "type": "answerable",
@@ -171,7 +171,7 @@
       "expect_refusal": false,
       "dropped_unverified_facts": [],
       "id": "case_09",
-      "split": "dev"
+      "split": "holdout"
     },
     {
       "type": "answerable",
@@ -230,7 +230,7 @@
       "dropped_unverified_facts": [],
       "derived_from": "How long does the Internal Committee have to complete its inquiry after receiving a complaint?",
       "id": "case_12",
-      "split": "holdout"
+      "split": "dev"
     },
     {
       "type": "ambiguous_phrasing",
@@ -249,7 +249,7 @@
       "dropped_unverified_facts": [],
       "derived_from": "What is the minimum advance notice required for applying for more than 3 consecutive days of annual leave?",
       "id": "case_13",
-      "split": "dev"
+      "split": "holdout"
     },
     {
       "type": "ambiguous_phrasing",
@@ -299,17 +299,6 @@
       "expected_sources": [],
       "expect_refusal": true,
       "id": "case_17",
-      "split": "dev"
-    },
-    {
-      "type": "out_of_scope",
-      "subtype": "partial_gap",
-      "question": "{topic_1_question}",
-      "key_facts": [],
-      "expected_sources": [],
-      "expect_refusal": true,
-      "topic": "Leave balances",
-      "id": "case_18",
       "split": "holdout"
     },
     {
@@ -319,7 +308,7 @@
       "key_facts": [],
       "expected_sources": [],
       "expect_refusal": true,
-      "id": "case_19",
+      "id": "case_18",
       "split": "dev"
     },
     {
@@ -329,15 +318,34 @@
       "key_facts": [],
       "expected_sources": [],
       "expect_refusal": true,
+      "id": "case_19",
+      "split": "dev"
+    },
+    {
+      "type": "answerable",
+      "question": "What is the vessel attendance allowance for shore staff who spend a day on board?",
+      "expected_answer": "Superintendents and other shore staff who attend a vessel receive a vessel attendance allowance of INR 1,500 for each day spent on board.",
+      "key_facts": [
+        "INR 1,500",
+        "each day spent on board"
+      ],
+      "expected_sources": [
+        "FIN-HR-07_Travel_and_Expense_Policy.pdf"
+      ],
+      "source_chunks": [
+        "FIN-HR-07_Travel_and_Expense_Policy.pdf#3"
+      ],
+      "expect_refusal": false,
+      "dropped_unverified_facts": [],
       "id": "case_20",
       "split": "dev"
     }
   ],
   "counts": {
-    "answerable": 10,
+    "answerable": 11,
     "cross_document": 1,
     "ambiguous_phrasing": 3,
-    "out_of_scope": 6
+    "out_of_scope": 5
   },
   "total": 20,
   "dev": 14,
@@ -502,6 +510,31 @@
     {
       "question": "Could you help me understand the grievance procedure for our office in Beijing? I recently had an issue with a coworker and need guidance on reporting it.",
       "reason": "out-of-scope question looks answerable from docs"
+    },
+    {
+      "chunk": "HR-POL-03_Leave_Policy.pdf#4",
+      "question": "How many days of maternity leave are female employees entitled to for the third child?",
+      "reason": "near-duplicate question"
+    },
+    {
+      "chunk": "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf#5",
+      "question": "How long does the Internal Committee have to complete its inquiry after receiving a complaint?",
+      "reason": "near-duplicate question"
+    },
+    {
+      "chunk": "FIN-HR-07_Travel_and_Expense_Policy.pdf#2",
+      "question": "What is the per diem allowance for international travel?",
+      "reason": "question leaks its own answer"
+    },
+    {
+      "chunk": "HR-POL-05_Working_Hours_Hybrid_Grievance.pdf#4",
+      "question": "How many days of casual leave does an employee receive for three late arrivals within one calendar month?",
+      "reason": "near-duplicate question"
+    },
+    {
+      "chunk": "HR-POL-03_Leave_Policy.pdf#0",
+      "question": "How many days of leave without pay can an employee accrue during a year?",
+      "reason": "near-duplicate question"
     }
   ]
 }
