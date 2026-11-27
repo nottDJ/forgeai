@@ -149,6 +149,7 @@ def run_factory(brief: str, doc_folder: str, out_dir: str, *, mode: str = "unatt
                  usage=llm.usage.to_dict(), wall_s=time.time() - t0)
     _dump(out / "04_iteration_log.json", opt["history"])
     scorecard = {"model": state["model"], "iterations": [{"iteration": h["iteration"], **h["dev"]} for h in opt["history"]],
+                 "dev_final": opt["dev_summary"],  # the shipped agent's dev score (iterations[-1] may be a reverted attempt)
                  "holdout_baseline": state["holdout_baseline"], "holdout_final": state["holdout_final"],
                  "final_all": state["final_all"], "judge_calibration": state["calibration"]["accuracy"],
                  "stop_reason": opt["stop_reason"], "usage": state["usage"]}

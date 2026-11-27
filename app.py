@@ -90,7 +90,12 @@ with tab_runs:
         m = st.columns(4)
         m[0].metric("Holdout pass (final)", f"{sc['holdout_final']['pass_rate']:.0%}",
                     f"{(sc['holdout_final']['pass_rate'] - sc['holdout_baseline']['pass_rate']) * 100:+.0f} pts vs baseline")
-        m[1].metric("Dev pass (final)", f"{sc['iterations'][-1]['pass_rate']:.0%}")
+        if "dev_final" in sc:
+            dev_final = sc["dev_final"]["pass_rate"]
+        else:  # older runs: last iteration may be a reverted attempt, so recompute from per-case results
+            res = [r for r in json.loads((run / "06_case_results.json").read_text())["final"] if r["split"] == "dev"]
+            dev_final = sum(r["passed"] for r in res) / max(1, len(res))
+        m[1].metric("Dev pass (final)", f"{dev_final:.0%}")
         m[2].metric("Judge calibration", f"{sc['judge_calibration']:.0%}")
         m[3].metric("LLM calls (live + cached)", sc["usage"]["calls"] + sc["usage"].get("cache_hits", 0))
         st.markdown((run / "REPORT.md").read_text())
