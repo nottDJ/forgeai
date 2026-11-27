@@ -34,7 +34,7 @@ back something that works. ForgeAI does that **unattended**:
 Every stage runs on a **small open model** (Qwen2.5-3B-Instruct, 4-bit). The design assumes the model will be
 wrong at every stage: inventing test facts, quoting evidence that isn't there, attaching tools nobody asked for,
 grading itself generously. So **every model output passes a deterministic check before the pipeline trusts it.**
-[`docs/ENGINEERING_LOG.md`](docs/ENGINEERING_LOG.md) documents 16 such failures found during development and the check that now catches each one.
+[`docs/ENGINEERING_LOG.md`](docs/ENGINEERING_LOG.md) documents 17 such failures found during development and the check that now catches each one.
 
 ## Results
 
@@ -42,9 +42,9 @@ Three end-to-end runs are committed in [`runs/`](runs), all produced by the same
 
 | Run | Gaps flagged by the guard | Tools attached | Cases | Dev (optimizer saw) | **Holdout (never seen)** | Loop |
 |---|---|---|---|---|---|---|
-| [HR policy assistant](runs/hr_policy/REPORT.md) | salary, payroll dates, income tax | — | 20 | 86% → 86% | **100% → 100%** | 2 fixes tried, both reverted, early stop |
+| [HR policy assistant](runs/hr_policy/REPORT.md) | salary, payroll dates, income tax | — | 20 | 86% → 86% | **83% → 83%** | 2 fixes tried, both reverted, early stop |
 | [Ship-spares procurement](runs/ship_spares/REPORT.md) | on-board stock levels | `csv_lookup`, `calculator` | 20 | 87% → 93% | **80% → 80%** | 1 accepted, 2 reverted, early stop |
-| [Passage planning (unseen-brief test)](runs/voyage_weather_unattended/REPORT.md) | live weather routed to a tool, not called a gap | `weather` | 8 | 100% | 50% (2 cases) | dev all passing |
+| [Passage planning (unseen-brief test)](runs/voyage_weather_unattended/REPORT.md) | live weather routed to a tool; one false gap ("check against thresholds") | `weather` | 8 | 100% | 50% (2 cases) | dev all passing |
 
 All flagged gaps were planted on purpose: each brief asks for something its documents do not contain. Every
 remaining failure is listed with a diagnosis in its report, and the HR report notes a malformed generated test
