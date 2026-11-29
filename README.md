@@ -12,12 +12,20 @@
 ![Backends](https://img.shields.io/badge/backends-Ollama%20%7C%20llama.cpp%20%7C%20Groq-lightgrey)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
-[Overview](#overview) · [Results](#results) · [How it works](#how-it-works) · [Quick start](#quick-start) ·
+[Demo](#demo) · [Overview](#overview) · [Results](#results) · [How it works](#how-it-works) · [Quick start](#quick-start) ·
 [Usage](#usage) · [Design decisions](#design-decisions) · [Project layout](#project-layout)
 
 </div>
 
 ---
+
+## Demo
+
+<a href="docs/demo/ForgeAI_demo.mp4"><img src="docs/demo/thumbnail.jpg" alt="ForgeAI demo video" width="720"></a>
+
+**[▶ Watch the 7-minute demo video](docs/demo/ForgeAI_demo.mp4)**: architecture, a live unattended run on an unseen
+brief, the groundability guard catching planted gaps, eval generation, the judge, the critic → optimizer loop,
+the honest report, the web UI and regression mode.
 
 ## Overview
 
