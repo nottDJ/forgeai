@@ -21,9 +21,9 @@
 
 ## Demo
 
-<a href="docs/demo/ForgeAI_demo.mp4"><img src="docs/demo/thumbnail.jpg" alt="ForgeAI demo video" width="720"></a>
+<a href="https://nottdj.github.io/forgeai/"><img src="docs/demo/thumbnail.jpg" alt="ForgeAI demo video" width="720"></a>
 
-**[▶ Watch the 7-minute demo video](docs/demo/ForgeAI_demo.mp4)**: architecture, a live unattended run on an unseen
+**[▶ Watch the 7-minute demo video](https://nottdj.github.io/forgeai/)** ([MP4 file](docs/demo/ForgeAI_demo.mp4)): architecture, a live unattended run on an unseen
 brief, the groundability guard catching planted gaps, eval generation, the judge, the critic → optimizer loop,
 the honest report, the web UI and regression mode.
 
