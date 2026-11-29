@@ -12,6 +12,8 @@
 ![Backends](https://img.shields.io/badge/backends-Ollama%20%7C%20llama.cpp%20%7C%20Groq-lightgrey)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
+**[▶ Demo video](https://nottdj.github.io/forgeai/) · [🚀 Live app](https://forgeai-nottdj.streamlit.app)**
+
 [Demo](#demo) · [Overview](#overview) · [Results](#results) · [How it works](#how-it-works) · [Quick start](#quick-start) ·
 [Usage](#usage) · [Design decisions](#design-decisions) · [Project layout](#project-layout)
 
@@ -26,6 +28,10 @@
 **[▶ Watch the 7-minute demo video](https://nottdj.github.io/forgeai/)** ([MP4 file](docs/demo/ForgeAI_demo.mp4)): architecture, a live unattended run on an unseen
 brief, the groundability guard catching planted gaps, eval generation, the judge, the critic → optimizer loop,
 the honest report, the web UI and regression mode.
+
+**[🚀 Live app: forgeai-nottdj.streamlit.app](https://forgeai-nottdj.streamlit.app)**: browse the three demo runs
+(reports, agent definitions, generated eval sets) and replay each agent's recorded answers with the judge's verdict.
+Building new agents and live chat switch on when a model key is configured (see [Hosting](#hosting)).
 
 ## Overview
 
@@ -208,7 +214,9 @@ docs/                 engineering log, hosting guide
 
 ## Hosting
 
-The UI runs on Hugging Face Spaces or Streamlit Community Cloud against a hosted open model; see [`docs/HOSTING.md`](docs/HOSTING.md).
+The live app runs on Streamlit Community Cloud at **https://forgeai-nottdj.streamlit.app**. Without a model key
+it opens in *browse mode*; adding `FORGE_API_KEY` (a free Groq key) in the app's secrets enables building agents
+and live chat on `llama-3.1-8b-instant`. See [`docs/HOSTING.md`](docs/HOSTING.md) for Hugging Face Spaces and other options.
 
 ## License
 
