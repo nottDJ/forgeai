@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ForgeAI: the agent that builds agents</title>
+<meta name="description" content="One-paragraph brief + a folder of documents → a tested RAG agent, its eval set, and an honest quality report. Runs on a small open model.">
+<meta property="og:title" content="ForgeAI: the agent that builds agents">
+<meta property="og:image" content="demo/thumbnail.jpg">
+<style>
+  :root { --bg:#0b0f17; --card:#111723; --line:#263041; --text:#e6edf3; --muted:#8b949e; --accent:#f78166; --blue:#58a6ff; }
+  * { box-sizing:border-box; margin:0; padding:0 }
+  body { background:var(--bg); color:var(--text); font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif; line-height:1.55 }
+  .wrap { max-width:1100px; margin:0 auto; padding:56px 24px 72px }
+  .kicker { color:var(--accent); letter-spacing:.14em; text-transform:uppercase; font-weight:600; font-size:14px }
+  h1 { font-size:clamp(36px,6vw,60px); letter-spacing:-.03em; line-height:1.05; margin:10px 0 12px }
+  .sub { color:var(--muted); font-size:20px; max-width:760px }
+  .btns { display:flex; flex-wrap:wrap; gap:12px; margin:28px 0 34px }
+  a.btn { text-decoration:none; padding:11px 20px; border-radius:999px; font-weight:600; font-size:15px; border:1px solid var(--line); color:var(--text) }
+  a.btn.primary { background:var(--accent); border-color:var(--accent); color:#0b0f17 }
+  video { width:100%; border-radius:16px; border:1px solid var(--line); background:#000; display:block }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; margin-top:36px }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:22px }
+  .card b { display:block; font-size:17px; margin-bottom:6px }
+  .card span { color:var(--muted); font-size:15px }
+  table { width:100%; border-collapse:collapse; margin-top:14px; font-size:15px }
+  th { text-align:left; color:var(--muted); font-weight:600; font-size:12px; letter-spacing:.08em; text-transform:uppercase; padding:10px 8px; border-bottom:1px solid var(--line) }
+  td { padding:12px 8px; border-bottom:1px solid #1b2230 }
+  h2 { font-size:24px; margin-top:44px }
+  footer { color:var(--muted); font-size:14px; margin-top:48px }
+  footer a { color:var(--blue) }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="kicker">Agent factory · Qwen2.5-3B · CPU only</div>
+  <h1>🏭 ForgeAI</h1>
+  <p class="sub">One-paragraph brief + a folder of documents → a tested RAG agent, its auto-generated eval set,
+  and an honest quality report. The model proposes; deterministic checks decide.</p>
+  <div class="btns">
+    <a class="btn primary" href="https://github.com/nottDJ/forgeai">View the code on GitHub</a>
+    <a class="btn" id="applink" href="https://github.com/nottDJ/forgeai#readme">Live app</a>
+    <a class="btn" href="demo/ForgeAI_demo.mp4" download>Download video (MP4)</a>
+  </div>
+
+  <video controls preload="metadata" poster="demo/thumbnail.jpg">
+    <source src="demo/ForgeAI_demo.mp4" type="video/mp4">
+    Your browser can't play this video. <a href="demo/ForgeAI_demo.mp4">Download it</a>.
+  </video>
+
+  <div class="grid">
+    <div class="card"><b>Groundability guard</b><span>Flags what the documents can't support, so the agent refuses it instead of inventing it.</span></div>
+    <div class="card"><b>Generated evals</b><span>Answerable, cross-document, ambiguous, out-of-scope and computed tool cases, each fact verified verbatim.</span></div>
+    <div class="card"><b>Calibrated judge</b><span>Per-fact checks with verified quotes, number grounding, and known-answer probes.</span></div>
+    <div class="card"><b>Critic → optimizer</b><span>One targeted fix per iteration, kept only if it helps without breaking a case.</span></div>
+  </div>
+
+  <h2>Results</h2>
+  <table>
+    <tr><th>Agent</th><th>Gaps flagged</th><th>Tools</th><th>Cases</th><th>Dev</th><th>Holdout</th></tr>
+    <tr><td>HR policy</td><td>salary, payroll dates, income tax</td><td>none</td><td>20</td><td>86% → 86%</td><td><b>83%</b></td></tr>
+    <tr><td>Ship-spares procurement</td><td>on-board stock levels</td><td>csv_lookup, calculator</td><td>20</td><td>87% → 93%</td><td><b>80%</b></td></tr>
+    <tr><td>Passage planning (unseen brief)</td><td>live weather → weather tool</td><td>weather</td><td>8</td><td>100%</td><td>50% (2 cases)</td></tr>
+  </table>
+
+  <footer>Built by Divij K P · <a href="https://github.com/nottDJ/forgeai">github.com/nottDJ/forgeai</a> · MIT licence ·
+  Demo documents describe a fictional company.</footer>
+</div>
+</body>
+</html>
