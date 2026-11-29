@@ -25,9 +25,33 @@ def list_runs():
 
 st.title("ForgeAI")
 st.caption("Brief + documents in → a tested agent, its eval set, and an honest quality report out.")
+# Streamlit Cloud secrets -> environment (root-level secrets are also exported, this makes it explicit)
+try:
+    import os
+    for _k in ("FORGE_BASE_URL", "FORGE_MODEL", "FORGE_API_KEY"):
+        if _k in st.secrets and not os.getenv(_k):
+            os.environ[_k] = str(st.secrets[_k])
+except Exception:
+    pass
+
+
+@st.cache_data(ttl=60, show_spinner=False)
+def backend_online(base_url: str, model: str) -> bool:
+    try:
+        LLM(base_url=base_url, model=model, timeout=4).client.with_options(max_retries=0).models.list()
+        return True
+    except Exception:
+        return False
+
+
 llm_probe = LLM()
-st.sidebar.markdown(f"**Model backend**\n\n`{llm_probe.model}`\n\n`{llm_probe.base_url}`")
+ONLINE = backend_online(llm_probe.base_url, llm_probe.model)
+st.sidebar.markdown(f"**Model backend** {'🟢 online' if ONLINE else '🔴 offline'}\n\n`{llm_probe.model}`\n\n`{llm_probe.base_url}`")
 st.sidebar.caption("Set FORGE_BASE_URL / FORGE_MODEL / FORGE_API_KEY to switch (Ollama, llama.cpp, Groq).")
+if not ONLINE:
+    st.info("**Browse mode:** no model backend is reachable, so building agents and live chat are disabled. "
+            "The Runs tab shows the committed demo runs, and the Chat tab replays the agents' **recorded answers** "
+            "from their eval runs. Set `FORGE_BASE_URL`, `FORGE_MODEL` and `FORGE_API_KEY` to enable everything.")
 
 tab_build, tab_runs, tab_chat = st.tabs(["🏭 Build an agent", "📊 Runs & reports", "💬 Chat with an agent"])
 
@@ -48,7 +72,7 @@ with tab_build:
         iters = st.slider("Max optimizer iterations", 0, 3, 3)
         tournament = st.checkbox("Prompt tournament (3 candidate prompts)", value=False)
         quick = st.checkbox("Quick mode (small eval set)", value=False)
-    if st.button("Run the factory", type="primary", disabled=not brief.strip()):
+    if st.button("Run the factory", type="primary", disabled=not brief.strip() or not ONLINE):
         if uploads:
             folder = Path(tempfile.mkdtemp(prefix="forge_docs_"))
             for f in uploads:
@@ -111,6 +135,24 @@ with tab_chat:
     runs = list_runs()
     if runs:
         run = st.selectbox("Agent", runs, format_func=lambda p: p.name, key="chat_run")
+        if not ONLINE:
+            res = json.loads((run / "06_case_results.json").read_text())["final"]
+            cases = {c["id"]: c for c in json.loads((run / "03_evalset.json").read_text())["cases"]}
+            st.caption("Recorded answers from this agent's eval run (live chat needs a model backend).")
+            pick = st.selectbox("Question", res, format_func=lambda r: f"{r['id']} · {r['question']}")
+            with st.chat_message("user"):
+                st.markdown(pick["question"])
+            with st.chat_message("assistant"):
+                st.markdown(("🛑 " if pick["refused"] else "") + pick["answer"]
+                            + (f"\n\n_sources: {', '.join(pick['citations'])}_" if pick.get("citations") else ""))
+                if pick.get("tool_calls"):
+                    st.caption("tools used: " + ", ".join(pick["tool_calls"]))
+            c = cases.get(pick["id"], {})
+            verdict = "✅ passed" if pick["passed"] else f"❌ failed: {pick.get('category')}, {pick.get('diagnosis', '')}"
+            st.markdown(f"**Judge verdict:** {verdict}")
+            if c.get("key_facts"):
+                st.caption("expected key facts: " + "; ".join(c["key_facts"]))
+            st.stop()
         key = f"agent::{run}"
         if key not in st.session_state:
             st.session_state[key] = Agent(load_definition(run / "agent_definition.yaml"), LLM(), base_dir=run)
